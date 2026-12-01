@@ -1,0 +1,1953 @@
+{
+  "meta": {
+    "start_url": "https://savemybrain.in/",
+    "canonical_host": "savemybrain.in",
+    "pages_crawled": 62,
+    "max_pages": 100,
+    "robots_skipped": 0,
+    "robots_status": "ok",
+    "robots_http_status": 200,
+    "robots_error": null,
+    "crawl_blocked_reason": null,
+    "errors_count": 0,
+    "sitemap_urls_count": 51,
+    "depth_limited": false,
+    "rate_limited": false,
+    "truncated": false,
+    "crawl_complete": true
+  },
+  "summary": {
+    "status_counts": {
+      "200": 62
+    },
+    "duplicate_titles": [
+      {
+        "title": "nootropics 101 | 70 ingredients, rated on the evidence \u2013 save my brain.",
+        "urls": [
+          "https://savemybrain.in/pages/nootropics101",
+          "https://savemybrain.in/pages/nootropics101?goal=calm",
+          "https://savemybrain.in/pages/nootropics101?goal=energy",
+          "https://savemybrain.in/pages/nootropics101?goal=focus",
+          "https://savemybrain.in/pages/nootropics101?goal=memory",
+          "https://savemybrain.in/pages/nootropics101?goal=mood",
+          "https://savemybrain.in/pages/nootropics101?goal=sleep"
+        ]
+      }
+    ],
+    "duplicate_descriptions": [
+      {
+        "meta_description": "BacoMind\u00ae brahmi 300 mg, L-theanine 80 mg + natural caffeine 40 mg and B vitamins (B6, B9, B12): calm, clear focus in one daily capsule. 100% veg.",
+        "urls": [
+          "https://savemybrain.in/products/focus",
+          "https://savemybrain.in/products/focus-student"
+        ]
+      },
+      {
+        "meta_description": "nootropics, without the hype: 70 ingredients for focus, memory, stress and sleep, each with its human evidence, studied dose and FSSAI status.",
+        "urls": [
+          "https://savemybrain.in/pages/nootropics101",
+          "https://savemybrain.in/pages/nootropics101?goal=calm",
+          "https://savemybrain.in/pages/nootropics101?goal=energy",
+          "https://savemybrain.in/pages/nootropics101?goal=focus",
+          "https://savemybrain.in/pages/nootropics101?goal=memory",
+          "https://savemybrain.in/pages/nootropics101?goal=mood",
+          "https://savemybrain.in/pages/nootropics101?goal=sleep"
+        ]
+      }
+    ],
+    "duplicate_h1s": [
+      {
+        "h1": "understand the ingredients that push your brain to perform better.",
+        "urls": [
+          "https://savemybrain.in/pages/nootropics101",
+          "https://savemybrain.in/pages/nootropics101?goal=calm",
+          "https://savemybrain.in/pages/nootropics101?goal=energy",
+          "https://savemybrain.in/pages/nootropics101?goal=focus",
+          "https://savemybrain.in/pages/nootropics101?goal=memory",
+          "https://savemybrain.in/pages/nootropics101?goal=mood",
+          "https://savemybrain.in/pages/nootropics101?goal=sleep"
+        ]
+      }
+    ],
+    "missing_titles": [],
+    "missing_descriptions": [
+      "https://savemybrain.in/cart",
+      "https://savemybrain.in/collections/all",
+      "https://savemybrain.in/policies/contact-information",
+      "https://savemybrain.in/policies/privacy-policy",
+      "https://savemybrain.in/policies/refund-policy",
+      "https://savemybrain.in/policies/shipping-policy",
+      "https://savemybrain.in/policies/terms-of-service"
+    ],
+    "thin_pages_under_300w": [
+      "https://savemybrain.in/cart",
+      "https://savemybrain.in/collections/all",
+      "https://savemybrain.in/pages/brain-quiz",
+      "https://savemybrain.in/policies/contact-information",
+      "https://savemybrain.in/policies/refund-policy",
+      "https://savemybrain.in/policies/shipping-policy"
+    ],
+    "redirect_chains": [],
+    "broken_internal_links": [],
+    "orphan_urls": [
+      "https://savemybrain.in/agents.md",
+      "https://savemybrain.in/blogs/resources",
+      "https://savemybrain.in/pages/events"
+    ],
+    "orphans_verified": true,
+    "unverified_orphan_candidates": [],
+    "uncrawled_sitemap_urls": [
+      "https://savemybrain.in/agents.md",
+      "https://savemybrain.in/blogs/resources",
+      "https://savemybrain.in/pages/events"
+    ],
+    "ai_directive_pages": [],
+    "top_linked_pages": [
+      {
+        "url": "https://savemybrain.in/",
+        "inlinks": 61
+      },
+      {
+        "url": "https://savemybrain.in/cart",
+        "inlinks": 61
+      },
+      {
+        "url": "https://savemybrain.in/pages/about-us",
+        "inlinks": 61
+      },
+      {
+        "url": "https://savemybrain.in/pages/bacomind",
+        "inlinks": 61
+      },
+      {
+        "url": "https://savemybrain.in/pages/brain-quiz",
+        "inlinks": 61
+      },
+      {
+        "url": "https://savemybrain.in/pages/digital-wellbeing-consultation",
+        "inlinks": 61
+      },
+      {
+        "url": "https://savemybrain.in/pages/impact",
+        "inlinks": 61
+      },
+      {
+        "url": "https://savemybrain.in/pages/ingredients",
+        "inlinks": 61
+      },
+      {
+        "url": "https://savemybrain.in/pages/memory-challenge",
+        "inlinks": 61
+      },
+      {
+        "url": "https://savemybrain.in/pages/resources",
+        "inlinks": 61
+      }
+    ],
+    "least_linked_pages": [
+      {
+        "url": "https://savemybrain.in/blogs/resources/afternoon-slump-why-your-focus-crashes-after-lunch",
+        "inlinks": 1
+      },
+      {
+        "url": "https://savemybrain.in/blogs/resources/color-psychology-and-the-brain",
+        "inlinks": 1
+      },
+      {
+        "url": "https://savemybrain.in/blogs/resources/famous-people-who-take-nootropics",
+        "inlinks": 1
+      },
+      {
+        "url": "https://savemybrain.in/blogs/resources/gut-brain-axis",
+        "inlinks": 1
+      },
+      {
+        "url": "https://savemybrain.in/blogs/resources/is-your-brain-ageing-faster-than-your-body",
+        "inlinks": 1
+      },
+      {
+        "url": "https://savemybrain.in/blogs/resources/what-are-capsules-made-of-a-guide-to-capsule-materials",
+        "inlinks": 1
+      },
+      {
+        "url": "https://savemybrain.in/blogs/resources/what-is-neuroplasticity-can-adults-actually-improve-it",
+        "inlinks": 1
+      },
+      {
+        "url": "https://savemybrain.in/pages/corporate",
+        "inlinks": 1
+      },
+      {
+        "url": "https://savemybrain.in/pages/nootropics101?goal=calm",
+        "inlinks": 1
+      },
+      {
+        "url": "https://savemybrain.in/pages/nootropics101?goal=energy",
+        "inlinks": 1
+      }
+    ]
+  },
+  "pages": [
+    {
+      "url": "https://savemybrain.in/",
+      "final_url": "https://savemybrain.in/",
+      "status": 200,
+      "depth": 0,
+      "redirect_hops": 0,
+      "title": "save my brain. | nootropics for focus and clarity",
+      "title_len": 49,
+      "meta_description": "nootropics for overstimulated minds. meet focus.: BacoMind\u00ae brahmi, L-theanine + natural caffeine and B vitamins. every dose on the label. made in India.",
+      "desc_len": 153,
+      "h1": [
+        "The push your brain needs."
+      ],
+      "h1_count": 1,
+      "word_count": 1002,
+      "canonical": "https://savemybrain.in/",
+      "inlinks": 61,
+      "outlinks": 21,
+      "images_total": 9,
+      "images_missing_alt": 3,
+      "schema_types": [
+        "FAQPage",
+        "MobileApplication",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/afternoon-slump-why-your-focus-crashes-after-lunch",
+      "final_url": "https://savemybrain.in/blogs/resources/afternoon-slump-why-your-focus-crashes-after-lunch",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "the afternoon slump: why your focus crashes after lunch \u2013 save my brain.",
+      "title_len": 72,
+      "meta_description": "the 3 pm dip is built into your body clock. why it happens, why a 10-minute nap beats a long one, and when to have your last coffee.",
+      "desc_len": 132,
+      "h1": [
+        "The Afternoon Slump: Why Your Focus Crashes After Lunch"
+      ],
+      "h1_count": 1,
+      "word_count": 1086,
+      "canonical": "https://savemybrain.in/blogs/resources/afternoon-slump-why-your-focus-crashes-after-lunch",
+      "inlinks": 1,
+      "outlinks": 19,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/anxiety-vs-stress-what-is-different-in-your-brain",
+      "final_url": "https://savemybrain.in/blogs/resources/anxiety-vs-stress-what-is-different-in-your-brain",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Anxiety vs Stress: What Is Different in Your Brain? \u2013 save my brain.",
+      "title_len": 68,
+      "meta_description": "Stress and anxiety can feel similar, but they are not the same. Learn how they differ in the brain, body, amygdala, HPA axis, and daily life.",
+      "desc_len": 141,
+      "h1": [
+        "Anxiety vs Stress: What Is Different in Your Brain?"
+      ],
+      "h1_count": 1,
+      "word_count": 2438,
+      "canonical": "https://savemybrain.in/blogs/resources/anxiety-vs-stress-what-is-different-in-your-brain",
+      "inlinks": 3,
+      "outlinks": 15,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/are-nootropics-legal-in-india",
+      "final_url": "https://savemybrain.in/blogs/resources/are-nootropics-legal-in-india",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "are nootropics legal in India? what FSSAI allows \u2013 save my brain.",
+      "title_len": 65,
+      "meta_description": "supplements fall under FSSAI food law; 'smart drugs' like modafinil need a prescription. what is permitted, what is not, and how to check a label.",
+      "desc_len": 146,
+      "h1": [
+        "Are Nootropics Legal in India? What FSSAI Allows"
+      ],
+      "h1_count": 1,
+      "word_count": 765,
+      "canonical": "https://savemybrain.in/blogs/resources/are-nootropics-legal-in-india",
+      "inlinks": 3,
+      "outlinks": 17,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/ashwagandha-101",
+      "final_url": "https://savemybrain.in/blogs/resources/ashwagandha-101",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "ashwagandha: benefits, dose, side effects and India's leaf ban \u2013 save my brain.",
+      "title_len": 79,
+      "meta_description": "what ashwagandha does for stress and cortisol, the dose used in trials, side effects and liver warnings, and why India's 2026 FSSAI advisory allows root extracts only.",
+      "desc_len": 167,
+      "h1": [
+        "Ashwagandha 101: Benefits, Dose, Side Effects and India's 2026 Leaf Ban"
+      ],
+      "h1_count": 1,
+      "word_count": 2128,
+      "canonical": "https://savemybrain.in/blogs/resources/ashwagandha-101",
+      "inlinks": 6,
+      "outlinks": 18,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/bacopa-monnieri-101",
+      "final_url": "https://savemybrain.in/blogs/resources/bacopa-monnieri-101",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Bacopa monnieri (brahmi): benefits, dose and side effects \u2013 save my brain.",
+      "title_len": 74,
+      "meta_description": "brahmi, studied: what Bacopa does for memory and attention, the 300\u2013450 mg dose used for 12 weeks, side effects, why the extract matters, and who should take care.",
+      "desc_len": 163,
+      "h1": [
+        "Bacopa Monnieri (Brahmi) 101: Benefits, Dose and Side Effects, on the Evidence"
+      ],
+      "h1_count": 1,
+      "word_count": 2447,
+      "canonical": "https://savemybrain.in/blogs/resources/bacopa-monnieri-101",
+      "inlinks": 8,
+      "outlinks": 20,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/best-nootropics-for-calmness",
+      "final_url": "https://savemybrain.in/blogs/resources/best-nootropics-for-calmness",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Best Nootropics for Calmness: What the Evidence Shows (2026) \u2013 save my brain.",
+      "title_len": 77,
+      "meta_description": "Five calming ingredients compared on human trials: L-theanine, ashwagandha, saffron, lemon balm and phosphatidylserine. Doses, timelines and FSSAI status.",
+      "desc_len": 154,
+      "h1": [
+        "Best Nootropics for Calmness: L-Theanine, Ashwagandha, Saffron, Lemon Balm & Phosphatidylserine Compared"
+      ],
+      "h1_count": 1,
+      "word_count": 2618,
+      "canonical": "https://savemybrain.in/blogs/resources/best-nootropics-for-calmness",
+      "inlinks": 7,
+      "outlinks": 19,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/best-nootropics-for-focus",
+      "final_url": "https://savemybrain.in/blogs/resources/best-nootropics-for-focus",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "best nootropics for focus in India: what the evidence shows \u2013 save my brain.",
+      "title_len": 76,
+      "meta_description": "five focus ingredients compared on human trials: caffeine + L-theanine, citicoline, Bacopa, creatine and L-tyrosine. doses, timelines and FSSAI status in India.",
+      "desc_len": 160,
+      "h1": [
+        "Best Nootropics for Focus in India: L-Theanine, Citicoline, Bacopa, Creatine & L-Tyrosine Compared"
+      ],
+      "h1_count": 1,
+      "word_count": 3104,
+      "canonical": "https://savemybrain.in/blogs/resources/best-nootropics-for-focus",
+      "inlinks": 7,
+      "outlinks": 25,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/best-nootropics-for-sleep",
+      "final_url": "https://savemybrain.in/blogs/resources/best-nootropics-for-sleep",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "best supplements for sleep in India, ranked by evidence (2026) \u2013 save my brain.",
+      "title_len": 79,
+      "meta_description": "magnesium, melatonin, glycine, chamomile and lemon balm: which actually help you sleep, at what dose, which nootropics help, and what FSSAI allows in India.",
+      "desc_len": 156,
+      "h1": [
+        "Best Supplements for Sleep in India, Ranked by the Evidence: Magnesium, Melatonin, Glycine, Chamomile & Lemon Balm"
+      ],
+      "h1_count": 1,
+      "word_count": 3175,
+      "canonical": "https://savemybrain.in/blogs/resources/best-nootropics-for-sleep",
+      "inlinks": 3,
+      "outlinks": 20,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/best-nootropics-for-students-exam-prep",
+      "final_url": "https://savemybrain.in/blogs/resources/best-nootropics-for-students-exam-prep",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "best nootropics for students in India, ranked by evidence \u2013 save my brain.",
+      "title_len": 74,
+      "meta_description": "exam season, sharper recall: Bacopa, caffeine + L-theanine, Rhodiola, omega-3 and citicoline on human trials: what helps, when to start, FSSAI rules.",
+      "desc_len": 149,
+      "h1": [
+        "Best Nootropics for Students & Exam Prep: What Actually Works (and When to Start)"
+      ],
+      "h1_count": 1,
+      "word_count": 3174,
+      "canonical": "https://savemybrain.in/blogs/resources/best-nootropics-for-students-exam-prep",
+      "inlinks": 6,
+      "outlinks": 20,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/brahmi-vs-lions-mane",
+      "final_url": "https://savemybrain.in/blogs/resources/brahmi-vs-lions-mane",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "brahmi vs lion's mane: which is better for memory? \u2013 save my brain.",
+      "title_len": 67,
+      "meta_description": "brahmi has 12-week memory trials; lion's mane has small, early studies. the human evidence side by side, and what FSSAI permits in India.",
+      "desc_len": 137,
+      "h1": [
+        "Brahmi vs Lion's Mane: Which Is Better for Memory and Focus?"
+      ],
+      "h1_count": 1,
+      "word_count": 1011,
+      "canonical": "https://savemybrain.in/blogs/resources/brahmi-vs-lions-mane",
+      "inlinks": 2,
+      "outlinks": 17,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/brain-fog-what-causes-it-and-what-actually-helps",
+      "final_url": "https://savemybrain.in/blogs/resources/brain-fog-what-causes-it-and-what-actually-helps",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "brain fog: what causes it, and what actually helps \u2013 save my brain.",
+      "title_len": 67,
+      "meta_description": "slow, cloudy thinking usually has a cause: short sleep, dehydration, stress, or in India often anaemia or low B12. what helps, and when to see a doctor.",
+      "desc_len": 152,
+      "h1": [
+        "Brain Fog: What Causes It, and What Actually Helps"
+      ],
+      "h1_count": 1,
+      "word_count": 1771,
+      "canonical": "https://savemybrain.in/blogs/resources/brain-fog-what-causes-it-and-what-actually-helps",
+      "inlinks": 4,
+      "outlinks": 23,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/celebrities-who-do-digital-fasting",
+      "final_url": "https://savemybrain.in/blogs/resources/celebrities-who-do-digital-fasting",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Celebrities Who Do Digital Fasting (Ed Sheeran & More) \u2013 save my brain.",
+      "title_len": 71,
+      "meta_description": "Real, sourced examples of how Ed Sheeran, Selena Gomez, Arianna Huffington, and Emma Watson practice digital fasting to protect focus and mental health \u2014 plus the science behind why it works.",
+      "desc_len": 191,
+      "h1": [
+        "Famous Celebrities Who Practice Digital Fasting to Regain Focus"
+      ],
+      "h1_count": 1,
+      "word_count": 2126,
+      "canonical": "https://savemybrain.in/blogs/resources/celebrities-who-do-digital-fasting",
+      "inlinks": 2,
+      "outlinks": 18,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/citicoline-vs-l-theanine-vs-l-tyrosine",
+      "final_url": "https://savemybrain.in/blogs/resources/citicoline-vs-l-theanine-vs-l-tyrosine",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "citicoline vs L-theanine vs L-tyrosine for focus \u2013 save my brain.",
+      "title_len": 65,
+      "meta_description": "three focus ingredients, three different jobs. what each one does, the doses studied, how strong the evidence is, and what is legal in India.",
+      "desc_len": 141,
+      "h1": [
+        "Citicoline vs L-theanine vs L-tyrosine: Which Helps Focus?"
+      ],
+      "h1_count": 1,
+      "word_count": 903,
+      "canonical": "https://savemybrain.in/blogs/resources/citicoline-vs-l-theanine-vs-l-tyrosine",
+      "inlinks": 2,
+      "outlinks": 17,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/color-psychology-and-the-brain",
+      "final_url": "https://savemybrain.in/blogs/resources/color-psychology-and-the-brain",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "colour psychology and the brain: what actually holds up \u2013 save my brain.",
+      "title_len": 72,
+      "meta_description": "blue light really does shift melatonin. red for focus, red before exams, red for appetite? weaker than sold. the colour claims that survive the evidence.",
+      "desc_len": 153,
+      "h1": [
+        "What Colour Actually Does to Your Brain: The Evidence Behind the Colour Wheel"
+      ],
+      "h1_count": 1,
+      "word_count": 2638,
+      "canonical": "https://savemybrain.in/blogs/resources/color-psychology-and-the-brain",
+      "inlinks": 1,
+      "outlinks": 17,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/do-nootropics-actually-work-what-science-says",
+      "final_url": "https://savemybrain.in/blogs/resources/do-nootropics-actually-work-what-science-says",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "do nootropics actually work? what the science says \u2013 save my brain.",
+      "title_len": 67,
+      "meta_description": "do nootropics work? what the evidence says for caffeine, L-theanine, creatine, Bacopa, lion's mane and ashwagandha, plus what to know in India.",
+      "desc_len": 143,
+      "h1": [
+        "Do Nootropics Actually Work? What the Science Says, Ingredient by Ingredient"
+      ],
+      "h1_count": 1,
+      "word_count": 3459,
+      "canonical": "https://savemybrain.in/blogs/resources/do-nootropics-actually-work-what-science-says",
+      "inlinks": 11,
+      "outlinks": 19,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/dopamine-and-social-media",
+      "final_url": "https://savemybrain.in/blogs/resources/dopamine-and-social-media",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "dopamine and social media: what scrolling does to your brain \u2013 save my brain.",
+      "title_len": 77,
+      "meta_description": "does social media release dopamine? what research shows about scrolling, attention and 'dopamine detox', and what has been tested to help you cut back.",
+      "desc_len": 151,
+      "h1": [
+        "Dopamine and Social Media: What Scrolling Does to Your Brain and Attention"
+      ],
+      "h1_count": 1,
+      "word_count": 2819,
+      "canonical": "https://savemybrain.in/blogs/resources/dopamine-and-social-media",
+      "inlinks": 6,
+      "outlinks": 18,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/famous-people-who-take-nootropics",
+      "final_url": "https://savemybrain.in/blogs/resources/famous-people-who-take-nootropics",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Famous People Who Take Nootropics (Huberman & More) \u2013 save my brain.",
+      "title_len": 68,
+      "meta_description": "The specific nootropic ingredients well-documented public figures like Andrew Huberman, Bryan Johnson, and Dr. Rhonda Patrick take, sourced to their own words, with the real evidence behind each one.",
+      "desc_len": 199,
+      "h1": [
+        "Famous People Who Take Nootropics \u2014 By Ingredient, Not Brand"
+      ],
+      "h1_count": 1,
+      "word_count": 2171,
+      "canonical": "https://savemybrain.in/blogs/resources/famous-people-who-take-nootropics",
+      "inlinks": 1,
+      "outlinks": 17,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/generic-plant-extract-vs-standardized-extract-whats-the-real-difference",
+      "final_url": "https://savemybrain.in/blogs/resources/generic-plant-extract-vs-standardized-extract-whats-the-real-difference",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "standardized herbal and plant extracts: what labels mean \u2013 save my brain.",
+      "title_len": 73,
+      "meta_description": "what 'standardized' means on a plant, herbal or botanical extract label: marker compounds, 10:1 ratios, tested examples and a 30-second check for India.",
+      "desc_len": 152,
+      "h1": [
+        "Standardized Plant Extracts vs Generic Extracts: What the Label Really Means"
+      ],
+      "h1_count": 1,
+      "word_count": 2814,
+      "canonical": "https://savemybrain.in/blogs/resources/generic-plant-extract-vs-standardized-extract-whats-the-real-difference",
+      "inlinks": 7,
+      "outlinks": 20,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/guide-to-b-vitamins-for-brain-health",
+      "final_url": "https://savemybrain.in/blogs/resources/guide-to-b-vitamins-for-brain-health",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "B vitamins for brain health: what each one does (India) \u2013 save my brain.",
+      "title_len": 72,
+      "meta_description": "what do B vitamins do for the brain? B1, B6, B9 and B12 explained, how to tell if you are low, ICMR-NIN needs, and why B12 deficiency is so common in India.",
+      "desc_len": 156,
+      "h1": [
+        "B Vitamins for Brain Health: What Each One Does (India Guide)"
+      ],
+      "h1_count": 1,
+      "word_count": 2590,
+      "canonical": "https://savemybrain.in/blogs/resources/guide-to-b-vitamins-for-brain-health",
+      "inlinks": 2,
+      "outlinks": 18,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/gut-brain-axis",
+      "final_url": "https://savemybrain.in/blogs/resources/gut-brain-axis",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "gut-brain axis: do probiotics help brain health and mood? \u2013 save my brain.",
+      "title_len": 74,
+      "meta_description": "your gut talks to your brain. do probiotics help brain health, mood and stress? which strains have human trial data, and what FSSAI requires on an Indian label.",
+      "desc_len": 160,
+      "h1": [
+        "The Gut-Brain Axis: Do Probiotics Help Brain Health, Mood and Stress?"
+      ],
+      "h1_count": 1,
+      "word_count": 2939,
+      "canonical": "https://savemybrain.in/blogs/resources/gut-brain-axis",
+      "inlinks": 1,
+      "outlinks": 19,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/how-screens-especially-short-form-content-are-reducing-our-attention-span",
+      "final_url": "https://savemybrain.in/blogs/resources/how-screens-especially-short-form-content-are-reducing-our-attention-span",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "short-form content and attention span: what science shows \u2013 save my brain.",
+      "title_len": 74,
+      "meta_description": "47 seconds: the average time we now stay on one screen before switching. a 2026 brain-scan study, a 71-study analysis, and why the goldfish stat is false.",
+      "desc_len": 154,
+      "h1": [
+        "Are Screens Shortening Our Attention Span? What the Research Actually Shows"
+      ],
+      "h1_count": 1,
+      "word_count": 2247,
+      "canonical": "https://savemybrain.in/blogs/resources/how-screens-especially-short-form-content-are-reducing-our-attention-span",
+      "inlinks": 4,
+      "outlinks": 19,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/is-your-brain-ageing-faster-than-your-body",
+      "final_url": "https://savemybrain.in/blogs/resources/is-your-brain-ageing-faster-than-your-body",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Is Your Brain Ageing Faster Than Your Body? \u2013 save my brain.",
+      "title_len": 60,
+      "meta_description": "Brain age and biological age are not always the same. Learn what brain age means, what may accelerate brain ageing, and how sleep, stress, exercise, and metabolic health matter.",
+      "desc_len": 177,
+      "h1": [
+        "Is Your Brain Ageing Faster Than Your Body?"
+      ],
+      "h1_count": 1,
+      "word_count": 2579,
+      "canonical": "https://savemybrain.in/blogs/resources/is-your-brain-ageing-faster-than-your-body",
+      "inlinks": 1,
+      "outlinks": 15,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/l-theanine-benefits-dose-and-safety",
+      "final_url": "https://savemybrain.in/blogs/resources/l-theanine-benefits-dose-and-safety",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "L-theanine: benefits, dose, side effects and daily use \u2013 save my brain.",
+      "title_len": 71,
+      "meta_description": "what L-theanine is, what human trials show for focus, stress and sleep, how much to take, whether daily use is safe, and the 50\u2013100 mg FSSAI limit in India.",
+      "desc_len": 156,
+      "h1": [
+        "L-theanine: Benefits, Dose, Side Effects and Daily Use, on the Evidence"
+      ],
+      "h1_count": 1,
+      "word_count": 1519,
+      "canonical": "https://savemybrain.in/blogs/resources/l-theanine-benefits-dose-and-safety",
+      "inlinks": 4,
+      "outlinks": 18,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/most-effective-nootropics-what-the-research-actually-shows",
+      "final_url": "https://savemybrain.in/blogs/resources/most-effective-nootropics-what-the-research-actually-shows",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "most effective nootropics: what clinical trials show \u2013 save my brain.",
+      "title_len": 69,
+      "meta_description": "brahmi, Lion's Mane, caffeine, L-theanine, creatine, ashwagandha: what the trials found, and where the evidence is strong or still early.",
+      "desc_len": 137,
+      "h1": [
+        "Most Effective Nootropics: 6 Ingredients Ranked by the Evidence"
+      ],
+      "h1_count": 1,
+      "word_count": 3790,
+      "canonical": "https://savemybrain.in/blogs/resources/most-effective-nootropics-what-the-research-actually-shows",
+      "inlinks": 5,
+      "outlinks": 23,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/simple-habits-to-get-your-focus-back",
+      "final_url": "https://savemybrain.in/blogs/resources/simple-habits-to-get-your-focus-back",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "how to get your focus back: 7 habits that actually work \u2013 save my brain.",
+      "title_len": 72,
+      "meta_description": "phone-check windows, movement and five more small habits for better focus, with what the trials show for each, and where the evidence is thin.",
+      "desc_len": 142,
+      "h1": [
+        "How to Regain Focus Without a Digital Detox: 7 Habits and What the Evidence Says"
+      ],
+      "h1_count": 1,
+      "word_count": 3016,
+      "canonical": "https://savemybrain.in/blogs/resources/simple-habits-to-get-your-focus-back",
+      "inlinks": 7,
+      "outlinks": 18,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/the-calm-focus-combo-why-l-theanine-caffeine-works-better-together",
+      "final_url": "https://savemybrain.in/blogs/resources/the-calm-focus-combo-why-l-theanine-caffeine-works-better-together",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "L-theanine and caffeine together: dose, ratio, and evidence \u2013 save my brain.",
+      "title_len": 76,
+      "meta_description": "does L-theanine with caffeine beat caffeine alone? the trial doses, the 2:1 ratio, L-theanine with coffee, the FSSAI limit in India, and where results are mixed.",
+      "desc_len": 161,
+      "h1": [
+        "L-Theanine and Caffeine Together: The Calm-Focus Combo and What the Research Shows"
+      ],
+      "h1_count": 1,
+      "word_count": 2539,
+      "canonical": "https://savemybrain.in/blogs/resources/the-calm-focus-combo-why-l-theanine-caffeine-works-better-together",
+      "inlinks": 7,
+      "outlinks": 21,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/tired-vs-mental-fatigue-what-is-the-difference",
+      "final_url": "https://savemybrain.in/blogs/resources/tired-vs-mental-fatigue-what-is-the-difference",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Tired vs Mental Fatigue: What Is the Difference? \u2013 save my brain.",
+      "title_len": 65,
+      "meta_description": "Tiredness and mental fatigue can feel similar, but they are not the same. Learn how sleep pressure, adenosine, glutamate, cognitive load, and recovery differ.",
+      "desc_len": 158,
+      "h1": [
+        "Tired vs Mental Fatigue: What Is the Difference?"
+      ],
+      "h1_count": 1,
+      "word_count": 2450,
+      "canonical": "https://savemybrain.in/blogs/resources/tired-vs-mental-fatigue-what-is-the-difference",
+      "inlinks": 3,
+      "outlinks": 15,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/what-are-capsules-made-of-a-guide-to-capsule-materials",
+      "final_url": "https://savemybrain.in/blogs/resources/what-are-capsules-made-of-a-guide-to-capsule-materials",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "what are capsules made of? gelatin, HPMC, pullulan \u2013 save my brain.",
+      "title_len": 67,
+      "meta_description": "what the capsule shell is made of, which animals gelatin comes from, how HPMC and pullulan differ, and what India's green-dot vegetarian mark requires.",
+      "desc_len": 151,
+      "h1": [
+        "What Are Capsules Made Of? Gelatin Source, HPMC and Pullulan Explained"
+      ],
+      "h1_count": 1,
+      "word_count": 2372,
+      "canonical": "https://savemybrain.in/blogs/resources/what-are-capsules-made-of-a-guide-to-capsule-materials",
+      "inlinks": 1,
+      "outlinks": 18,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/what-are-medhya-rasayana",
+      "final_url": "https://savemybrain.in/blogs/resources/what-are-medhya-rasayana",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Medhya Rasayana: 4 Ayurvedic Brain Herbs & Evidence \u2013 save my brain.",
+      "title_len": 68,
+      "meta_description": "What is Medhya Rasayana? A science-backed look at the four classical Ayurvedic brain herbs \u2014 Mandukaparni, Yashtimadhu, Guduchi, and Shankhapushpi \u2014 and what human research does (and doesn't) show for each.",
+      "desc_len": 206,
+      "h1": [
+        "What Is Medhya Rasayana? The 4 Classical Ayurvedic Brain Herbs, Explained"
+      ],
+      "h1_count": 1,
+      "word_count": 2172,
+      "canonical": "https://savemybrain.in/blogs/resources/what-are-medhya-rasayana",
+      "inlinks": 3,
+      "outlinks": 16,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/what-form-of-supplements-is-cleanest-to-take",
+      "final_url": "https://savemybrain.in/blogs/resources/what-form-of-supplements-is-cleanest-to-take",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "capsule, tablet or gummy: which supplement form is cleanest? \u2013 save my brain.",
+      "title_len": 77,
+      "meta_description": "every format adds something besides the active ingredient. what each one carries, what the evidence says, and what FSSAI and the green dot mean.",
+      "desc_len": 144,
+      "h1": [
+        "Capsule, Tablet, Gummy, Powder or Liquid: How Supplement Format Changes What You Swallow"
+      ],
+      "h1_count": 1,
+      "word_count": 2627,
+      "canonical": "https://savemybrain.in/blogs/resources/what-form-of-supplements-is-cleanest-to-take",
+      "inlinks": 2,
+      "outlinks": 17,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/what-happens-to-your-brain-when-you-dont-get-enough-sleep",
+      "final_url": "https://savemybrain.in/blogs/resources/what-happens-to-your-brain-when-you-dont-get-enough-sleep",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "What Happens to Your Brain Without Enough Sleep? \u2013 save my brain.",
+      "title_len": 65,
+      "meta_description": "Sleep deprivation affects focus, memory, emotion, brain ageing, and the brain's waste-clearance system. Learn what happens to your brain when you do not sleep enough.",
+      "desc_len": 166,
+      "h1": [
+        "What Happens to Your Brain Without Enough Sleep?"
+      ],
+      "h1_count": 1,
+      "word_count": 2288,
+      "canonical": "https://savemybrain.in/blogs/resources/what-happens-to-your-brain-when-you-dont-get-enough-sleep",
+      "inlinks": 7,
+      "outlinks": 15,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/what-happens-to-your-brain-when-you-scroll-3-hours",
+      "final_url": "https://savemybrain.in/blogs/resources/what-happens-to-your-brain-when-you-scroll-3-hours",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "What Happens to Your Brain When You Scroll for 3 Hours? \u2013 save my brain.",
+      "title_len": 72,
+      "meta_description": "Scrolling for hours can affect attention, dopamine, stress, sleep, and mental fatigue. Learn what happens to your brain during a long social media session.",
+      "desc_len": 155,
+      "h1": [
+        "What Happens to Your Brain When You Scroll for 3 Hours?"
+      ],
+      "h1_count": 1,
+      "word_count": 2238,
+      "canonical": "https://savemybrain.in/blogs/resources/what-happens-to-your-brain-when-you-scroll-3-hours",
+      "inlinks": 4,
+      "outlinks": 15,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/what-is-neuroplasticity-can-adults-actually-improve-it",
+      "final_url": "https://savemybrain.in/blogs/resources/what-is-neuroplasticity-can-adults-actually-improve-it",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "neuroplasticity in adults: what it is and how to improve it \u2013 save my brain.",
+      "title_len": 76,
+      "meta_description": "can adults improve neuroplasticity? what it is, whether it is good or bad, whether it fades if unused, and the five habits with the best evidence.",
+      "desc_len": 146,
+      "h1": [
+        "Neuroplasticity in Adults: What It Is and How to Improve It"
+      ],
+      "h1_count": 1,
+      "word_count": 2557,
+      "canonical": "https://savemybrain.in/blogs/resources/what-is-neuroplasticity-can-adults-actually-improve-it",
+      "inlinks": 1,
+      "outlinks": 15,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/what-to-look-for-when-buying-supplements-india-specific-checklist",
+      "final_url": "https://savemybrain.in/blogs/resources/what-to-look-for-when-buying-supplements-india-specific-checklist",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "buying supplements in India: the 60-second label checklist \u2013 save my brain.",
+      "title_len": 75,
+      "meta_description": "FSSAI licence, human evidence, the real dose: what to check on any supplement label in India before you buy. a 60-second checklist, every source linked.",
+      "desc_len": 152,
+      "h1": [
+        "How to Choose a Supplement in India: The Label Checklist"
+      ],
+      "h1_count": 1,
+      "word_count": 2952,
+      "canonical": "https://savemybrain.in/blogs/resources/what-to-look-for-when-buying-supplements-india-specific-checklist",
+      "inlinks": 9,
+      "outlinks": 19,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/blogs/resources/why-is-your-brain-exhausted-after-a-day-at-your-desk",
+      "final_url": "https://savemybrain.in/blogs/resources/why-is-your-brain-exhausted-after-a-day-at-your-desk",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Why Is Your Brain Exhausted Even Without Physical Work? \u2013 save my brain.",
+      "title_len": 72,
+      "meta_description": "Mental exhaustion is biologically real. Learn why cognitive work, decision fatigue, emotional labour, and information overload can make your brain feel drained.",
+      "desc_len": 160,
+      "h1": [
+        "Why Is Your Brain Exhausted Even Without Physical Work?"
+      ],
+      "h1_count": 1,
+      "word_count": 2184,
+      "canonical": "https://savemybrain.in/blogs/resources/why-is-your-brain-exhausted-after-a-day-at-your-desk",
+      "inlinks": 3,
+      "outlinks": 15,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/cart",
+      "final_url": "https://savemybrain.in/cart",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Your Shopping Cart \u2013 save my brain.",
+      "title_len": 35,
+      "meta_description": null,
+      "desc_len": 0,
+      "h1": [
+        "Your cart"
+      ],
+      "h1_count": 1,
+      "word_count": 55,
+      "canonical": "https://savemybrain.in/cart",
+      "inlinks": 61,
+      "outlinks": 15,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/collections/all",
+      "final_url": "https://savemybrain.in/collections/all",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Products \u2013 save my brain.",
+      "title_len": 25,
+      "meta_description": null,
+      "desc_len": 0,
+      "h1": [
+        "Collection: Products"
+      ],
+      "h1_count": 1,
+      "word_count": 299,
+      "canonical": "https://savemybrain.in/collections/all",
+      "inlinks": 8,
+      "outlinks": 16,
+      "images_total": 3,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/pages/about-us",
+      "final_url": "https://savemybrain.in/pages/about-us",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "save my brain. | nootropics made by doctors, not marketers",
+      "title_len": 58,
+      "meta_description": "the team behind focus.: BacoMind\u00ae brahmi, L-theanine + natural caffeine and B vitamins. our rule: if we can't show you the study, it's not in.",
+      "desc_len": 142,
+      "h1": [
+        "Made by doctors, for minds that live on screens."
+      ],
+      "h1_count": 1,
+      "word_count": 881,
+      "canonical": "https://savemybrain.in/pages/about-us",
+      "inlinks": 61,
+      "outlinks": 14,
+      "images_total": 7,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "AboutPage",
+        "BreadcrumbList",
+        "Organization",
+        "Person",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/pages/bacomind",
+      "final_url": "https://savemybrain.in/pages/bacomind",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "BacoMind\u00ae | the clinically studied brahmi extract in focus. \u2013 save my brain.",
+      "title_len": 76,
+      "meta_description": "BacoMind\u00ae is a standardised brahmi (Bacopa monnieri) extract, studied in people for memory and attention. the trials, the 300 mg dose and its safety.",
+      "desc_len": 149,
+      "h1": [
+        "BacoMind\u00ae"
+      ],
+      "h1_count": 1,
+      "word_count": 2120,
+      "canonical": "https://savemybrain.in/pages/bacomind",
+      "inlinks": 61,
+      "outlinks": 14,
+      "images_total": 6,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/pages/brain-quiz",
+      "final_url": "https://savemybrain.in/pages/brain-quiz",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "brain quiz | a free 3-minute focus self-check \u2013 save my brain.",
+      "title_len": 62,
+      "meta_description": "how sharp is your focus, really? a free 3-minute self-check on attention, stress and sleep, with a simple brain profile at the end.",
+      "desc_len": 131,
+      "h1": [
+        "How\u2019s your focus really doing?"
+      ],
+      "h1_count": 1,
+      "word_count": 234,
+      "canonical": "https://savemybrain.in/pages/brain-quiz",
+      "inlinks": 61,
+      "outlinks": 15,
+      "images_total": 1,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/pages/corporate",
+      "final_url": "https://savemybrain.in/pages/corporate",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Corporate gifting: focus. for your team | save my brain.",
+      "title_len": 56,
+      "meta_description": "Gift your team focus this festive season. Better pricing on bulk orders, free shipping across India, and a free 45-minute no-screen well-being session.",
+      "desc_len": 151,
+      "h1": [
+        "Help your team get into their most focused selves."
+      ],
+      "h1_count": 1,
+      "word_count": 477,
+      "canonical": "https://savemybrain.in/pages/corporate",
+      "inlinks": 1,
+      "outlinks": 15,
+      "images_total": 8,
+      "images_missing_alt": 7,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/pages/digital-wellbeing-consultation",
+      "final_url": "https://savemybrain.in/pages/digital-wellbeing-consultation",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "digital wellbeing consultation | phone overuse and focus \u2013 save my brain.",
+      "title_len": 73,
+      "meta_description": "phone overuse, screen overload, scattered focus, burnout: one-on-one sessions with Dr. Kruti Trivedi Abhyankar, B.H.M.S. leave with a clear, personal plan.",
+      "desc_len": 155,
+      "h1": [
+        "Digital Wellbeing Consultation",
+        "Rebuild your relationship with your screen."
+      ],
+      "h1_count": 2,
+      "word_count": 963,
+      "canonical": "https://savemybrain.in/pages/digital-wellbeing-consultation",
+      "inlinks": 61,
+      "outlinks": 14,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "Person",
+        "Service",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/pages/impact",
+      "final_url": "https://savemybrain.in/pages/impact",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "1% for mental health | the save my brain. impact pledge",
+      "title_len": 55,
+      "meta_description": "1% of our profit, every year, goes to organisations making mental well-being and brain health easier to reach in India.",
+      "desc_len": 119,
+      "h1": [
+        "1% of our profit goes to mental health in India."
+      ],
+      "h1_count": 1,
+      "word_count": 638,
+      "canonical": "https://savemybrain.in/pages/impact",
+      "inlinks": 61,
+      "outlinks": 14,
+      "images_total": 4,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/pages/ingredients",
+      "final_url": "https://savemybrain.in/pages/ingredients",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "focus. ingredients | BacoMind\u00ae, L-theanine, caffeine, B vitamins \u2013 save my brain.",
+      "title_len": 81,
+      "meta_description": "BacoMind\u00ae brahmi 300 mg, L-theanine 80 mg, natural caffeine 40 mg and vitamins B6, B9 and B12. what each does, why that dose, and the human studies.",
+      "desc_len": 148,
+      "h1": [
+        "Six ingredients. Every dose on the label."
+      ],
+      "h1_count": 1,
+      "word_count": 1365,
+      "canonical": "https://savemybrain.in/pages/ingredients",
+      "inlinks": 61,
+      "outlinks": 14,
+      "images_total": 7,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "DietarySupplement",
+        "FAQPage",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/pages/memory-challenge",
+      "final_url": "https://savemybrain.in/pages/memory-challenge",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "cognitive challenge | test memory and focus in 4 minutes \u2013 save my brain.",
+      "title_len": 73,
+      "meta_description": "memory, recall, focus: test all three in about four minutes, with word recall, pattern memory and number span. set your baseline, retest every 30 days.",
+      "desc_len": 151,
+      "h1": [
+        "How sharp is your brain today?"
+      ],
+      "h1_count": 1,
+      "word_count": 428,
+      "canonical": "https://savemybrain.in/pages/memory-challenge",
+      "inlinks": 61,
+      "outlinks": 14,
+      "images_total": 1,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/pages/nootropics101",
+      "final_url": "https://savemybrain.in/pages/nootropics101",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "nootropics 101 | 70 ingredients, rated on the evidence \u2013 save my brain.",
+      "title_len": 71,
+      "meta_description": "nootropics, without the hype: 70 ingredients for focus, memory, stress and sleep, each with its human evidence, studied dose and FSSAI status.",
+      "desc_len": 142,
+      "h1": [
+        "understand the ingredients that push your brain to perform better."
+      ],
+      "h1_count": 1,
+      "word_count": 1121,
+      "canonical": "https://savemybrain.in/pages/nootropics101",
+      "inlinks": 2,
+      "outlinks": 16,
+      "images_total": 1,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/pages/nootropics101?goal=calm",
+      "final_url": "https://savemybrain.in/pages/nootropics101?goal=calm",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "nootropics 101 | 70 ingredients, rated on the evidence \u2013 save my brain.",
+      "title_len": 71,
+      "meta_description": "nootropics, without the hype: 70 ingredients for focus, memory, stress and sleep, each with its human evidence, studied dose and FSSAI status.",
+      "desc_len": 142,
+      "h1": [
+        "understand the ingredients that push your brain to perform better."
+      ],
+      "h1_count": 1,
+      "word_count": 1121,
+      "canonical": "https://savemybrain.in/pages/nootropics101",
+      "inlinks": 1,
+      "outlinks": 16,
+      "images_total": 1,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/pages/nootropics101?goal=energy",
+      "final_url": "https://savemybrain.in/pages/nootropics101?goal=energy",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "nootropics 101 | 70 ingredients, rated on the evidence \u2013 save my brain.",
+      "title_len": 71,
+      "meta_description": "nootropics, without the hype: 70 ingredients for focus, memory, stress and sleep, each with its human evidence, studied dose and FSSAI status.",
+      "desc_len": 142,
+      "h1": [
+        "understand the ingredients that push your brain to perform better."
+      ],
+      "h1_count": 1,
+      "word_count": 1121,
+      "canonical": "https://savemybrain.in/pages/nootropics101",
+      "inlinks": 1,
+      "outlinks": 16,
+      "images_total": 1,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/pages/nootropics101?goal=focus",
+      "final_url": "https://savemybrain.in/pages/nootropics101?goal=focus",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "nootropics 101 | 70 ingredients, rated on the evidence \u2013 save my brain.",
+      "title_len": 71,
+      "meta_description": "nootropics, without the hype: 70 ingredients for focus, memory, stress and sleep, each with its human evidence, studied dose and FSSAI status.",
+      "desc_len": 142,
+      "h1": [
+        "understand the ingredients that push your brain to perform better."
+      ],
+      "h1_count": 1,
+      "word_count": 1121,
+      "canonical": "https://savemybrain.in/pages/nootropics101",
+      "inlinks": 1,
+      "outlinks": 16,
+      "images_total": 1,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/pages/nootropics101?goal=memory",
+      "final_url": "https://savemybrain.in/pages/nootropics101?goal=memory",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "nootropics 101 | 70 ingredients, rated on the evidence \u2013 save my brain.",
+      "title_len": 71,
+      "meta_description": "nootropics, without the hype: 70 ingredients for focus, memory, stress and sleep, each with its human evidence, studied dose and FSSAI status.",
+      "desc_len": 142,
+      "h1": [
+        "understand the ingredients that push your brain to perform better."
+      ],
+      "h1_count": 1,
+      "word_count": 1121,
+      "canonical": "https://savemybrain.in/pages/nootropics101",
+      "inlinks": 1,
+      "outlinks": 16,
+      "images_total": 1,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/pages/nootropics101?goal=mood",
+      "final_url": "https://savemybrain.in/pages/nootropics101?goal=mood",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "nootropics 101 | 70 ingredients, rated on the evidence \u2013 save my brain.",
+      "title_len": 71,
+      "meta_description": "nootropics, without the hype: 70 ingredients for focus, memory, stress and sleep, each with its human evidence, studied dose and FSSAI status.",
+      "desc_len": 142,
+      "h1": [
+        "understand the ingredients that push your brain to perform better."
+      ],
+      "h1_count": 1,
+      "word_count": 1121,
+      "canonical": "https://savemybrain.in/pages/nootropics101",
+      "inlinks": 1,
+      "outlinks": 16,
+      "images_total": 1,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/pages/nootropics101?goal=sleep",
+      "final_url": "https://savemybrain.in/pages/nootropics101?goal=sleep",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "nootropics 101 | 70 ingredients, rated on the evidence \u2013 save my brain.",
+      "title_len": 71,
+      "meta_description": "nootropics, without the hype: 70 ingredients for focus, memory, stress and sleep, each with its human evidence, studied dose and FSSAI status.",
+      "desc_len": 142,
+      "h1": [
+        "understand the ingredients that push your brain to perform better."
+      ],
+      "h1_count": 1,
+      "word_count": 1121,
+      "canonical": "https://savemybrain.in/pages/nootropics101",
+      "inlinks": 1,
+      "outlinks": 16,
+      "images_total": 1,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/pages/privacy-policy",
+      "final_url": "https://savemybrain.in/pages/privacy-policy",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "privacy policy | save my brain.",
+      "title_len": 31,
+      "meta_description": "how save my brain. collects and uses your data on this website, including orders, sign-ups and the brain quiz, and the rights you have over it.",
+      "desc_len": 143,
+      "h1": [
+        "Privacy Policy"
+      ],
+      "h1_count": 1,
+      "word_count": 1700,
+      "canonical": "https://savemybrain.in/pages/privacy-policy",
+      "inlinks": 1,
+      "outlinks": 15,
+      "images_total": 1,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/pages/resources",
+      "final_url": "https://savemybrain.in/pages/resources",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "nootropics, focus and brain fog | the save my brain. library",
+      "title_len": 60,
+      "meta_description": "focus, brain fog, sleep, stress, screens and nootropics, explained on the evidence. researched by our doctor-led team, every source linked. no hype.",
+      "desc_len": 148,
+      "h1": [
+        "The brain health library"
+      ],
+      "h1_count": 1,
+      "word_count": 2098,
+      "canonical": "https://savemybrain.in/pages/resources",
+      "inlinks": 61,
+      "outlinks": 49,
+      "images_total": 2,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/policies/contact-information",
+      "final_url": "https://savemybrain.in/policies/contact-information",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Contact information \u2013 save my brain.",
+      "title_len": 36,
+      "meta_description": null,
+      "desc_len": 0,
+      "h1": [
+        "Contact information"
+      ],
+      "h1_count": 1,
+      "word_count": 123,
+      "canonical": "https://savemybrain.in/policies/contact-information",
+      "inlinks": 1,
+      "outlinks": 15,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/policies/privacy-policy",
+      "final_url": "https://savemybrain.in/policies/privacy-policy",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Privacy policy \u2013 save my brain.",
+      "title_len": 31,
+      "meta_description": null,
+      "desc_len": 0,
+      "h1": [
+        "Privacy policy"
+      ],
+      "h1_count": 1,
+      "word_count": 2290,
+      "canonical": "https://savemybrain.in/policies/privacy-policy",
+      "inlinks": 61,
+      "outlinks": 15,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/policies/refund-policy",
+      "final_url": "https://savemybrain.in/policies/refund-policy",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Refund policy \u2013 save my brain.",
+      "title_len": 30,
+      "meta_description": null,
+      "desc_len": 0,
+      "h1": [
+        "Refund policy"
+      ],
+      "h1_count": 1,
+      "word_count": 228,
+      "canonical": "https://savemybrain.in/policies/refund-policy",
+      "inlinks": 61,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/policies/shipping-policy",
+      "final_url": "https://savemybrain.in/policies/shipping-policy",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Shipping policy \u2013 save my brain.",
+      "title_len": 32,
+      "meta_description": null,
+      "desc_len": 0,
+      "h1": [
+        "Shipping policy"
+      ],
+      "h1_count": 1,
+      "word_count": 190,
+      "canonical": "https://savemybrain.in/policies/shipping-policy",
+      "inlinks": 61,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/policies/terms-of-service",
+      "final_url": "https://savemybrain.in/policies/terms-of-service",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Terms of service \u2013 save my brain.",
+      "title_len": 33,
+      "meta_description": null,
+      "desc_len": 0,
+      "h1": [
+        "Terms of service"
+      ],
+      "h1_count": 1,
+      "word_count": 699,
+      "canonical": "https://savemybrain.in/policies/terms-of-service",
+      "inlinks": 61,
+      "outlinks": 14,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/products/focus",
+      "final_url": "https://savemybrain.in/products/focus",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "focus. | BacoMind\u00ae brahmi, L-theanine, caffeine + B vitamins \u2013 save my brain.",
+      "title_len": 77,
+      "meta_description": "BacoMind\u00ae brahmi 300 mg, L-theanine 80 mg + natural caffeine 40 mg and B vitamins (B6, B9, B12): calm, clear focus in one daily capsule. 100% veg.",
+      "desc_len": 146,
+      "h1": [
+        "Calm focus today. Sharper every week."
+      ],
+      "h1_count": 1,
+      "word_count": 1645,
+      "canonical": "https://savemybrain.in/products/focus",
+      "inlinks": 61,
+      "outlinks": 15,
+      "images_total": 35,
+      "images_missing_alt": 22,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "Product",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://savemybrain.in/products/focus-student",
+      "final_url": "https://savemybrain.in/products/focus-student",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "focus. student pack | save my brain.",
+      "title_len": 36,
+      "meta_description": "BacoMind\u00ae brahmi 300 mg, L-theanine 80 mg + natural caffeine 40 mg and B vitamins (B6, B9, B12): calm, clear focus in one daily capsule. 100% veg.",
+      "desc_len": 146,
+      "h1": [
+        "Prep is won on ordinary days."
+      ],
+      "h1_count": 1,
+      "word_count": 1030,
+      "canonical": "https://savemybrain.in/products/focus-student",
+      "inlinks": 1,
+      "outlinks": 15,
+      "images_total": 35,
+      "images_missing_alt": 25,
+      "schema_types": [
+        "BreadcrumbList",
+        "Organization",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    }
+  ]
+}
