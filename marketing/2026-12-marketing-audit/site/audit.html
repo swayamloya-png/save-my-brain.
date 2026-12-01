@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SMB Marketing Audit</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Newsreader:opsz,wght@6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+
+<header class="band hero">
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="index.html">save my brain. marketing handbook</a>
+      <nav class="nav"><a href="index.html">Start</a><a href="audit.html" aria-current="page">1 · Audit</a><a href="plan.html">2 · 30-day plan</a><a href="meta.html">3 · Meta Campaign 2</a></nav>
+    </div>
+    <span class="draft">Draft audit · 1 Dec 2026 · last 60 days of Shopify data</span>
+    <h1>People are clicking. The page and the offer aren't convincing them to buy.</h1>
+    <p class="lede">Out of every 1,000 visits, how many become an order? It depends heavily on where the visitor came from:</p>
+    <div class="bars" aria-label="Conversion rate by traffic source">
+      <div class="bar"><span>Direct (friends, family, word of mouth)</span><div class="track"><div class="fill" style="width:100%"></div></div><span class="v">6.1 per 1,000</span></div>
+      <div class="bar"><span>Google search</span><div class="track"><div class="fill dim" style="width:61%"></div></div><span class="v">3.7 per 1,000</span></div>
+      <div class="bar"><span>All social media</span><div class="track"><div class="fill dim" style="width:26%"></div></div><span class="v">1.6 per 1,000</span></div>
+      <div class="bar"><span>Meta ads (Campaign 1)</span><div class="track"><div class="fill dim" style="width:1%"></div></div><span class="v">0 per 1,000</span></div>
+    </div>
+    <p class="lede" style="font-size:15px">4,647 visits → 21 orders (about 19 were real paid orders: one was a ₹1 internal test, one shows ₹0). About 1,570 visits came from Meta ads and produced 0 orders.</p>
+  </div>
+</header>
+
+<main class="band"><div class="wrap">
+  <nav class="toc" aria-label="Sections"><a href="#top5">Top 5 findings</a><a href="#cro">1 · Website & tracking</a><a href="#offer">2 · Offers & pricing</a><a href="#meta">3 · Meta ads</a><a href="#ig">4 · Instagram & creators</a><a href="#ret">5 · Email & WhatsApp</a><a href="#verify">To verify</a><a href="#words">Jargon buster</a></nav>
+
+  <section id="top5">
+    <h2 style="margin-top:28px">The five things that matter most</h2>
+    <div class="grid2">
+      <div class="card find"><span class="num">1</span><div><h3 style="margin:0">Meta ads brought low-quality clicks <span class="tag t-red">Critical</span></h3><p>About 1,085 visits from Campaign 1 ads produced <b>zero</b> add-to-carts. Even a weak page normally gets a few. Each visit cost only about ₹4–5, which usually means accidental or curiosity taps, often from cheap placements like Audience Network (ads inside other apps) and from students.</p><p class="plain">The ad got the tap, but from people who were never going to buy.</p></div></div>
+      <div class="card find"><span class="num">2</span><div><h3 style="margin:0">3 out of 4 people quit at checkout <span class="tag t-red">Critical</span></h3><p>80 visits reached the payment page and only 20 paid. Checkout is prepaid only (UPI and cards through Razorpay), with no cash on delivery.</p><p class="plain">People wanted it enough to start paying, then got cold feet. Trust and payment options are the likely reasons.</p></div></div>
+      <div class="card find"><span class="num">3</span><div><h3 style="margin:0">No proof at the moment of decision <span class="tag t-red">Critical</span></h3><p>The product page shows 0 buyer reviews (Judge.me is installed but hidden). Instagram has about 230 followers. Refunds only cover "damaged or wrong" products.</p><p class="plain">A new brand at ₹899 needs other people's word and a safety net. Right now it has neither.</p></div></div>
+      <div class="card find"><span class="num">4</span><div><h3 style="margin:0">The page pushes the wrong pack <span class="tag t-amb">High</span></h3><p>1-month (₹899) is pre-selected. Only 1 of 21 orders was a 3-month pack, and that's the only pack that comfortably pays for an ad. The 10% code is hidden behind an email form, and a second 5% code is also live.</p><p class="plain">We make the least profit on the option we show first.</p></div></div>
+      <div class="card find"><span class="num">5</span><div><h3 style="margin:0">No follow-up after people buy <span class="tag t-amb">High</span></h3><p>There's no review request, no "how to take it" guide and no reorder reminder. November's 1-month buyers run out between about 10 and 25 December.</p><p class="plain">The cheapest sale this month is the second jar for someone who already bought.</p></div></div>
+      <div class="card"><h3 style="margin-top:0">What's already good <span class="tag t-ok">Keep</span></h3><ul style="padding-left:18px;margin:0">
+        <li>The product page loads in about 2 seconds on a phone.</li><li>Price, headline and a sticky "Add to cart" bar are visible without scrolling.</li><li>The copy is clear and on-brand: "Calm focus today. Sharper every week."</li><li>The student page is clean and well-written.</li><li>The Meta pixel, Google tags and Microsoft Clarity (screen recordings) are installed.</li></ul></div>
+    </div>
+  </section>
+
+  <section id="cro">
+    <h2 style="margin-top:40px">1 · Website (CRO) and conversion tracking</h2>
+    <p class="plain">CRO means "conversion rate optimisation": changing the page so more visitors buy. Conversion tracking means making sure Meta and Google are told correctly when someone buys, so their AI can find more people like them.</p>
+
+    <h3>Where visitors land and what they do (60 days)</h3>
+    <div class="scroll"><table class="stack"><thead><tr><th>Page</th><th class="n">Visits</th><th class="n">Left immediately</th><th class="n">Added to cart</th><th class="n">Orders</th></tr></thead><tbody>
+      <tr><td data-l="Page">Product page, phone</td><td class="n" data-l="Visits">1,656</td><td class="n" data-l="Left">63%</td><td class="n" data-l="Cart">16</td><td class="n" data-l="Orders">7</td></tr>
+      <tr><td data-l="Page">Product page, computer</td><td class="n" data-l="Visits">165</td><td class="n" data-l="Left">77%</td><td class="n" data-l="Cart">6</td><td class="n" data-l="Orders">0</td></tr>
+      <tr><td data-l="Page">Homepage, computer</td><td class="n" data-l="Visits">1,048</td><td class="n" data-l="Left">84%</td><td class="n" data-l="Cart">5</td><td class="n" data-l="Orders">1</td></tr>
+      <tr><td data-l="Page">Old waitlist page</td><td class="n" data-l="Visits">589</td><td class="n" data-l="Left">66–70%</td><td class="n" data-l="Cart">1</td><td class="n" data-l="Orders">1</td></tr>
+      <tr><td data-l="Page">Student page, phone</td><td class="n" data-l="Visits">76</td><td class="n" data-l="Left">46%</td><td class="n" data-l="Cart">1</td><td class="n" data-l="Orders">0</td></tr>
+    </tbody></table></div>
+    <div class="warn"><b>Two oddities.</b> 382 ad visits landed on the old <i>waitlist</i> page, so check that no ad, bio link or story highlight still points there. The 1,048 computer visits to the homepage with 84% leaving look like bots, not people, so ignore them when judging the site.</div>
+
+    <h3>What to fix on the product page</h3>
+    <div class="scroll"><table class="stack"><thead><tr><th>#</th><th>Problem</th><th>Why it hurts</th><th>Fix</th><th>Status</th></tr></thead><tbody>
+      <tr><td data-l="#">C1</td><td data-l="Problem">No buyer reviews shown; Judge.me hidden</td><td data-l="Why">Cold visitors have nothing to trust</td><td data-l="Fix">Show the Judge.me widget once there are 5+ reviews. Until then, label the tester quotes "Received free product as early testers. Individual experiences vary."</td><td data-l="Status"><span class="tag t-red">Red</span></td></tr>
+      <tr><td data-l="#">C2</td><td data-l="Problem">1-month is pre-selected</td><td data-l="Why">Anchors buyers on the least profitable pack</td><td data-l="Fix">Pre-select 3 months: "₹25/day · the full 12-week course". Keep 1-month one tap away.</td><td data-l="Status"><span class="tag t-red">Red</span></td></tr>
+      <tr><td data-l="#">C3</td><td data-l="Problem">First photo says "THINK CLEAR, THINK FOCUS." with a woman on a pile of books and the typo "focus ,"</td><td data-l="Why">Breaks brand rules (caps), looks like a student page, product is small</td><td data-l="Fix">Swap for the box on an office desk, or the phone-dock ritual photo</td><td data-l="Status"><span class="tag t-amb">Amber</span></td></tr>
+      <tr><td data-l="#">C4</td><td data-l="Problem">"without the jitters or the crash"</td><td data-l="Why">Absolute claim; amber on our compliance list, and Meta checks that ad and page match</td><td data-l="Fix">"Calm and switched on, without the jittery edge of strong coffee."</td><td data-l="Status"><span class="tag t-amb">Amber</span></td></tr>
+      <tr><td data-l="#">C5</td><td data-l="Problem">"Individual experiences vary" missing on the main page</td><td data-l="Why">Required next to "felt within the hour" and testimonials</td><td data-l="Fix">Add it under the testimonials and the "how it works" block</td><td data-l="Status"><span class="tag t-amb">Amber</span></td></tr>
+      <tr><td data-l="#">C6</td><td data-l="Problem">10% code hidden behind an email form</td><td data-l="Why">An extra step for people arriving from an ad</td><td data-l="Fix">For ad traffic, use the link <code>savemybrain.in/discount/focus2026?redirect=/products/focus</code>, which applies the code automatically</td><td data-l="Status"><span class="tag t-amb">Amber</span></td></tr>
+      <tr><td data-l="#">C7</td><td data-l="Problem">Refund only if damaged or wrong</td><td data-l="Why">Doesn't answer "what if it doesn't work for me?"</td><td data-l="Fix">The "course promise" offer (section 2)</td><td data-l="Status"><span class="tag t-amb">Amber</span></td></tr>
+      <tr><td data-l="#">C8</td><td data-l="Problem">No cash on delivery</td><td data-l="Why">Many Indian shoppers won't prepay an unknown brand</td><td data-l="Fix">COD test in Week 3 (section 2)</td><td data-l="Status"><span class="tag t-amb">Amber</span></td></tr>
+      <tr><td data-l="#">C9</td><td data-l="Problem">Student pack uses the same SKU codes as the main pack</td><td data-l="Why">Sales reports and stock can't tell them apart</td><td data-l="Fix">Rename to FOCUS-S-1M / 2M / 3M</td><td data-l="Status"><span class="tag t-info">Low</span></td></tr>
+    </tbody></table></div>
+    <p class="good"><b>Free tool you already have:</b> Microsoft Clarity records real visitors' screens. Filter by visitors from Instagram ads and by people who reached checkout but didn't pay, then watch 30 of each. Two hours of watching beats weeks of guessing.</p>
+
+    <h3>Tracking check</h3>
+    <div class="scroll"><table class="stack"><thead><tr><th>What</th><th>What I found</th><th>Status</th></tr></thead><tbody>
+      <tr><td data-l="What">Meta pixel</td><td data-l="Found">Installed through Shopify's Facebook &amp; Instagram app (pixel 2198607840873033). The website theme also loads Meta's code a second time for the popup sign-up.</td><td data-l="Status"><span class="tag t-amb">To verify</span></td></tr>
+      <tr><td data-l="What">Conversions API (CAPI)</td><td data-l="Found">Couldn't check. CAPI sends purchases from Shopify's server, so ad blockers and iPhone privacy can't hide them.</td><td data-l="Status"><span class="tag t-amb">To verify</span></td></tr>
+      <tr><td data-l="What">Google tags</td><td data-l="Found">Three tags (GA4, Google Ads, Google tag). Fine for now.</td><td data-l="Status"><span class="tag t-ok">OK</span></td></tr>
+      <tr><td data-l="What">Link tags (UTMs)</td><td data-l="Found">Campaign 1 mixed number codes with names, which makes Shopify reports hard to read</td><td data-l="Status"><span class="tag t-amb">Fix in C2</span></td></tr>
+    </tbody></table></div>
+    <p class="plain">The pixel is a tiny piece of Meta code on your website that tells Meta "someone viewed, added to cart, bought". If it's broken, Meta's AI learns from wrong information, and part of Campaign 1's "0 purchases" might even be a measurement problem. I couldn't open facebook.com from my sandbox, so you have to check it in Events Manager. The steps are in the Meta guide, Part A.</p>
+  </section>
+
+  <section id="offer">
+    <h2 style="margin-top:40px">2 · Offers and pricing</h2>
+    <div class="grid2">
+      <div class="card"><h3>What sold (60 days)</h3><p>19 of 21 orders were 1-month packs. 1 was a 3-month pack. 1 was a 2-month pack showing ₹0 (to verify: gift or manual?).</p><p>Codes used: FOCUS549 ×4, WELCOME5 ×4, no code ×4, SCAN10 ×2, focus2026 ×3, FOCUS649 ×1, SCAN5 ×1.</p></div>
+      <div class="card"><h3>Profit per order (before ads)</h3><p>1 month at ₹899: about ₹395–445. 3 months at ₹2,292: about ₹1,100.</p><p class="plain">You can spend up to about ₹400 in ads to win a 1-month buyer, but up to about ₹1,000 for a 3-month buyer. That's why ads must sell the 3-month pack.</p></div>
+    </div>
+    <h3>Problems found</h3>
+    <div class="scroll"><table class="stack"><thead><tr><th>Problem</th><th>Risk</th><th>Status</th></tr></thead><tbody>
+      <tr><td data-l="Problem">Two "welcome" codes live: focus2026 (10%) and WELCOME5 (5%, titled "Welcome popup")</td><td data-l="Risk">Confusing; mixed messages</td><td data-l="Status"><span class="tag t-amb">Decide one</span></td></tr>
+      <tr><td data-l="Problem">Corporate discount titled "₹699 a bottle" gives ₹150 off ₹899, which is ₹749</td><td data-l="Risk">Promising one price and charging another is a consumer-law risk and loses B2B deals</td><td data-l="Status"><span class="tag t-red">To verify</span></td></tr>
+      <tr><td data-l="Problem">Unused codes FOCUS599, FOCUS764, FOCUS799 still active</td><td data-l="Risk">Could leak to coupon sites</td><td data-l="Status"><span class="tag t-amb">Expire</span></td></tr>
+      <tr><td data-l="Problem">No reason to buy 3 months except price per day</td><td data-l="Risk">The real reason (BacoMind® was studied over 12 weeks) isn't sold as a "course"</td><td data-l="Status"><span class="tag t-amb">Fix</span></td></tr>
+    </tbody></table></div>
+    <h3>Recommended offers</h3>
+    <div class="grid2">
+      <div class="card"><span class="tag t-ok">Do now</span><h3>O1 · "The 12-week course"</h3><p>Pre-select the 3-month pack and call it a course: "₹25/day · 3 jars, one a month · the 12 weeks BacoMind® was studied over". With focus2026: ₹2,063 (₹23/day).</p></div>
+      <div class="card"><span class="tag t-amb">Dr. Annie decides</span><h3>O2 · The course promise</h3><p>"Try the first jar. If focus. isn't for you, send back jars 2 and 3 unopened within 30 days of delivery for a refund of what you paid for them."</p><p class="plain">Our worst case is losing one jar (about ₹250) plus shipping. It removes the buyer's biggest fear without making any health claim.</p></div>
+      <div class="card"><span class="tag t-amb">Test</span><h3>O3 · A gift, not a discount</h3><p>Free 15-minute digital-wellbeing call with Dr. Kruti Abhyankar with every 3-month pack. Check how many calls she can take in December first.</p></div>
+      <div class="card"><span class="tag t-ok">Do now</span><h3>O4 · One public code</h3><p>Keep only <b>focus2026 (10%)</b> on the website. Keep WELCOME5 for offline use only.</p></div>
+      <div class="card"><span class="tag t-amb">Week 3 test</span><h3>O5 · Cash on delivery</h3><p>Turn on COD for 1-month only, with a ₹49 COD fee shown upfront, for 2 weeks. Stop if more than 1 in 4 COD parcels come back unaccepted.</p></div>
+      <div class="card"><span class="tag t-ok">Week 2</span><h3>O6 · "Complete your 12 weeks"</h3><p>For November's 1-month buyers: 2 more jars at ₹764 each (the 3-month price), with a private code and a real deadline.</p></div>
+    </div>
+    <p class="stop"><b>Never:</b> fake countdown timers, "only 3 left" (we have 878 jars), or stacking codes. Indian consumer law (CCPA dark-pattern rules) bans these, and they cheapen a doctor-led brand.</p>
+  </section>
+
+  <section id="meta">
+    <h2 style="margin-top:40px">3 · Meta ads: what Campaign 1 taught us</h2>
+    <div class="scroll"><table class="stack"><thead><tr><th>Lesson</th><th>Evidence</th><th>What Campaign 2 does</th></tr></thead><tbody>
+      <tr><td data-l="Lesson">Cheap clicks ≠ buyers</td><td data-l="Evidence">~₹4–5 per visit, 0 add-to-carts from ~1,085 tagged visits</td><td data-l="Do">Block Audience Network; judge on checkouts, not clicks</td></tr>
+      <tr><td data-l="Lesson">Students click, professionals buy</td><td data-l="Evidence">Aspirant ads got 2–3× the clicks; nobody converted</td><td data-l="Do">Separate small aspirant campaign with its own budget, so it can't eat the professional budget</td></tr>
+      <tr><td data-l="Lesson">Ads had no price, offer or product</td><td data-l="Evidence">"Dear aspirants" ad: curiosity only</td><td data-l="Do">Every ad: pain → how it works → proof → price → button</td></tr>
+      <tr><td data-l="Lesson">Too little data to optimise for "Purchase"</td><td data-l="Evidence">Meta's AI needs dozens of purchases a week to learn</td><td data-l="Do">Optimise for "Initiate checkout" first, judge on purchases</td></tr>
+      <tr><td data-l="Lesson">Only static images</td><td data-l="Evidence">No founder or ritual video</td><td data-l="Do">Lead with Dr. Annie's founder video and the phone-in-the-box reel</td></tr>
+      <tr><td data-l="Lesson">Compliance slips</td><td data-l="Evidence">Typos, "no crash", competitor-looking bottle, undisclosed free samples</td><td data-l="Do">Claims check on every ad before launch</td></tr>
+    </tbody></table></div>
+    <p class="good">The full click-by-click setup is in <a href="meta.html"><b>document 3 · Meta Campaign 2 setup guide</b></a>.</p>
+  </section>
+
+  <section id="ig">
+    <h2 style="margin-top:40px">4 · Instagram growth and creators</h2>
+    <div class="grid2">
+      <div class="card"><h3>Goal: ~230 → 1,000 followers in 30 days</h3><p>More followers make ads look trustworthy when someone taps your profile. I can't see Instagram Insights, so current reach is to verify.</p>
+        <p><span class="tag t-red">Avoid</span> Giveaways ("follow and tag 3 friends") bring followers who never buy. Bought followers kill reach.</p>
+        <p><span class="tag t-ok">Works</span> Dr. Annie on camera every week · Collab posts with small creators (the post appears on both profiles) · the free Cognitive Challenge as a reason to follow · one small boost on the best reel.</p></div>
+      <div class="card"><h3>Weekly content (about 4 hours)</h3>
+        <div class="scroll" style="margin:0"><table><thead><tr><th>Type</th><th class="n">Per week</th></tr></thead><tbody>
+        <tr><td>Doctor myth-busting reel (Dr. Annie, 30–45 s)</td><td class="n">2</td></tr>
+        <tr><td>Relatable desk / office moment ("3:30 pm. Third chai.")</td><td class="n">1</td></tr>
+        <tr><td>Phone-in-the-box ritual reel or story</td><td class="n">1</td></tr>
+        <tr><td>Stories with polls, quizzes, Challenge link</td><td class="n">5–7</td></tr>
+        </tbody></table></div></div>
+    </div>
+    <h3>Creator programme: "focus. founding creators"</h3>
+    <div class="grid3">
+      <div class="card"><h3>Who</h3><p>10–15 creators with about 10,000–100,000 followers: productivity, office life, startups, CAT/UPSC/GMAT prep (graduate level only), evidence-based wellness. Creator and audience must be 18+. Never JEE, NEET or school creators.</p></div>
+      <div class="card"><h3>Deal</h3><p>Free product + a session with Dr. Kruti + commission on their own code. Ask the top 3 for paid quotes; I don't have verified Indian rate cards, so budget is to confirm.</p></div>
+      <div class="card"><h3>Rules they must follow</h3><p><b>#ad / Paid partnership</b> on every post, even when it's barter only (ASCI rule). No "proven", "cures", "no side effects", "crack UPSC with this". We check every post before it goes live.</p></div>
+    </div>
+  </section>
+
+  <section id="ret">
+    <h2 style="margin-top:40px">5 · Email and WhatsApp (retention)</h2>
+    <p class="plain">Retention means getting people who already bought, or already gave their email, to buy again. It costs far less than finding new people through ads.</p>
+    <div class="scroll"><table class="stack"><thead><tr><th>Automation</th><th>When it runs</th><th>Messages</th><th>Goal</th></tr></thead><tbody>
+      <tr><td data-l="Automation"><b>Abandoned checkout</b></td><td data-l="When">Started checkout, didn't pay (60 people in 60 days)</td><td data-l="Messages">Email after 1 hour · email after 24 hours · WhatsApp only if they agreed to WhatsApp messages</td><td data-l="Goal">Win back 1–2 in 10</td></tr>
+      <tr><td data-l="Automation"><b>Welcome</b></td><td data-l="When">Signed up through popup, quiz or Challenge</td><td data-l="Messages">4 emails over 9 days: code + how it works, Dr. Annie's story, three jobs vs coffee, reminder</td><td data-l="Goal">First order</td></tr>
+      <tr><td data-l="Automation"><b>After purchase</b></td><td data-l="When">Order shipped</td><td data-l="Messages">Day 0 how to take it · Day 3 app + Challenge · Day 7 personal WhatsApp check-in · Day 12 review request · Day 21 reorder · Day 28 last call</td><td data-l="Goal">Reviews + second order</td></tr>
+      <tr><td data-l="Automation"><b>Win-back</b></td><td data-l="When">No order 45 days after buying</td><td data-l="Messages">1 email + 1 WhatsApp</td><td data-l="Goal">Bring them back</td></tr>
+    </tbody></table></div>
+    <div class="warn"><b>Rules:</b> every marketing message needs consent that's easy to withdraw (India's DPDP Act 2023). Only send promotional WhatsApps to people who opted in; a phone number from checkout only covers order updates. Send between 10 am and 8 pm IST. Never pay or reward people for reviews, and publish critical reviews too.</div>
+    <p>Full message drafts are in the plan (Week 1 and Week 2 tasks) and in the earlier text version of this audit.</p>
+  </section>
+
+  <section id="verify">
+    <h2 style="margin-top:40px">To verify (things only you can check)</h2>
+    <ol class="steps">
+      <li>Meta Events Manager: the 5 shopping events fire, CAPI is on, and there's no duplicate pixel (Meta guide, Part A).</li>
+      <li>Which popup gives WELCOME5 and which gives focus2026, and why both exist.</li>
+      <li>Corporate price at checkout: does 5 bottles cost ₹699 or ₹749 each?</li>
+      <li>The ₹0 2-month order: gift, replacement or manual?</li>
+      <li>Does any ad, bio link or story highlight still point to the waitlist page?</li>
+      <li>Shopify Email: is the abandoned-checkout email on? How many people really opted in to email?</li>
+      <li>How many calls can Dr. Kruti take in December?</li>
+    </ol>
+  </section>
+
+  <section id="words">
+    <h2 style="margin-top:40px">Jargon buster</h2>
+    <dl class="gloss grid2">
+      <div><dt>CPA (cost per acquisition)</dt><dd>Ad spend ÷ number of purchases. Our ceiling is about ₹400 for a 1-month order and ₹800–1,000 for a 3-month order.</dd>
+      <dt>Break-even</dt><dd>The most you can pay for a sale without losing money on it.</dd>
+      <dt>CTR (click-through rate)</dt><dd>Out of 100 people who see the ad, how many tap it.</dd>
+      <dt>Conversion rate</dt><dd>Out of 100 visitors, how many buy.</dd>
+      <dt>Pixel</dt><dd>Meta code on the website that reports visits, carts and purchases back to Meta.</dd>
+      <dt>CAPI (Conversions API)</dt><dd>The same reports sent from Shopify's server, so browsers can't block them.</dd></div>
+      <div><dt>PDP</dt><dd>Product detail page: savemybrain.in/products/focus.</dd>
+      <dt>Retargeting</dt><dd>Showing ads to people who already visited or engaged.</dd>
+      <dt>UTM</dt><dd>Labels added to a link so Shopify knows which ad a visitor came from.</dd>
+      <dt>Audience Network</dt><dd>Meta's ads inside other apps and games. Cheap, but usually low-quality, accidental taps.</dd>
+      <dt>RTO (return to origin)</dt><dd>A COD parcel the customer refuses, which we pay to ship both ways.</dd>
+      <dt>Collab post</dt><dd>An Instagram post published jointly by two accounts, shown to both sets of followers.</dd></div>
+    </dl>
+  </section>
+</div></main>
+<footer class="band foot"><div class="wrap">Sources: Shopify analytics and Admin data (read-only, 1 Dec 2026); live mobile test of savemybrain.in; .agents/product-marketing.md v2.1, compliance-india.md, ads-history.md. Internal draft, don't share outside the team. <a href="plan.html">Next: the 30-day plan →</a></div></footer>
+</body></html>
