@@ -1,6 +1,6 @@
 # Product Marketing Context
 
-**Document version:** v2 (founder-confirmed via Swayam Loya, 2026-12-01)
+**Document version:** v2.1 (founder-confirmed via Swayam Loya, 2026-12-01)
 **Last updated:** 2026-12-01
 **Owner:** Swayam Loya (Pharmacist, BITS Pilani · Entrepreneur in Residence). **Approval:** Swayam reviews first → Dr. Annie Jain (Founder) co-approves → publish.
 
@@ -14,7 +14,7 @@
 - Team framing: name only **Dr. Annie Jain (Founder)**, **Dr. Shuchi Arora (Formulation scientist, 14 years in supplements)** and **Swayam Loya (Pharmacist, BITS Pilani · Entrepreneur in Residence)**. When a broader team is needed: "Dr. Annie Jain, Dr. Shuchi Arora and a team of doctors and scientists." Never imply the team is only three people. Never name past team members. Founder / CEO / director / spokesperson = Dr. Annie Jain. Do not print degrees, institutions or registration numbers.
 - Consultations are led by **Dr. Kruti Abhyankar**, digital wellbeing consultant (10+ years; a pioneer of digital wellbeing coaching in India).
 - Confidential: the next product (sleep) must not be mentioned anywhere.
-- Support: **supportsavemybrain@gmail.com** · WhatsApp: number as given was `98238322205` (11 digits; Indian mobiles have 10) — **TO CONFIRM before printing anywhere**.
+- Support: **supportsavemybrain@gmail.com** · WhatsApp **+91 98238 32205** (9823832205).
 
 ## 1. Product Overview
 **One-liner:** focus. is one daily capsule for calm focus today and a sharper memory over the weeks: BacoMind® brahmi 300 mg + L-theanine 80 mg + natural caffeine 40 mg + vitamins B6, B9, B12. Every dose on the label.
@@ -104,12 +104,12 @@ Live: website (Shopify), Amazon.in, Broadway (online + offline, live from 1 Dec 
 ## 5. Competitive Landscape
 | Type | Competitors | Price signal | Where they fall short |
 |---|---|---|---|
-| Caffeine + L-theanine (short-term, viral with Gen Z) | **NeuroGum India** (gum/mints: 40 mg caffeine + 60 mg L-theanine per piece, ₹499 for 30 ≈ ₹17/piece), "Your Plug" (**link TO CONFIRM**), Healthvit Focus & Energy (100 mg + 100 mg), Plix Energy Pop (75 mg + 40 mg), Nutramagik (200 mg + 100 mg), Adorreal | ₹300–800 | Short-term only; no brahmi or long-term memory support; flavour/sweetener additives; higher caffeine in many |
+| Caffeine + L-theanine (short-term, viral with Gen Z) | **NeuroGum India** (gum/mints: 40 mg caffeine + 60 mg L-theanine per piece, ₹499 for 30 ≈ ₹17/piece), **YOURPLUG** (yourplug.life; sublingual pouches / "Energy & Focus Chews", 50 mg caffeine + 100 mg L-theanine + B6, B12, sugar- and aspartame-free, 1:2 ratio — the same ratio pitch as ours; Amazon.in 3.7★ from ~35 ratings; price TO CONFIRM), Healthvit Focus & Energy (100 mg + 100 mg), Plix Energy Pop (75 mg + 40 mg), Nutramagik (200 mg + 100 mg), Adorreal | ₹300–800 | Short-term only; no brahmi or long-term memory support; flavour/sweetener additives; higher caffeine in many |
 | Herbal brahmi (long-term, trusted names) | **Himalaya Brahmi** (60 tablets, MRP ₹260), Tata 1mg and other pharmacy brahmi | ₹150–300/month | No quick lift; standardisation and dose often unclear; undefined timeline |
 | Same-ingredient brands | Wellbeing Nutrition (BacoMind), DR.VEGAN | — | Different positioning; verify before naming |
 | Indirect | Coffee, chai, energy drinks, willpower, app blockers | — | — |
 
-**Positioning line:** *One focus. capsule has the same 40 mg of caffeine as one NeuroGum piece, more L-theanine, plus BacoMind® brahmi and B vitamins for the long term.* We are 2–3x the price of plain brahmi, so we must win on "three jobs in one" and trust, not price.
+**Positioning line:** *One focus. capsule has the same 40 mg of caffeine as one NeuroGum piece and the same 1:2 caffeine:L-theanine ratio YOURPLUG sells, plus BacoMind® brahmi for the long term and B vitamins.* Caffeine+L-theanine alone is now a crowded, copyable claim; **BacoMind® (long-term memory support) is the moat** — lead with "one capsule, three jobs". We are 2–3x the price of plain brahmi, so we must win on "three jobs in one" and trust, not price.
 Comparative claims: compare categories ("generic brahmi", "caffeine-only gums") and never show a competitor's identifiable pack, logo or trade dress, or name them in ads without legal review (see compliance file).
 
 ## 6. Differentiation
@@ -201,7 +201,7 @@ Learned from the live homepage, product, student and corporate pages.
 | Purchase (Shopify) | Paid order | Order value | Yes |
 | Lead (HubSpot form) | Email/phone captured | TO CONFIRM | Secondary |
 | App install | save my focus. | — | No |
-**Tracking:** GA4, Google Search Console, Merchant Center, Bing Webmaster set up. Meta Pixel/CAPI status **TO CONFIRM** (run `conversion-tracking` before scaling).
+**Tracking:** GA4, Google Search Console, Merchant Center, Bing Webmaster set up. Campaign 1 was optimised for **Purchases**. Meta Pixel/CAPI purchase-event health **TO VERIFY** with `conversion-tracking` before scaling.
 **Agent may:** read, compare, flag, draft, recommend. **May not (without approval):** change budgets or bids, pause or launch, edit tracking, publish ads, post, send messages.
 
 ## 14. Channels & handles
@@ -212,5 +212,6 @@ Content team: **Dr. Annie Jain** = face of the brand, creates founder/personal v
 - 2026-12-01 · Meta (₹7,000, Nov 2026): comparison and text-heavy statics drew clicks, especially aspirants, but 0 genuine purchases. Hypotheses in `.agents/ads-history.md`. Next: purchase-optimised campaigns aimed at professionals, a 3-month-pack offer, reviews and founder video for trust, and fix the landing-page drop-off.
 
 ## Changelog
+- v2.1 (2026-12-01): WhatsApp number, Campaign 1 objective (Purchases), YOURPLUG research. Shopify fixes applied with approval: product descriptions now say "Doctor-formulated. Clinically studied ingredients." (lowercase focus., both formulators named); ₹1,099 compare-at set on 1-month focus. variant; stale /pages/llms-txt unpublished (real /llms.txt is the theme template).
 - v2 (2026-12-01): Founder-confirmed answers from Swayam: team framing, pricing by channel, unit economics, audiences (professionals first, aspirants 18+ second), customer vocabulary, competitors (NeuroGum, Himalaya), voice from live site, ecosystem lead magnets, HubSpot, support contacts, ads history.
 - v1 (2026-12-01): Auto-drafted from the savemybrain.in audit.

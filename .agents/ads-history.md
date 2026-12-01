@@ -5,7 +5,7 @@ Read by the `ads`, `ad-creative`, `cro` and `marketing-plan` skills before plann
 ---
 
 ## Campaign 1 — Meta (Instagram + Facebook), November 2026
-**Spend:** ~₹7,000 total · **Genuine purchases:** 0 · **Objective / optimisation event:** TO CONFIRM (traffic vs purchase) · **Landing pages:** TO CONFIRM (student page for aspirant ads, main page for professionals?)
+**Spend:** ~₹7,000 total · **Genuine purchases:** 0 · **Objective / optimisation event:** Sales → Purchases · **Landing pages:** TO CONFIRM (student page for aspirant ads, main page for professionals?)
 **Creative files:** `.agents/ads/2026-11-meta/`
 **Audience result:** Aspirants delivered 2–3x the reach, impressions, clicks and landing-page views of professionals at the same spend. Neither converted.
 **Shopify (last 45 days, all social):** 1,466 sessions → 8 add-to-carts (0.5%) → 3 orders (0.2%).
@@ -24,7 +24,7 @@ Read by the `ads`, `ad-creative`, `cro` and `marketing-plan` skills before plann
 2. **Trust gap after the click.** New brand, ~230 Instagram followers, no buyer reviews; ₹899 is 3x plain brahmi.
 3. **Weak offer at the moment of decision.** No price, offer, guarantee or "3-month course" framing in the ads; focus2026 sits behind an email popup.
 4. **Landing-page drop-off.** 99.5% of social visitors didn't add to cart. Check: mobile fold, load time, message match between ad and page, price shock, popup interference.
-5. **Possibly optimising for traffic, not purchase** (TO CONFIRM). With so few conversions, the pixel may not have had enough signal; confirm Pixel + CAPI purchase events fire.
+5. **Purchase optimisation with almost no purchase signal.** Campaign was optimised for Purchases, but with ~0 purchases Meta's algorithm had nothing to learn from and likely found cheap clickers. At this budget, consider optimising for Add to Cart / Initiate Checkout first, then switch to Purchase once there are ~50 events/week; confirm Pixel + CAPI fire correctly.
 6. **Format.** Only statics; no founder video, UGC or demo. Dr. Annie on camera is an unused asset.
 
 ### Rules for Campaign 2

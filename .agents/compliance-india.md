@@ -17,7 +17,7 @@ Screening checklist, not legal advice. Founder decisions recorded below are fina
 | Topic | Use | Notes |
 |---|---|---|
 | Doctor claim | "Doctor-formulated", "Made by doctors, not marketers", "Formulated by Dr. Annie Jain and Dr. Shuchi Arora", "a team of doctors and scientists" | Approved. Don't print degrees or registrations. |
-| Evidence claim | **"Clinically studied ingredients"** (preferred), "BacoMind®, a clinically studied brahmi extract", "the dose used in 12-week human trials" | Replace every "scientifically proven" (Shopify product descriptions still say "Scientifically proven" — change to "clinically studied ingredients"). Never say the *product* is proven. |
+| Evidence claim | **"Clinically studied ingredients"** (preferred), "BacoMind®, a clinically studied brahmi extract", "the dose used in 12-week human trials" | Shopify product descriptions updated 2026-12-01; never reintroduce "scientifically proven". Never say the *product* is proven. |
 | Onset | "Felt within the hour" / "Calm focus within the hour, from day one" | Approved. Keep "Individual experiences vary" in the ad or landing-page footer. |
 | Brain fog | Use freely as everyday language ("clear the brain fog", "for days your brain isn't braining") | Keep it a feeling, not a condition to treat. |
 | Testimonials | Samplers' quotes (same formula) are genuine and usable | In **ads and social**, add "Received free product as an early tester" (CCPA material connection). Disclose any family/personal relationship with the team. No star ratings unless they are real ratings. |
