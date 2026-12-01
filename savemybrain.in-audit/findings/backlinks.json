@@ -1,0 +1,65 @@
+{
+ "category": "backlinks",
+ "score": null,
+ "what_works": [
+  "Own social profiles and Play listing linked from homepage with rel=noopener",
+  "Strong linkable assets exist (nootropics101, brain quiz, memory challenge, legality explainer)",
+  "Common Crawl query succeeded (release cc-main-2026-jul-aug-sep)"
+ ],
+ "findings": [
+  {
+   "title": "Domain absent from Common Crawl web graph",
+   "severity": "Medium",
+   "description": "commoncrawl_graph.py: in_crawl=false, in_rankings=false, PageRank/harmonic centrality null (CC, confidence 0.50). Suggests negligible link-graph footprint but not proof of zero links.",
+   "recommendation": "Build earned links via outreach to assets; recheck in later CC releases.",
+   "effort": "High",
+   "surface": "Off-Site Accounts",
+   "verify_check": "Rerun commoncrawl_graph.py savemybrain.in after next release"
+  },
+  {
+   "title": "Referring domains, anchors, toxicity, velocity unmeasured (Tier 0)",
+   "severity": "High",
+   "description": "No Moz/Bing/Ahrefs/DataForSEO access; health score reported INSUFFICIENT DATA (0/7 factors).",
+   "recommendation": "Verify Bing Webmaster Tools and use GSC Links report (free); export and re-audit.",
+   "effort": "Low",
+   "surface": "Off-Site Accounts",
+   "verify_check": "GSC > Links shows top linking sites; Bing WMT inbound links populated"
+  },
+  {
+   "title": "Link-earning assets not yet promoted",
+   "severity": "Medium",
+   "description": "Existing: /pages/nootropics101 (70 rated ingredients), /pages/brain-quiz, /pages/memory-challenge, /blogs/resources/are-nootropics-legal-in-india.",
+   "recommendation": "Outreach to wellness/student/regulatory outlets; add share mechanics; keep claims FSSAI/ASCI compliant.",
+   "effort": "Medium",
+   "surface": "Off-Site Accounts",
+   "verify_check": "New referring domains appear in GSC to these URLs"
+  },
+  {
+   "title": "Homepage outbound links are only own social/app properties",
+   "severity": "Info",
+   "description": "Parsed homepage: Play Store x3, Instagram, YouTube, X, LinkedIn, Facebook; all rel=noopener. Per-post citation outlinks not analysed (not in crawl summary).",
+   "recommendation": "TO CONFIRM blog posts cite primary studies; confirm social URLs listed in Organization sameAs; Facebook uses numeric profile.php URL.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "View homepage Organization JSON-LD sameAs"
+  },
+  {
+   "title": "nootropics101 ?goal= variants duplicate title/H1/description",
+   "severity": "Low",
+   "description": "6 parameter URLs duplicate the base page (crawl-summary), which can split link equity if shared.",
+   "recommendation": "Canonicalise to base URL and link only to canonical in outreach.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Check rel=canonical on ?goal= URLs"
+  },
+  {
+   "title": "Weak internal equity for some content",
+   "severity": "Low",
+   "description": "7 blog posts and /pages/corporate have only 1 inlink (crawl-summary least_linked_pages).",
+   "recommendation": "Add contextual internal links from related posts/hubs.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Inlink count >=3 on those URLs"
+  }
+ ]
+}

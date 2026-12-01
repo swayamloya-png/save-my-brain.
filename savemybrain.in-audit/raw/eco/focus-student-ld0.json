@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://savemybrain.in/#organization",
+      "name": "save my brain.",
+      "alternateName": ["Save My Brain", "savemybrain"],
+      "legalName": "Anitya Mind Private Limited",
+      "url": "https://savemybrain.in",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://savemybrain.in/cdn/shop/files/save_my_brain.png",
+        "width": 1134,
+        "height": 1134
+      },
+      "description": "An Indian brain-health brand making doctor-led daily nootropics and tools for focus, clarity and calm energy.",
+      "foundingDate": "2026",
+      "founder": { "@type": "Person", "@id": "https://savemybrain.in/pages/about-us#annie-jain", "name": "Dr. Annie Jain" },
+      "areaServed": "IN",
+      "taxID": "27ABFCA3583P1Z2",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "WeWork Zenia, 4th Floor, Hiranandani Circle, Hiranandani Business Park",
+        "addressLocality": "Thane",
+        "addressRegion": "Maharashtra",
+        "postalCode": "400607",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+91-98238-32205",
+        "email": "supportsavemybrain@gmail.com",
+        "areaServed": "IN",
+        "availableLanguage": "en"
+      },
+      "sameAs": [
+        "https://www.instagram.com/savingmybrain/",
+        "https://www.youtube.com/@DoctorSaveMyBrain",
+        "https://x.com/SaveMyBrain4you",
+        "https://www.linkedin.com/company/savemybrain/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://savemybrain.in/#website",
+      "name": "save my brain.",
+      "alternateName": "Save My Brain",
+      "url": "https://savemybrain.in",
+      "inLanguage": "en-IN",
+      "publisher": { "@id": "https://savemybrain.in/#organization" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https:\/\/savemybrain.in\/products\/focus-student#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://savemybrain.in/" },{ "@type": "ListItem", "position": 2, "name": "focus. student pack", "item": "https:\/\/savemybrain.in\/products\/focus-student" }]
+    }]
+}

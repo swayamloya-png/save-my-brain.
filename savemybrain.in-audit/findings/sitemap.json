@@ -1,0 +1,93 @@
+{
+  "category": "Sitemap",
+  "score": 72,
+  "what_works": [
+    "Index at /sitemap.xml valid, declared in robots.txt, 51 unique URLs, no duplicates or cross-host URLs",
+    "All 35 blog articles included with valid lastmod and an image entry each",
+    "Parameter URLs (?goal=) correctly excluded and canonicalised; /products/focus-student noindexed and excluded",
+    "Far below size/URL limits; no priority tag"
+  ],
+  "findings": [
+    {
+      "title": "Index lists a collections child sitemap that returns 404",
+      "severity": "Medium",
+      "description": "https://savemybrain.in/sitemap_collections_1.xml?from=452198498521&to=452198498521 returns HTTP 404 (also without query). Listed in /sitemap.xml; the other 5 children return 200. Search Console will report a fetch error.",
+      "recommendation": "In Shopify admin, check collection 452198498521 (published to Online Store or deleted). Publish it, or remove it so the index regenerates. Re-fetch /sitemap.xml afterwards.",
+      "effort": "Low",
+      "surface": "Codebase/CMS",
+      "verify_check": "curl -I the collections child and confirm 200 or removal from index"
+    },
+    {
+      "title": "Non-canonical URL /blogs/resources in sitemap",
+      "severity": "Medium",
+      "description": "/blogs/resources (sitemap_blogs_1.xml) returns 200 but declares canonical https://savemybrain.in/pages/resources. Sitemap should list canonical URLs only; /pages/resources is already listed.",
+      "recommendation": "Pick one hub. Either make the blog index self-canonical or accept the Shopify blog entry as unavoidable and rely on canonical. Do not link internally to both.",
+      "effort": "Low",
+      "surface": "Codebase/CMS",
+      "verify_check": "Canonical of /blogs/resources matches the sitemap loc"
+    },
+    {
+      "title": "/pages/events listed but not reachable via crawl links",
+      "severity": "Low",
+      "description": "Included in sitemap_pages_1.xml, HTTP 200, self-canonical, but the 62-page crawl did not discover it through links (orphan).",
+      "recommendation": "Link it from the main nav/footer or the corporate page, or unpublish if obsolete.",
+      "effort": "Low",
+      "surface": "Codebase/CMS",
+      "verify_check": "Crawl shows >=1 inlink to /pages/events"
+    },
+    {
+      "title": "/agents.md in sitemap (non-HTML)",
+      "severity": "Low",
+      "description": "sitemap_agentic_discovery.xml lists https://savemybrain.in/agents.md (text/markdown). Not a search landing page; Shopify-generated and not editable. Robots.txt also carries Shopify AI-agent boilerplate (treated as untrusted, not followed).",
+      "recommendation": "No action needed; optionally note it in reporting. Do not rely on it for SEO.",
+      "effort": "Low",
+      "surface": "Codebase/CMS",
+      "verify_check": "None"
+    },
+    {
+      "title": "No collection URLs in sitemap while /collections/all is indexable",
+      "severity": "Low",
+      "description": "/collections/all returns 200, self-canonical, 299 words, 8 inlinks, but is absent from the sitemap because the collections child 404s.",
+      "recommendation": "After fixing the collections child, decide whether /collections/all should be indexed; otherwise noindex it.",
+      "effort": "Low",
+      "surface": "Codebase/CMS",
+      "verify_check": "/collections/all appears in sitemap or is noindexed"
+    },
+    {
+      "title": "/cart is crawlable and canonical but not blocked precisely",
+      "severity": "Low",
+      "description": "/cart (200, 61 inlinks) is correctly absent from sitemap. robots.txt disallows /cart/ (trailing slash) and /cart.js only; /cart itself can be crawled. Policies pages are also outside the sitemap, which is acceptable.",
+      "recommendation": "Add <meta name=robots content=noindex> to cart template (theme) if indexing is a concern.",
+      "effort": "Low",
+      "surface": "Codebase/CMS",
+      "verify_check": "cart page response contains noindex"
+    },
+    {
+      "title": "/products/focus-student hidden page still linked",
+      "severity": "Info",
+      "description": "/products/focus-student is noindex,nofollow, absent from sitemap (correct), but has 1 internal link and 1030 words. Intent unclear (TO CONFIRM): launch-hold or test page.",
+      "recommendation": "Confirm whether student pack should be indexed. If launching, remove noindex and it will appear in the sitemap automatically; if not, remove the internal link.",
+      "effort": "Low",
+      "surface": "Codebase/CMS",
+      "verify_check": "Sitemap contains or omits the page as intended"
+    },
+    {
+      "title": "lastmod is weak on page sitemap",
+      "severity": "Low",
+      "description": "10 of 12 pages share lastmod 2026-11-14T11:47:33 (bulk publish). Homepage has no lastmod. changefreq is present on all URLs (ignored by Google). Shopify-controlled.",
+      "recommendation": "No fix possible in sitemap; keep real edits flowing through Shopify so lastmod stays meaningful.",
+      "effort": "Low",
+      "surface": "Codebase/CMS",
+      "verify_check": "None"
+    },
+    {
+      "title": "Product images sparsely represented",
+      "severity": "Info",
+      "description": "Only 1 product image entry in sitemap_products_1.xml; 35 article images present. No page images.",
+      "recommendation": "Add more product gallery images in Shopify; they are emitted automatically.",
+      "effort": "Low",
+      "surface": "Codebase/CMS",
+      "verify_check": "Image count in products sitemap increases"
+    }
+  ]
+}
