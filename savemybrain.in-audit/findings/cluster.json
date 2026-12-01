@@ -1,0 +1,870 @@
+{
+ "category": "Keyword & Competitor / Topic Clustering",
+ "score": null,
+ "data_source": "WebSearch (zero-paid-tool fallback)",
+ "what_works": [
+  "Large evidence-led blog (~35 posts) with matching India-specific titles",
+  "Dedicated /pages/bacomind and /pages/nootropics101 assets plus /pages/resources CollectionPage hub",
+  "nootropics101 goal-parameter URLs correctly canonicalised",
+  "Tools (quiz, memory challenge) are linkable assets"
+ ],
+ "findings": [
+  {
+   "title": "No observed top-10 presence for any tracked India nootropic/ingredient query",
+   "severity": "High",
+   "description": "0 of 11 WebSearch queries (nootropics India, brahmi, BacoMind, L-theanine, brain fog, memory, legal-in-India, caffeine+L-theanine) returned savemybrain.in in the result list, despite matching posts (e.g. /blogs/resources/bacopa-monnieri-101, /are-nootropics-legal-in-india).",
+   "recommendation": "Verify in GSC; prioritise 'how long does brahmi take', BacoMind, are-nootropics-legal, students queries where SERPs are brand blogs rather than marketplaces.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Search Console performance report by query for the target URLs"
+  },
+  {
+   "title": "Overlapping 'best nootropics' listicles risk cannibalization",
+   "severity": "Medium",
+   "description": "Six posts (focus, students, calmness, sleep, most-effective, do-nootropics-work) share evidence-ranking framing; 'best nootropics' appears on 3 pages in keyword-discovery.",
+   "recommendation": "Assign one primary query per post; differentiate titles/H1; cross-link.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "GSC: multiple URLs per query"
+  },
+  {
+   "title": "Transactional ingredient SERPs are marketplace-dominated",
+   "severity": "Info",
+   "description": "1mg, PharmEasy, Flipkart, HealthKart, myUpchar, Apollo hold brahmi/L-theanine/caffeine+L-theanine capsule queries.",
+   "recommendation": "Compete on informational and comparison intents; treat marketplace listing as an off-site decision.",
+   "effort": "High",
+   "surface": "Off-Site Accounts",
+   "verify_check": "Re-run queries after content updates"
+  },
+  {
+   "title": "Missing answer-format sections (brahmi timeline, Centella naming, natural vs synthetic caffeine, students)",
+   "severity": "Medium",
+   "description": "Questions seen in SERPs/titles have no evident matching section; see content_gaps.",
+   "recommendation": "Add short direct-answer sections with citations and FAQPage markup; route student content through regulatory review.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Check headings on target URLs"
+  },
+  {
+   "title": "Autocomplete data unavailable",
+   "severity": "Info",
+   "description": "keyword-discovery.json autocomplete_status=unavailable; question list is on-site titles only.",
+   "recommendation": "Re-run keyword_discover.py --autocomplete if egress to suggestqueries.google.com / ac.duckduckgo.com becomes available.",
+   "effort": "Low",
+   "surface": "Hosting/DNS",
+   "verify_check": "autocomplete_status == ok"
+  },
+  {
+   "title": "Claim compliance review needed for efficacy language (FSSAI/ASCI)",
+   "severity": "Medium",
+   "description": "Keywords such as 'brain fog supplement', 'memory supplement', 'BacoMind clinically studied' invite efficacy claims; competitor results show unverified claims (e.g. results in 10 days).",
+   "recommendation": "Review product/page copy against FSSAI Health Supplement and claims rules, ASCI code; keep wording structure/function-neutral. TO CONFIRM by regulatory counsel.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Claims audit sign-off"
+  }
+ ],
+ "keyword_opportunities": [
+  {
+   "keyword": "nootropics India",
+   "cluster": "Category: nootropics India",
+   "intent": "Commercial/Informational",
+   "est_difficulty": "High",
+   "opportunity": "Medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "Not in top 10 (WebSearch)",
+   "serp_features": "Sponsored-style roundups, brand blogs (Mind Lab Pro, Pure Nutrition), Outlook India advertorials",
+   "recommended_action": "Make /pages/nootropics101 the India nootropics hub: India-specific H1/intro, FSSAI-status table, internal links to all ingredient posts",
+   "target_url": "https://savemybrain.in/pages/nootropics101",
+   "data_source": "WebSearch (zero-paid-tool fallback)"
+  },
+  {
+   "keyword": "best nootropics India",
+   "cluster": "Category: nootropics India",
+   "intent": "Commercial",
+   "est_difficulty": "High",
+   "opportunity": "Medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "Not in top 10 (WebSearch)",
+   "serp_features": "Listicles incl. sponsored content, no Indian regulatory review",
+   "recommended_action": "Retitle/consolidate around evidence-ranked angle; add FSSAI status column; see cannibalization section",
+   "target_url": "https://savemybrain.in/blogs/resources/best-nootropics-for-focus",
+   "data_source": "WebSearch (zero-paid-tool fallback)"
+  },
+  {
+   "keyword": "nootropics for students India",
+   "cluster": "Students/exam",
+   "intent": "Commercial",
+   "est_difficulty": "Medium",
+   "opportunity": "High",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "Not in top 10 (WebSearch)",
+   "serp_features": "Brand blog (purenutrition.in 'best nootropic stack Indian students')",
+   "recommended_action": "Differentiate with evidence ranking + minors/caffeine caution; link to student pack",
+   "target_url": "https://savemybrain.in/blogs/resources/best-nootropics-for-students-exam-prep",
+   "data_source": "WebSearch (zero-paid-tool fallback)"
+  },
+  {
+   "keyword": "focus supplement for students India",
+   "cluster": "Students/exam",
+   "intent": "Commercial",
+   "est_difficulty": "Low (supplement SERP); query ambiguous",
+   "opportunity": "High",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "Not in top 10 (WebSearch) (SERP dominated by exam-coaching/UPSC pages, no supplement results)",
+   "serp_features": "Coaching/course pages, exam-tips blogs",
+   "recommended_action": "Target 'brain supplement for students' / 'nootropics for exam prep' variants; use student pack PDP copy. Any student/minor claim needs ASCI/FSSAI review",
+   "target_url": "https://savemybrain.in/products/focus-student",
+   "data_source": "WebSearch (zero-paid-tool fallback)"
+  },
+  {
+   "keyword": "brahmi supplement India / buy bacopa capsules",
+   "cluster": "Brahmi/Bacopa",
+   "intent": "Transactional",
+   "est_difficulty": "High",
+   "opportunity": "Medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "Not in top 10 (WebSearch)",
+   "serp_features": "Marketplace PDPs (1mg, PharmEasy, Flipkart, myUpchar), prices shown",
+   "recommended_action": "Do not chase marketplace head term; add standardised-extract comparison table and product link on bacopa post",
+   "target_url": "https://savemybrain.in/blogs/resources/bacopa-monnieri-101",
+   "data_source": "WebSearch (zero-paid-tool fallback)"
+  },
+  {
+   "keyword": "bacopa monnieri capsules India",
+   "cluster": "Brahmi/Bacopa",
+   "intent": "Transactional",
+   "est_difficulty": "High",
+   "opportunity": "Low-Medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "Not in top 10 (WebSearch)",
+   "serp_features": "Marketplace PDPs with prices",
+   "recommended_action": "Internal-link bacopa post to /pages/bacomind and /products/focus with descriptive anchors",
+   "target_url": "https://savemybrain.in/products/focus",
+   "data_source": "WebSearch (zero-paid-tool fallback)"
+  },
+  {
+   "keyword": "bacopa monnieri benefits dose side effects",
+   "cluster": "Brahmi/Bacopa",
+   "intent": "Informational",
+   "est_difficulty": "High",
+   "opportunity": "Medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "Not in top 10 (WebSearch)",
+   "serp_features": "Apollo247, PubMed, NIH StatPearls, RxList, EBSCO",
+   "recommended_action": "Add dose/timing/interaction sections with citations (NIH, RxList-level); avoid disease/cure claims",
+   "target_url": "https://savemybrain.in/blogs/resources/bacopa-monnieri-101",
+   "data_source": "WebSearch (zero-paid-tool fallback)"
+  },
+  {
+   "keyword": "how long does brahmi take to work",
+   "cluster": "Brahmi/Bacopa",
+   "intent": "Informational",
+   "est_difficulty": "Medium",
+   "opportunity": "High",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "Not in top 10 (WebSearch)",
+   "serp_features": "PubMed trials (12-week), Apollo247, RxList",
+   "recommended_action": "Add direct-answer H2 (8-12 weeks in studies) with citation; FAQPage block",
+   "target_url": "https://savemybrain.in/blogs/resources/bacopa-monnieri-101",
+   "data_source": "WebSearch (zero-paid-tool fallback)"
+  },
+  {
+   "keyword": "brahmi for brain fog and memory",
+   "cluster": "Brahmi/Bacopa",
+   "intent": "Informational",
+   "est_difficulty": "Medium",
+   "opportunity": "Medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "Not in top 10 (WebSearch)",
+   "serp_features": "Small Indian brand blog (nourishmantra.in) ranks",
+   "recommended_action": "Cross-link brain-fog post to bacopa post; clarify evidence level",
+   "target_url": "https://savemybrain.in/blogs/resources/brain-fog-what-causes-it-and-what-actually-helps",
+   "data_source": "WebSearch (zero-paid-tool fallback)"
+  },
+  {
+   "keyword": "BacoMind",
+   "cluster": "BacoMind (branded ingredient)",
+   "intent": "Informational/Navigational",
+   "est_difficulty": "Medium",
+   "opportunity": "High",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "Not in top 10 (WebSearch)",
+   "serp_features": "Ingredient suppliers (nutraingredients, ingredientsnetwork, Natural Remedies), Wellbeing Nutrition, DR.VEGAN, Hermetica encyclopedia (independent, low evidence score)",
+   "recommended_action": "Strengthen /pages/bacomind: supplier attribution, trial citations, exact standardisation; verify every claim vs supplier dossier (TO CONFIRM)",
+   "target_url": "https://savemybrain.in/pages/bacomind",
+   "data_source": "WebSearch (zero-paid-tool fallback)"
+  },
+  {
+   "keyword": "BacoMind India",
+   "cluster": "BacoMind (branded ingredient)",
+   "intent": "Commercial",
+   "est_difficulty": "Medium",
+   "opportunity": "High",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "Not in top 10 (WebSearch)",
+   "serp_features": "Wellbeing Nutrition BacoMind page+blog, DR.VEGAN article",
+   "recommended_action": "Compete via transparent dose (300 mg) and evidence page; add Product/FAQ schema",
+   "target_url": "https://savemybrain.in/pages/bacomind",
+   "data_source": "WebSearch (zero-paid-tool fallback)"
+  },
+  {
+   "keyword": "BacoMind vs generic bacopa extract",
+   "cluster": "BacoMind (branded ingredient)",
+   "intent": "Informational",
+   "est_difficulty": "Low",
+   "opportunity": "High",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "Not checked (query budget; no rank claim)",
+   "serp_features": "Unknown",
+   "recommended_action": "Retarget the standardised-vs-generic post to include 'BacoMind vs regular brahmi powder'",
+   "target_url": "https://savemybrain.in/blogs/resources/generic-plant-extract-vs-standardized-extract-whats-the-real-difference",
+   "data_source": "WebSearch (zero-paid-tool fallback)"
+  },
+  {
+   "keyword": "L-theanine India (buy capsules)",
+   "cluster": "L-theanine / caffeine",
+   "intent": "Transactional",
+   "est_difficulty": "High",
+   "opportunity": "Low-Medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "Not in top 10 (WebSearch)",
+   "serp_features": "Marketplace PDPs (1mg, PharmEasy, HealthKart, Flipkart), HealthyHey guide",
+   "recommended_action": "Skip head term; compete on informational/combination queries",
+   "target_url": "https://savemybrain.in/products/focus",
+   "data_source": "WebSearch (zero-paid-tool fallback)"
+  },
+  {
+   "keyword": "L-theanine benefits dose side effects India",
+   "cluster": "L-theanine / caffeine",
+   "intent": "Informational",
+   "est_difficulty": "Medium-High",
+   "opportunity": "Medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "Not in top 10 (WebSearch)",
+   "serp_features": "HealthyHey 'complete guide for India 2026', retailer blogs",
+   "recommended_action": "Add India-context (quality/fakes, FSSAI) and dose table; update date",
+   "target_url": "https://savemybrain.in/blogs/resources/l-theanine-benefits-dose-and-safety",
+   "data_source": "WebSearch (zero-paid-tool fallback)"
+  },
+  {
+   "keyword": "natural caffeine L-theanine capsule",
+   "cluster": "L-theanine / caffeine",
+   "intent": "Transactional",
+   "est_difficulty": "Medium-High",
+   "opportunity": "Medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "Not in top 10 (WebSearch)",
+   "serp_features": "Marketplace PDPs (Nutramagik 200/100 mg, HealthyHey, NutriJa, Unived), 1mg/PharmEasy/BigBasket",
+   "recommended_action": "Differentiate focus. on B-vitamins+BacoMind; clarify caffeine amount; avoid 'natural = better' claim (same compound)",
+   "target_url": "https://savemybrain.in/products/focus",
+   "data_source": "WebSearch (zero-paid-tool fallback)"
+  },
+  {
+   "keyword": "L-theanine and caffeine together dose ratio",
+   "cluster": "L-theanine / caffeine",
+   "intent": "Informational",
+   "est_difficulty": "Medium",
+   "opportunity": "High",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "Not checked (query budget; no rank claim)",
+   "serp_features": "Unknown",
+   "recommended_action": "Keep post as single owner of ratio query; add ratio table + student/minor caution",
+   "target_url": "https://savemybrain.in/blogs/resources/the-calm-focus-combo-why-l-theanine-caffeine-works-better-together",
+   "data_source": "WebSearch (zero-paid-tool fallback)"
+  },
+  {
+   "keyword": "brain fog supplement India",
+   "cluster": "Brain fog",
+   "intent": "Commercial/Informational",
+   "est_difficulty": "Medium-High",
+   "opportunity": "Medium-High",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "Not in top 10 (WebSearch)",
+   "serp_features": "Pharmacy PDPs (Apollo: Arth Brain Fog Aid; 1mg Brain Formula), Outlook advertorial, Pure Nutrition blog, Healthline",
+   "recommended_action": "Add 'supplements for brain fog' section to brain-fog post (B12/D testing first, caution on conditions); link to focus.",
+   "target_url": "https://savemybrain.in/blogs/resources/brain-fog-what-causes-it-and-what-actually-helps",
+   "data_source": "WebSearch (zero-paid-tool fallback)"
+  },
+  {
+   "keyword": "brain fog causes and treatment India",
+   "cluster": "Brain fog",
+   "intent": "Informational",
+   "est_difficulty": "High",
+   "opportunity": "Medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "Not checked (query budget; no rank claim)",
+   "serp_features": "Unknown",
+   "recommended_action": "Differentiate with Indian deficiency context (B12, vitamin D) with citations",
+   "target_url": "https://savemybrain.in/blogs/resources/brain-fog-what-causes-it-and-what-actually-helps",
+   "data_source": "WebSearch (zero-paid-tool fallback)"
+  },
+  {
+   "keyword": "memory supplement India / memory booster capsules",
+   "cluster": "Memory",
+   "intent": "Commercial",
+   "est_difficulty": "High",
+   "opportunity": "Medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "Not in top 10 (WebSearch)",
+   "serp_features": "1mg/IndiaMART/HealthKart PDPs, Planet Ayurveda, Outlook advertorial, Guardian blog",
+   "recommended_action": "NEW evidence-led 'memory supplements in India' guide, or fold into most-effective post (avoid a 4th overlapping listicle)",
+   "target_url": "NEW",
+   "data_source": "WebSearch (zero-paid-tool fallback)"
+  },
+  {
+   "keyword": "are nootropics legal in India",
+   "cluster": "Regulatory/trust",
+   "intent": "Informational",
+   "est_difficulty": "Medium",
+   "opportunity": "High",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "Not in top 10 (WebSearch)",
+   "serp_features": "worldlawdigest, FSSAI FAQ PDFs, Mind Lab Pro guide, NutraIngredients (NMN notice)",
+   "recommended_action": "Cite FSSAI primary sources; add status per ingredient; refresh date; expand FAQPage",
+   "target_url": "https://savemybrain.in/blogs/resources/are-nootropics-legal-in-india",
+   "data_source": "WebSearch (zero-paid-tool fallback)"
+  },
+  {
+   "keyword": "do nootropics actually work",
+   "cluster": "Evidence",
+   "intent": "Informational",
+   "est_difficulty": "High",
+   "opportunity": "Low-Medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "Not checked (query budget; no rank claim)",
+   "serp_features": "Unknown",
+   "recommended_action": "Keep as evidence explainer; de-duplicate vs most-effective",
+   "target_url": "https://savemybrain.in/blogs/resources/do-nootropics-actually-work-what-science-says",
+   "data_source": "WebSearch (zero-paid-tool fallback)"
+  },
+  {
+   "keyword": "brahmi vs lion's mane",
+   "cluster": "Comparison",
+   "intent": "Informational",
+   "est_difficulty": "Low-Medium",
+   "opportunity": "Medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "Not checked (query budget; no rank claim)",
+   "serp_features": "Unknown",
+   "recommended_action": "Retain; add FAQ schema",
+   "target_url": "https://savemybrain.in/blogs/resources/brahmi-vs-lions-mane",
+   "data_source": "WebSearch (zero-paid-tool fallback)"
+  },
+  {
+   "keyword": "medhya rasayana herbs",
+   "cluster": "Ayurveda",
+   "intent": "Informational",
+   "est_difficulty": "Low-Medium",
+   "opportunity": "Medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "Not checked (query budget; no rank claim)",
+   "serp_features": "Unknown",
+   "recommended_action": "Link to bacopa post and hub",
+   "target_url": "https://savemybrain.in/blogs/resources/what-are-medhya-rasayana",
+   "data_source": "WebSearch (zero-paid-tool fallback)"
+  },
+  {
+   "keyword": "B vitamins for brain health India",
+   "cluster": "Brain fog / nutrition",
+   "intent": "Informational",
+   "est_difficulty": "Medium",
+   "opportunity": "Medium",
+   "search_volume": null,
+   "difficulty_score": null,
+   "current_position": null,
+   "current_ranking": "Not checked (query budget; no rank claim)",
+   "serp_features": "Unknown",
+   "recommended_action": "Add India B12 deficiency angle (vegetarian diets) with citations",
+   "target_url": "https://savemybrain.in/blogs/resources/guide-to-b-vitamins-for-brain-health",
+   "data_source": "WebSearch (zero-paid-tool fallback)"
+  }
+ ],
+ "paa_and_questions": [
+  {
+   "question": "Are nootropics legal in India?",
+   "source_type": "inferred_question",
+   "intent": "Informational",
+   "funnel_stage": "Awareness",
+   "answered_on_site": "Yes (title match; body not verified)",
+   "target_url": "https://savemybrain.in/blogs/resources/are-nootropics-legal-in-india",
+   "serp_format": "Short answer + FAQ",
+   "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+  },
+  {
+   "question": "What are the best nootropic supplements available in India?",
+   "source_type": "autocomplete_or_forum",
+   "intent": "Commercial",
+   "funnel_stage": "Consideration",
+   "answered_on_site": "Yes",
+   "target_url": "https://savemybrain.in/blogs/resources/best-nootropics-for-focus",
+   "serp_format": "Listicle",
+   "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+  },
+  {
+   "question": "Do nootropics actually work?",
+   "source_type": "inferred_question",
+   "intent": "Informational",
+   "funnel_stage": "Awareness",
+   "answered_on_site": "Yes",
+   "target_url": "https://savemybrain.in/blogs/resources/do-nootropics-actually-work-what-science-says",
+   "serp_format": "Explainer",
+   "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+  },
+  {
+   "question": "How long does brahmi take to work for memory?",
+   "source_type": "inferred_question",
+   "intent": "Informational",
+   "funnel_stage": "Consideration",
+   "answered_on_site": "Partial (verify section exists)",
+   "target_url": "https://savemybrain.in/blogs/resources/bacopa-monnieri-101",
+   "serp_format": "Direct-answer paragraph",
+   "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+  },
+  {
+   "question": "What are the side effects of brahmi/bacopa and its drug interactions?",
+   "source_type": "inferred_question",
+   "intent": "Informational",
+   "funnel_stage": "Consideration",
+   "answered_on_site": "Partial",
+   "target_url": "https://savemybrain.in/blogs/resources/bacopa-monnieri-101",
+   "serp_format": "Bulleted list / table",
+   "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+  },
+  {
+   "question": "Is Brahmi the same as Centella asiatica (gotu kola)?",
+   "source_type": "inferred_question",
+   "intent": "Informational",
+   "funnel_stage": "Awareness",
+   "answered_on_site": "No (not evident from titles)",
+   "target_url": "NEW section on blogs/resources/bacopa-monnieri-101",
+   "serp_format": "Short definition + table",
+   "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+  },
+  {
+   "question": "What is BacoMind and is it clinically tested?",
+   "source_type": "inferred_question",
+   "intent": "Informational",
+   "funnel_stage": "Consideration",
+   "answered_on_site": "Yes (page exists; claims need verification)",
+   "target_url": "https://savemybrain.in/pages/bacomind",
+   "serp_format": "Definition + evidence summary",
+   "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+  },
+  {
+   "question": "What is the best L-theanine to caffeine ratio?",
+   "source_type": "inferred_question",
+   "intent": "Informational",
+   "funnel_stage": "Consideration",
+   "answered_on_site": "Yes",
+   "target_url": "https://savemybrain.in/blogs/resources/the-calm-focus-combo-why-l-theanine-caffeine-works-better-together",
+   "serp_format": "Table",
+   "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+  },
+  {
+   "question": "Is natural caffeine different from synthetic caffeine?",
+   "source_type": "inferred_question",
+   "intent": "Informational",
+   "funnel_stage": "Consideration",
+   "answered_on_site": "No",
+   "target_url": "NEW section on blogs/resources/the-calm-focus-combo-why-l-theanine-caffeine-works-better-together",
+   "serp_format": "Short answer (same molecule; source differs)",
+   "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+  },
+  {
+   "question": "Is L-theanine safe to take daily and what is the dose?",
+   "source_type": "inferred_question",
+   "intent": "Informational",
+   "funnel_stage": "Consideration",
+   "answered_on_site": "Yes",
+   "target_url": "https://savemybrain.in/blogs/resources/l-theanine-benefits-dose-and-safety",
+   "serp_format": "Bulleted list",
+   "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+  },
+  {
+   "question": "What vitamin deficiencies cause brain fog (B12, vitamin D)?",
+   "source_type": "inferred_question",
+   "intent": "Informational",
+   "funnel_stage": "Awareness",
+   "answered_on_site": "Partial (B vitamins covered; vitamin D not evident)",
+   "target_url": "https://savemybrain.in/blogs/resources/brain-fog-what-causes-it-and-what-actually-helps",
+   "serp_format": "List",
+   "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+  },
+  {
+   "question": "Are Indian L-theanine/nootropic supplements genuine; how do I check quality?",
+   "source_type": "autocomplete_or_forum",
+   "intent": "Informational",
+   "funnel_stage": "Consideration",
+   "answered_on_site": "Yes (title match)",
+   "target_url": "https://savemybrain.in/blogs/resources/what-to-look-for-when-buying-supplements-india-specific-checklist",
+   "serp_format": "Checklist",
+   "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+  },
+  {
+   "question": "Can students or teenagers take nootropics before exams?",
+   "source_type": "inferred_question",
+   "intent": "Informational",
+   "funnel_stage": "Consideration",
+   "answered_on_site": "No",
+   "target_url": "NEW (needs regulatory/medical review)",
+   "serp_format": "Short answer + caution",
+   "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+  },
+  {
+   "question": "Brahmi vs lion's mane: which is better for memory?",
+   "source_type": "inferred_question",
+   "intent": "Informational",
+   "funnel_stage": "Consideration",
+   "answered_on_site": "Yes",
+   "target_url": "https://savemybrain.in/blogs/resources/brahmi-vs-lions-mane",
+   "serp_format": "Comparison table",
+   "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+  }
+ ],
+ "competitor_comparison": {
+  "selection_method": "Recurring Indian organic results across the 11 WebSearch queries (BacoMind, brahmi/bacopa, L-theanine, brain fog, nootropics India); chosen as brands publishing editorial content next to products. Observations come from search snippets/titles only; no page fetches, so depth/schema/proof cells are TO CONFIRM.",
+  "competitors": [
+   {
+    "name": "Wellbeing Nutrition (wellbeingnutrition.com)",
+    "observed_for": [
+     "BacoMind: dedicated /pages/bacomind® page and an explainer blog"
+    ],
+    "landing_pages": "BacoMind page + blog explainer (observed)",
+    "depth": "Explainer blog (word count TO CONFIRM)",
+    "proof": "Not verified",
+    "schema": "TO CONFIRM",
+    "tools_assets": "None observed",
+    "pricing_clarity": "TO CONFIRM",
+    "vs_target": "smb has an equivalent /pages/bacomind plus ~35-post library and quiz tools, but did not appear in top 10 for 'BacoMind' query"
+   },
+   {
+    "name": "Pure Nutrition (purenutrition.in)",
+    "observed_for": [
+     "best nootropics India",
+     "brain fog supplement India",
+     "nootropics for Indian students"
+    ],
+    "landing_pages": "Editorial posts under /blogs/news targeting 'Indian students' and 'brain fog' (observed)",
+    "depth": "TO CONFIRM",
+    "proof": "Not verified",
+    "schema": "TO CONFIRM",
+    "tools_assets": "None observed",
+    "pricing_clarity": "Product pricing seen on retail partner (Clinikally, L-theanine 200 mg 60 caps Rs 449)",
+    "vs_target": "Ranks for student/brain-fog commercial-informational queries where smb has matching posts but no observed top-10 presence"
+   },
+   {
+    "name": "HealthyHey Nutrition (healthyhey.com)",
+    "observed_for": [
+     "L-theanine India",
+     "natural caffeine + L-theanine capsule",
+     "L-theanine guide India 2026"
+    ],
+    "landing_pages": "Single-ingredient PDPs (L-theanine 100 mg/120 caps; caffeine+L-theanine 60 caps) + 'complete guide for India 2026' blog",
+    "depth": "Guide plus many PDPs across marketplaces",
+    "proof": "Claims FSSAI licence, GMP, HPMC capsules (seller claims, unverified)",
+    "schema": "TO CONFIRM",
+    "tools_assets": "None observed",
+    "pricing_clarity": "Prices on PharmEasy/HealthKart/myUpchar (e.g. 120 caps Rs 769, caffeine+L-theanine 60 caps MRP Rs 1,159)",
+    "vs_target": "Wide marketplace distribution; smb differentiates with BacoMind + B-vitamin combination and evidence content, but lacks marketplace presence in SERPs"
+   }
+  ],
+  "note": "Marketplaces (1mg, PharmEasy, Flipkart, HealthKart, myUpchar, Apollo) dominate transactional ingredient queries and are not realistic head-term competitors."
+ },
+ "content_gaps": [
+  {
+   "topic": "Memory supplements in India (evidence-led)",
+   "gap_type": "Missing page",
+   "funnel_stage": "Consideration",
+   "why_it_matters": "Head commercial query where SERP is marketplace/advertorial; no on-site page targets it",
+   "recommended_format": "Comparison guide, FSSAI-aware",
+   "priority": "High",
+   "effort": "Medium"
+  },
+  {
+   "topic": "Brahmi vs Centella asiatica naming confusion",
+   "gap_type": "Missing section / PAA",
+   "funnel_stage": "Awareness",
+   "why_it_matters": "Noted in SERP; Indian-specific confusion; cheap win",
+   "recommended_format": "Section + FAQ on bacopa-monnieri-101",
+   "priority": "Medium",
+   "effort": "Low"
+  },
+  {
+   "topic": "How long does brahmi take to work",
+   "gap_type": "Answer-format gap",
+   "funnel_stage": "Consideration",
+   "why_it_matters": "Citable direct answer (8-12 weeks per studies) for AI/featured snippets",
+   "recommended_format": "Direct-answer H2 + FAQPage",
+   "priority": "High",
+   "effort": "Low"
+  },
+  {
+   "topic": "Natural vs synthetic caffeine",
+   "gap_type": "Missing section",
+   "funnel_stage": "Consideration",
+   "why_it_matters": "Competitor PDPs lean on 'natural caffeine'; honest explainer builds trust and avoids misleading claims",
+   "recommended_format": "Section in calm-focus combo post",
+   "priority": "Medium",
+   "effort": "Low"
+  },
+  {
+   "topic": "Vitamin D / B12 deficiency and brain fog in India",
+   "gap_type": "Depth gap",
+   "funnel_stage": "Awareness",
+   "why_it_matters": "Indian-context SERP content cites it; brain-fog post does not appear to cover vitamin D",
+   "recommended_format": "Section + test-first advice",
+   "priority": "Medium",
+   "effort": "Low"
+  },
+  {
+   "topic": "Students/minors and nootropics safety",
+   "gap_type": "Missing page / compliance",
+   "funnel_stage": "Consideration",
+   "why_it_matters": "Student pack exists; need a cautious, regulator-aware answer (caffeine, minors)",
+   "recommended_format": "FAQ section with medical review",
+   "priority": "High",
+   "effort": "Low"
+  },
+  {
+   "topic": "BacoMind vs regular brahmi powder/extract",
+   "gap_type": "Comparison gap",
+   "funnel_stage": "Consideration",
+   "why_it_matters": "Supports brand ingredient differentiation; low competition",
+   "recommended_format": "Retarget generic-vs-standardised post",
+   "priority": "Medium",
+   "effort": "Low"
+  },
+  {
+   "topic": "Drug interactions for bacopa and L-theanine",
+   "gap_type": "Depth gap",
+   "funnel_stage": "Consideration",
+   "why_it_matters": "Safety content aids E-E-A-T (YMYL)",
+   "recommended_format": "Table with citations",
+   "priority": "Medium",
+   "effort": "Low"
+  },
+  {
+   "topic": "Quality/authenticity of L-theanine in India",
+   "gap_type": "Trust content",
+   "funnel_stage": "Consideration",
+   "why_it_matters": "Forum anecdote of fakes; checklist post exists, link it from L-theanine posts",
+   "recommended_format": "Internal links + section",
+   "priority": "Low",
+   "effort": "Low"
+  },
+  {
+   "topic": "Marketplace presence (1mg, Amazon, Flipkart)",
+   "gap_type": "Off-site gap",
+   "funnel_stage": "Decision",
+   "why_it_matters": "Transactional ingredient SERPs are marketplace-only; decision for owner",
+   "recommended_format": "Off-site listings",
+   "priority": "Low",
+   "effort": "High"
+  }
+ ],
+ "cannibalization": [
+  {
+   "group": "Listicle overlap: best-nootropics-for-focus / -students-exam-prep / -calmness / -sleep / most-effective-nootropics / do-nootropics-actually-work",
+   "urls": [
+    "https://savemybrain.in/blogs/resources/best-nootropics-for-focus",
+    "https://savemybrain.in/blogs/resources/best-nootropics-for-students-exam-prep",
+    "https://savemybrain.in/blogs/resources/best-nootropics-for-calmness",
+    "https://savemybrain.in/blogs/resources/best-nootropics-for-sleep",
+    "https://savemybrain.in/blogs/resources/most-effective-nootropics-what-the-research-actually-shows",
+    "https://savemybrain.in/blogs/resources/do-nootropics-actually-work-what-science-says"
+   ],
+   "risk": "Medium",
+   "evidence": "keyword-discovery cannibalization_candidates: 'best nootropics' on 3 pages, 'evidence shows' on 2, 'ranked by evidence' on 2; titles share India/evidence framing; best-nootropics-for-focus (3104 words) and most-effective (3790 words) both rank ingredients incl. L-theanine+caffeine, Bacopa",
+   "recommendation": "Assign one primary query each: focus = 'best nootropics for focus India'; most-effective = 'most effective nootropics (clinical trials)'; do-nootropics-work = 'do nootropics work'. Remove overlapping ingredient rankings, cross-link with distinct anchors, and keep one 'best nootropics India' owner (nootropics101 hub). Confirm with GSC query-to-URL data (unavailable)."
+  },
+  {
+   "group": "L-theanine+caffeine vs L-theanine vs citicoline comparison",
+   "urls": [
+    "https://savemybrain.in/blogs/resources/the-calm-focus-combo-why-l-theanine-caffeine-works-better-together",
+    "https://savemybrain.in/blogs/resources/l-theanine-benefits-dose-and-safety",
+    "https://savemybrain.in/blogs/resources/citicoline-vs-l-theanine-vs-l-tyrosine"
+   ],
+   "risk": "Low-Medium",
+   "evidence": "Shared 'L-theanine' topic; distinct primary intents (ratio / dose-safety / comparison)",
+   "recommendation": "Keep distinct; ensure titles/H1s do not repeat 'dose'; bidirectional links."
+  },
+  {
+   "group": "Brahmi cluster",
+   "urls": [
+    "https://savemybrain.in/blogs/resources/bacopa-monnieri-101",
+    "https://savemybrain.in/blogs/resources/brahmi-vs-lions-mane",
+    "https://savemybrain.in/blogs/resources/what-are-medhya-rasayana",
+    "https://savemybrain.in/pages/bacomind"
+   ],
+   "risk": "Low",
+   "evidence": "'side effects' shared by 3 pages; different primary intents",
+   "recommendation": "Fine; make bacopa-monnieri-101 the cluster owner."
+  },
+  {
+   "group": "nootropics101 ?goal= parameter URLs",
+   "urls": [
+    "https://savemybrain.in/pages/nootropics101?goal=calm",
+    "https://savemybrain.in/pages/nootropics101?goal=energy",
+    "https://savemybrain.in/pages/nootropics101?goal=focus",
+    "https://savemybrain.in/pages/nootropics101?goal=memory",
+    "https://savemybrain.in/pages/nootropics101?goal=mood",
+    "https://savemybrain.in/pages/nootropics101?goal=sleep"
+   ],
+   "risk": "Low",
+   "evidence": "Crawl shows 6 parameter URLs, identical title/H1/word_count (1121), canonical = /pages/nootropics101 on each",
+   "recommendation": "Canonicals correct; no cannibalization. Exclude from internal link graph/sitemaps if present (TO CONFIRM)."
+  },
+  {
+   "group": "Brain fog vs mental fatigue vs afternoon slump",
+   "urls": [
+    "https://savemybrain.in/blogs/resources/brain-fog-what-causes-it-and-what-actually-helps",
+    "https://savemybrain.in/blogs/resources/tired-vs-mental-fatigue-what-is-the-difference",
+    "https://savemybrain.in/blogs/resources/why-is-your-brain-exhausted-after-a-day-at-your-desk",
+    "https://savemybrain.in/blogs/resources/afternoon-slump-why-your-focus-crashes-after-lunch"
+   ],
+   "risk": "Low-Medium",
+   "evidence": "Adjacent symptom topics; 'brain fog' phrase on 2 pages (post + /pages/resources hub)",
+   "recommendation": "Brain-fog post owns 'brain fog'; others link into it."
+  },
+  {
+   "group": "Famous-people posts",
+   "urls": [
+    "https://savemybrain.in/blogs/resources/famous-people-who-take-nootropics",
+    "https://savemybrain.in/blogs/resources/celebrities-who-do-digital-fasting"
+   ],
+   "risk": "Info",
+   "evidence": "Low commercial relevance; celebrity health-claim content carries ASCI/endorsement risk",
+   "recommendation": "Review for any implied efficacy endorsement; consider noindex/merge if no traffic (GSC needed)."
+  }
+ ],
+ "hub_and_spoke": {
+  "recommendation": "Yes. The site has a blog (~35 posts) and a /pages/resources hub (CollectionPage). Formalise it as hub-and-spoke with the pillar split by topic rather than one flat library.",
+  "pillars": [
+   {
+    "pillar": "Nootropics in India (pillar)",
+    "url": "https://savemybrain.in/pages/nootropics101",
+    "spokes": [
+     "are-nootropics-legal-in-india",
+     "do-nootropics-actually-work-what-science-says",
+     "most-effective-nootropics-what-the-research-actually-shows",
+     "best-nootropics-for-focus",
+     "best-nootropics-for-students-exam-prep",
+     "best-nootropics-for-calmness",
+     "best-nootropics-for-sleep",
+     "what-to-look-for-when-buying-supplements-india-specific-checklist"
+    ]
+   },
+   {
+    "pillar": "Brahmi / Bacopa / BacoMind",
+    "url": "https://savemybrain.in/blogs/resources/bacopa-monnieri-101",
+    "spokes": [
+     "pages/bacomind (page)",
+     "brahmi-vs-lions-mane",
+     "what-are-medhya-rasayana",
+     "generic-plant-extract-vs-standardized-extract-whats-the-real-difference",
+     "NEW: how long does brahmi take to work (section)"
+    ]
+   },
+   {
+    "pillar": "L-theanine + caffeine",
+    "url": "https://savemybrain.in/blogs/resources/l-theanine-benefits-dose-and-safety",
+    "spokes": [
+     "the-calm-focus-combo-why-l-theanine-caffeine-works-better-together",
+     "citicoline-vs-l-theanine-vs-l-tyrosine",
+     "products/focus"
+    ]
+   },
+   {
+    "pillar": "Brain fog / focus / fatigue",
+    "url": "https://savemybrain.in/blogs/resources/brain-fog-what-causes-it-and-what-actually-helps",
+    "spokes": [
+     "tired-vs-mental-fatigue-what-is-the-difference",
+     "why-is-your-brain-exhausted-after-a-day-at-your-desk",
+     "afternoon-slump-why-your-focus-crashes-after-lunch",
+     "simple-habits-to-get-your-focus-back",
+     "guide-to-b-vitamins-for-brain-health",
+     "what-happens-to-your-brain-when-you-dont-get-enough-sleep"
+    ]
+   },
+   {
+    "pillar": "Screens & attention (separate cluster, low commercial)",
+    "url": "https://savemybrain.in/blogs/resources/how-screens-especially-short-form-content-are-reducing-our-attention-span",
+    "spokes": [
+     "dopamine-and-social-media",
+     "what-happens-to-your-brain-when-you-scroll-3-hours",
+     "celebrities-who-do-digital-fasting",
+     "pages/digital-wellbeing-consultation"
+    ]
+   }
+  ],
+  "notes": "Spoke-to-pillar and pillar-to-spoke links should be bidirectional; every spoke should also link to /products/focus where relevant. Actual inlink counts are in crawl-summary.json 'inlinks' (not audited here). Word counts are topical coverage floors, not ranking targets."
+ },
+ "limitations": [
+  "No GSC/GA4/DataForSEO/Ahrefs: search_volume, difficulty_score, current_position are null; difficulty and opportunity are qualitative SERP inferences.",
+  "keyword-discovery.json reports autocomplete_status=unavailable: no autocomplete suggestions were actually returned despite user consent; seeds are on-site n-grams only. Questions are therefore inferred / SERP-derived.",
+  "11 WebSearch queries run (cap 8-12). WebSearch returns an unspecified result set, not a geo-located Google SERP; 'Not in top 10' means savemybrain.in did not appear in the returned list, not a verified rank.",
+  "Query 'focus supplement for students India exam' returned only exam-coaching pages (ambiguous intent).",
+  "Competitor details are from snippets only; schema/word counts TO CONFIRM.",
+  "Regulatory: 'brain fog' / 'memory' / 'focus' / 'improves memory' claims on product copy, and BacoMind 'clinically studied' claims, must be checked against FSSAI claims regulations and ASCI (TO CONFIRM by counsel). Search results themselves note some competitor claims are sponsored/unverified; none were reused here."
+ ],
+ "queries_run": [
+  "best nootropics India",
+  "brahmi bacopa supplement India buy",
+  "BacoMind",
+  "L-theanine India capsules",
+  "brain fog supplement India",
+  "focus supplement for students India exam",
+  "memory supplement India best brain supplement",
+  "are nootropics legal in India FSSAI",
+  "nootropics India savemybrain focus BacoMind L-theanine",
+  "L-theanine and caffeine capsule India natural caffeine",
+  "how long does brahmi take to work for memory side effects"
+ ]
+}

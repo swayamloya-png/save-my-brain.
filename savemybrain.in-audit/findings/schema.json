@@ -1,0 +1,136 @@
+{
+ "category": "Schema / Structured Data",
+ "score": 74,
+ "what_works": [
+  "Valid JSON-LD with https://schema.org context on all 10 URLs",
+  "Single consistent Organization @id, no duplicates from apps",
+  "Product/Offer with INR price, availability, brand, sku, shipping, returns matches live Shopify data (focus.)",
+  "BlogPosting with author Person, publisher, ISO 8601 dates; WebPage reviewedBy + lastReviewed",
+  "BreadcrumbList on products, pages, posts",
+  "No fabricated aggregateRating"
+ ],
+ "findings": [
+  {
+   "title": "Student pack page has no Product/Offer schema",
+   "severity": "High",
+   "description": "/products/focus-student emits only Organization/WebSite/BreadcrumbList; live prices 749/1398/1947 INR, 3 variants in stock (/products/focus-student.js).",
+   "recommendation": "Deploy fixes/02-product-schema.jsonld in the product template.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Rich Results Test on /products/focus-student shows Product with 3 Offers."
+  },
+  {
+   "title": "Manufacturer entity inconsistent across schema",
+   "severity": "Medium",
+   "description": "Product.manufacturer = Walpar Wellness Private Limited (/products/focus); DietarySupplement.manufacturer = Anitya Mind Pvt Ltd (/pages/ingredients); Organization.legalName = Anitya Mind Private Limited.",
+   "recommendation": "Confirm the correct manufacturer vs marketer and align (use manufacturer only for the manufacturing entity).",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "grep JSON-LD on both pages shows consistent entity names."
+  },
+  {
+   "title": "Blog author jobTitle conflicts with About page",
+   "severity": "Medium",
+   "description": "Swayam Loya is 'Pharmacist' in BlogPosting author on all 3 sampled posts but 'Entrepreneur in Residence' on /pages/about-us Person node.",
+   "recommendation": "Confirm title; make one Person node authoritative (same @id) and fix the template. Link author url to a per-person page if one is created.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Author nodes match across about-us and posts."
+  },
+  {
+   "title": "Return policy markup needs verification",
+   "severity": "Medium",
+   "description": "Offers declare returnPolicyCategory MerchantReturnNotPermitted with merchantReturnLink to /policies/refund-policy.",
+   "recommendation": "Verify against policy text; align markup and Merchant Center settings.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Policy text and markup agree."
+  },
+  {
+   "title": "No gtin; duplicate SKUs across products",
+   "severity": "Medium",
+   "description": "Shopify barcode 884400804761 exists for focus. 1 month (valid GTIN-12) but is not output; student pack variants reuse SKUs FOCUS-1M/2M/3M. 2M/3M variants have no barcode.",
+   "recommendation": "Add gtin12 where barcodes are real; give student variants unique SKUs; add barcodes to variants if available.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Offer gtin12 present; SKUs unique per variant."
+  },
+  {
+   "title": "MobileApplication block is honest but weak",
+   "severity": "Low",
+   "description": "Homepage block url is a Play Store search URL; no rating/review; nested Organization without @id (duplicates entity). App exists per homepage FAQ (Android free, iOS coming).",
+   "recommendation": "Use fixes/01 (publisher by @id); set url/installUrl to the real Play listing (TO CONFIRM). No rich result expected without ratings.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Block references #organization; url is a real listing."
+  },
+  {
+   "title": "Founder Person not defined on homepage",
+   "severity": "Low",
+   "description": "Homepage Organization.founder references /pages/about-us#annie-jain which is defined only on another URL.",
+   "recommendation": "Define Person in homepage graph (included in fixes/01).",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Person node present in homepage JSON-LD."
+  },
+  {
+   "title": "Duplicate BreadcrumbList on /pages/ingredients",
+   "severity": "Low",
+   "description": "Two BreadcrumbList nodes, one without @id.",
+   "recommendation": "Remove the extra block.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "One BreadcrumbList per page."
+  },
+  {
+   "title": "No collection-level markup on /collections/all",
+   "severity": "Low",
+   "description": "Only Organization/WebSite emitted; no BreadcrumbList/CollectionPage/ItemList.",
+   "recommendation": "Optional CollectionPage + ItemList of 2 products.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "ItemList present."
+  },
+  {
+   "title": "FAQPage on 4 pages: no Google SERP benefit",
+   "severity": "Info",
+   "description": "FAQPage on /, /products/focus, /pages/ingredients, /pages/bacomind. Google retired FAQ rich results for all sites on 7 May 2026; AI/GEO benefit unconfirmed. Valid and harmless; answers also repeat health-adjacent claims.",
+   "recommendation": "Keep or remove at discretion; do not add more. Use QAPage only for genuine user Q&A.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "n/a"
+  },
+  {
+   "title": "No Organization duplication; no Microdata/RDFa; no fake ratings",
+   "severity": "Info",
+   "description": "One Organization @id per page across all 10 URLs; no app-injected duplicate blocks; no aggregateRating/Review (correct: no visible reviews; Judge.me present only as analytics pixel).",
+   "recommendation": "Do not add aggregateRating until real, visible reviews exist.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "n/a"
+  }
+ ],
+ "unconfirmed_facts": [
+  "Manufacturer legal entity",
+  "Swayam Loya job title",
+  "Dr. Annie Jain qualification",
+  "foundingDate",
+  "Google Play listing URL / iOS status",
+  "Student pack shipping/returns terms",
+  "Unique SKUs and GTINs for 2M/3M/student variants",
+  "Return policy category accuracy",
+  "Real review count/rating (none exist)"
+ ],
+ "fixes": [
+  {
+   "file": "fixes/01-organization-schema.jsonld",
+   "target": "homepage",
+   "status": "verified-facts-only"
+  },
+  {
+   "file": "fixes/02-product-schema.jsonld",
+   "target": "/products/focus-student",
+   "status": "verified-facts-only"
+  }
+ ]
+}
