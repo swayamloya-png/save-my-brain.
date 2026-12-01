@@ -10,10 +10,10 @@
   <div class="wrap">
     <div class="top">
       <a class="brand" href="index.html">save my brain. marketing handbook</a>
-      <nav class="nav"><a href="index.html">Start</a><a href="audit.html">1 · Audit</a><a href="plan.html" aria-current="page">2 · 30-day plan</a><a href="meta.html">3 · Meta Campaign 2</a></nav>
+      <nav class="nav"><a href="index.html">Start</a><a href="audit.html">Audit</a><a href="learn.html">Learn</a><a href="meta.html">Meta ads</a><a href="google.html">Google ads</a><a href="plan.html" aria-current="page">30-day plan</a></nav>
     </div>
-    <span class="draft">Draft plan · 2–31 Dec 2026 · tick tasks as you go</span>
-    <h1>Fix first, then spend. Thirty days, four weeks, one go / no-go gate.</h1>
+    <span class="draft">Draft plan v2 · 1–31 Dec 2026 · launch 2 Dec evening · tick tasks as you go</span>
+    <h1>Launch small on 2 December, prove it in 14 days, then scale.</h1>
     <p class="lede">Each task says who does it, why it matters and exactly how. A <span class="tag t-amb">Approval</span> tag means Dr. Annie or you must say yes first. Ticks are saved in this browser only.</p>
     <div class="wk" id="weeks"></div>
   </div>
@@ -37,7 +37,8 @@
       <tr><td>Buyer reviews</td><td class="n">0</td><td class="n">10+</td></tr>
       <tr><td>Instagram followers</td><td class="n">~230</td><td class="n">1,000</td></tr>
       <tr><td>Repeat orders from November buyers</td><td class="n">0</td><td class="n">5+</td></tr>
-      <tr><td>Meta cost per purchase</td><td class="n">no purchases</td><td class="n">≤ ₹800</td></tr>
+      <tr><td>Meta purchases (Shopify-checked)</td><td class="n">0</td><td class="n">1+ in the proof phase</td></tr>
+      <tr><td>Meta cost per purchase (Phase 2)</td><td class="n">no purchases</td><td class="n">≤ ₹800</td></tr>
     </tbody></table></div>
   </section>
 
@@ -96,94 +97,85 @@ Doctor-formulated nootropics. Every dose on the label.
 <script>
 {
 const W=[
- {id:"w1",name:"Week 1",dates:"2–8 Dec",goal:"Fix the bucket. No new ad spend.",tasks:[
-  ["w1a","Tue 2 Dec","Check Meta tracking (45 minutes)","Loya","",
-   "If Meta isn't told about purchases correctly, its AI learns from wrong data and every rupee is wasted.",
-   ["Follow Part A of the <a href='meta.html#partA'>Meta guide</a>: Events Manager → Test events → buy-flow test.","Write down: does each of the 5 events show, and is the purchase count close to Shopify's order count?","Send me a screenshot of the Events Manager Overview and Diagnostics tabs if anything looks off."]],
-  ["w1b","Tue 2 Dec","Decide the offers with Dr. Annie","Loya + Dr. Annie","Decision",
-   "The offer is half of conversion. These three decisions change the product page and every ad.",
-   ["Course promise: return unopened jars 2 and 3 within 30 days for a refund. Yes or no?","One public code: keep focus2026 (10%) only? Yes or no?","Free call with Dr. Kruti on 3-month packs: how many calls can she take in December?"]],
-  ["w1c","Wed 3 Dec","Fix the product page (C1–C6)","Loya","Approval",
-   "Ad visitors leave the page without buying. These are the cheapest fixes with the biggest effect.",
-   ["Make 3 months the default: Shopify admin → Products → focus. → Variants → drag '3 months' to the top. Most themes pre-select the first variant; check on your phone afterwards.","Replace the first product photo with the box on an office desk or the phone-dock photo.","Change 'without the jitters or the crash' to 'Calm and switched on, without the jittery edge of strong coffee.'","Add 'Individual experiences vary.' under the tester quotes and the 'how it works' block.","Add 'Received free product as early testers.' to the tester quotes.","Check on a real phone, from an Instagram link, that it all looks right."]],
-  ["w1d","Wed 3 Dec","Check the corporate price","Loya","",
-   "The page may promise ₹699 a bottle while checkout charges ₹749. That's a consumer-law risk.",
-   ["Go to /pages/corporate and add 5 bottles.","Go to checkout and note the price per bottle.","If it's ₹749, fix either the discount amounts in Shopify → Discounts or the text on the corporate page."]],
-  ["w1e","Wed 3 Dec","Clean up discount codes","Loya","",
-   "Fewer codes means less confusion and no leaks to coupon sites.",
-   ["Shopify → Discounts: expire FOCUS599, FOCUS764 and FOCUS799 unless you're using them offline.","Remove WELCOME5 from any website popup; keep it for offline use.","Rename the student-pack SKUs to FOCUS-S-1M, FOCUS-S-2M, FOCUS-S-3M."]],
-  ["w1f","Thu 4 Dec","Watch 60 Clarity recordings (2 hours)","Loya","",
-   "Seeing real visitors scroll and hesitate tells you exactly where they give up.",
-   ["clarity.microsoft.com → Recordings.","Filter: entry URL contains utm_source=ig. Watch 30.","Filter: visited checkout and didn't purchase. Watch 30.","Write 5 short notes (e.g. 'most stop at the price box'). Share them with me and I'll turn them into fixes."]],
-  ["w1g","Thu 4 – Fri 5 Dec","Personally message all ~19 buyers","Dr. Annie / Loya","Approval",
-   "Reviews are our biggest trust gap. A personal message from the founder's team gets replies that automated emails don't.",
-   ["Use the <a href='#d-checkin'>WhatsApp check-in draft</a>.","Only ask for a review after a positive reply.","Log every answer, good or bad, in a Google Sheet. Bad answers are gold for fixing the product page."]],
-  ["w1h","Fri 5 Dec","Turn on abandoned-checkout and after-purchase emails","Loya","Approval",
-   "60 people started checkout and left in the last 60 days. An automatic email wins some back for free.",
-   ["Shopify admin → Marketing → Automations.","Turn on 'Abandoned checkout' and paste the <a href='#d-abandon'>draft</a>.","Create the after-purchase flow: Day 0 how to take it, Day 3 app + Challenge, Day 12 review request, Day 21 reorder.","Send a test to yourself and check it on your phone."]],
-  ["w1i","Fri 5 – Sun 7 Dec","Film with Dr. Annie (about 2 hours)","Dr. Annie + Loya","Approval",
-   "Campaign 1 had no video. Dr. Annie on camera is our strongest unused asset.",
-   ["Founder video (30–45 s): script in the <a href='meta.html#ads'>Meta guide, Ad 1</a>.","Phone-in-the-box ritual reel (15 s): script in Ad 2.","Two myth-busting reels for Instagram: 'Is brahmi just placebo?' and 'Why caffeine and L-theanine 1:2?'","Film vertical (9:16) on a phone, near a window, with a clip-on mic. Native-looking beats polished."]],
-  ["w1j","Sat 6 Dec","Fix the Instagram profile","Loya","",
-   "Every ad tap that visits the profile should see a brand that looks real and active.",
-   ["Paste the <a href='#d-bio'>bio draft</a>.","Create highlights: Start here · How it works · Lab report · Reviews · App · FAQ.","Pin 3 posts: founder intro, how it works, the ritual.","Check the bio link goes to /products/focus, not the old waitlist page."]],
-  ["w1k","Sun 7 Dec","List 30 creators, message 20","Loya","Approval",
-   "Creators bring new followers and give us real-person content for ads.",
-   ["Search Instagram for productivity, office life, startups, CAT/UPSC/GMAT prep. 10,000–100,000 followers.","Check comments are real and they've never promoted 'miracle' products.","Send the <a href='#d-dm'>outreach DM</a> to the best 20."]],
-  ["w1l","Mon 8 Dec","Go / no-go meeting for Campaign 2","Loya + Dr. Annie","Decision",
-   "We only spend on ads once the bucket stops leaking.",
-   ["Tracking passed? (w1a)","Product page fixes live? (w1c)","At least 2 videos edited? (w1i)","At least 3 buyer reviews? (target, not a must)","If any of the first three is 'no', delay launch. Don't skip the gate."]]
+ {id:"w1",name:"Week 1",dates:"1–7 Dec",goal:"Hygiene checks, launch the proof phase on 2 Dec evening, fix the page in parallel.",tasks:[
+  ["w1a","Tue 2 Dec, morning","Check Meta tracking (45 minutes)","Loya","",
+   "If Meta isn't told about purchases, it learns from wrong data and every rupee is wasted.",
+   ["Follow Part A of the <a href='meta.html#partA'>Meta guide</a>.","If Purchase or InitiateCheckout is missing, send me screenshots before doing anything else."]],
+  ["w1b","Tue 2 Dec, morning","Minimum product-page fixes before launch","Loya","Approval",
+   "Ad visitors leave without buying. These are the quick fixes that must be live before ads run.",
+   ["Make 3 months the default: Products → focus. → Variants → drag '3 months' to the top, then check on your phone.","Change 'without the jitters or the crash' to 'Calm and switched on, without the jittery edge of strong coffee.'","Add 'Individual experiences vary.' and 'Received free product as early testers.' under the tester quotes.","Open the discount link savemybrain.in/discount/focus2026?redirect=/products/focus on your phone and check 10% is applied."]],
+  ["w1c","Tue 2 Dec, midday","Send me the creatives","Loya","",
+   "I'll check each one against the creative checklist (claims, disclosure, safe zones, persona hook) before it goes live.",
+   ["Share the files plus the persona each one is for.","Use the copy in Part E of the <a href='meta.html#ads'>Meta guide</a>, or tell me what you changed."]],
+  ["w1d","Tue 2 Dec, afternoon","Build Meta campaigns as drafts","Loya","Spend",
+   "Building in draft lets us check every setting before money is spent.",
+   ["Account settings, audiences, Prospecting and Retargeting campaigns: Parts B–F of the <a href='meta.html'>Meta guide</a>.","Spending limit ₹6,000. Approve the proof-phase budget: ₹150 + ₹60 a day.","Send me screenshots of each screen, including the AI-toggles panel."]],
+  ["w1e","Tue 2 Dec, 8–9 pm","Publish, starting 3 Dec 06:00 IST","Loya","Approval",
+   "Meta reviews the ads overnight and starts with a full day.",
+   ["Follow Part G of the <a href='meta.html#launch'>Meta guide</a>.","3 Dec morning: check every ad is Active. Then hands off for 3 days."]],
+  ["w1f","Wed 3 Dec","Decide the offers with Dr. Annie","Loya + Dr. Annie","Decision",
+   "The offer is half of conversion.",
+   ["Course promise (return unopened jars 2 and 3): yes or no?","Keep focus2026 as the only public code?","Free call with Dr. Kruti on 3-month packs: how many in December?"]],
+  ["w1g","Wed 3 – Thu 4 Dec","Set up Google Ads (lean: ₹100/day)","Loya","Spend",
+   "Catches people already searching for us or for BacoMind.",
+   ["Check search volumes in Keyword Planner first.","Follow the <a href='google.html'>Google page</a>: account setup, then G1 Brand and G2 High-intent."]],
+  ["w1h","Thu 4 Dec","Personally message all ~19 buyers","Dr. Annie / Loya","Approval",
+   "Reviews are our biggest trust gap.",
+   ["Use the <a href='#d-checkin'>WhatsApp check-in draft</a>. Ask for a review only after a positive reply.","Log every answer in a Google Sheet."]],
+  ["w1i","Fri 5 Dec","Turn on abandoned-checkout and after-purchase emails","Loya","Approval",
+   "Checkouts are abandoned 3 out of 4 times. An automatic email wins some back for free.",
+   ["Shopify → Marketing → Automations → Abandoned checkout: paste the <a href='#d-abandon'>draft</a>.","After-purchase flow: Day 0 how to take it, Day 3 app + Challenge, Day 12 review request, Day 21 reorder."]],
+  ["w1j","Fri 5 Dec","Remaining page fixes and code clean-up","Loya","",
+   "Smaller fixes that didn't need to block launch.",
+   ["New first product photo (box on an office desk).","Check the corporate price at checkout (₹699 vs ₹749).","Expire FOCUS599/764/799; remove WELCOME5 from website popups; student SKUs to FOCUS-S-1M/2M/3M."]],
+  ["w1k","Sat 6 – Sun 7 Dec","Film with Dr. Annie; fix Instagram profile; message creators","Dr. Annie + Loya","Approval",
+   "Founder video is the strongest Phase 2 ad; the profile is where ad viewers check us out.",
+   ["Founder video script: <a href='meta.html#ads'>Meta guide, Part E</a>.","Paste the <a href='#d-bio'>bio</a>, add highlights, pin 3 posts.","Send the <a href='#d-dm'>creator DM</a> to 20 creators."]]
  ]},
- {id:"w2",name:"Week 2",dates:"9–15 Dec",goal:"Launch Campaign 2 and the reorder push.",tasks:[
-  ["w2a","Tue 9 Dec","Build Campaign 2 in Ads Manager (as drafts)","Loya","Spend",
-   "Building everything as a draft lets us check every setting before a rupee is spent.",
-   ["Follow the <a href='meta.html'>Meta guide</a> Parts B to E exactly.","Leave everything in draft. Send me screenshots of each screen and I'll check them.","Approve the budget: ₹800/day professionals + ₹200/day aspirants."]],
-  ["w2b","Wed 10 Dec","Launch Campaign 2","Loya","Approval",
-   "Launching mid-week, early morning, gives Meta a clean start.",
-   ["Publish at about 9 am IST (Part F of the Meta guide).","Then don't edit anything for 3 days. Editing restarts Meta's learning."]],
-  ["w2c","Wed 10 Dec","Send 'Complete your 12 weeks' to November buyers","Loya","Approval",
-   "Their first jar runs out in December. This is the cheapest sale of the month.",
-   ["Create a private code: 2+ jars at ₹764 each, expires 20 Dec.","Send the <a href='#d-refill'>email draft</a> through Shopify Email.","For buyers who agreed to WhatsApp messages, send a short version on WhatsApp."]],
-  ["w2d","Thu 11 Dec","Turn on the welcome emails","Loya","Approval",
-   "Popup, quiz and Challenge sign-ups get nothing today.",
-   ["4 emails: Day 0 code + how it works, Day 2 Dr. Annie's story, Day 5 three jobs vs coffee, Day 9 reminder.","I'll draft emails 2 to 4 on request, following the same style as the abandoned-checkout email."]],
-  ["w2e","All week","Post 4 reels + daily stories; ship product to first 5 creators","Dr. Annie / Loya","",
+ {id:"w2",name:"Week 2",dates:"8–14 Dec",goal:"Run the proof phase cleanly; watch, don't fiddle.",tasks:[
+  ["w2a","Daily, 10 min","Daily ads check","Loya","",
+   "Catch problems without fiddling. Most days the right move is to do nothing.",
+   ["Part H of the <a href='meta.html#daily'>Meta guide</a>.","Log Shopify orders tagged utm_source=meta in the Google Sheet."]],
+  ["w2b","Tue 9 Dec","Day-7 review","Loya + me","",
+   "First fair look at which persona ads work.",
+   ["Send me the Ads tab numbers (per ad) and the Shopify numbers.","Pause any persona ad with CTR under 0.6% and 0 checkouts; swap in a 'next in line' ad."]],
+  ["w2c","Wed 10 Dec","'Complete your 12 weeks' to November buyers","Loya","Approval",
+   "Their jars run out this month. The cheapest sale of December.",
+   ["Private code: 2+ jars at ₹764 each, expires 20 Dec.","Send the <a href='#d-refill'>email draft</a>; WhatsApp only to those who opted in."]],
+  ["w2d","All week","Instagram: 4 reels + daily stories; ship to creators","Dr. Annie / Loya","",
    "Steady posting builds the follower count that makes ads trustworthy.",
-   ["Reels: 2 myth-busting, 1 desk moment, 1 ritual.","Stories daily: a poll or quiz plus the Challenge link.","Ship product to the creators who said yes; ask them to use it for 14 days first."]],
-  ["w2f","Daily, 10 min","Daily ads check","Loya","",
-   "Catch problems early without fiddling. Most days the right move is to do nothing.",
-   ["Follow the daily routine in Part G of the <a href='meta.html#partG'>Meta guide</a>.","Send me the numbers on Fri 12 Dec and Mon 15 Dec; I'll write a review and next steps."]]
+   ["2 myth-busting reels, 1 desk moment, 1 ritual. Stories daily with a poll and the Challenge link."]],
+  ["w2e","Thu 11 Dec","Watch 60 Clarity recordings","Loya","",
+   "Seeing where ad visitors stop tells us what to fix next.",
+   ["Filter utm_source=meta (30) and checkout-without-purchase (30). Send me 5 notes."]]
  ]},
- {id:"w3",name:"Week 3",dates:"16–22 Dec",goal:"Optimise, and add proof.",tasks:[
-  ["w3a","Mon 15 Dec","Weekly decision day: pause losers, add 2 new ads","Loya","Approval",
-   "Fresh, different ads keep Meta finding new buyers.",
-   ["Apply the kill and keep rules in Part H of the <a href='meta.html#partH'>Meta guide</a>.","Add 2 new concepts, e.g. the tester testimonial (Ad 5) or a first real buyer review."]],
+ {id:"w3",name:"Week 3",dates:"15–21 Dec",goal:"Day-14 decision, then scale or fix.",tasks:[
+  ["w3a","Tue 16 Dec","Day-14 decision","Loya + Dr. Annie + me","Decision",
+   "Decide on the whole funnel, not on luck.",
+   ["Use the decision table in Part I of the <a href='meta.html#decide'>Meta guide</a>.","If Meta brought a real purchase: Phase 2 budget (₹800–1,000/day), aspirants on, founder video in."]],
   ["w3b","When 5+ reviews","Show reviews on the product page","Loya","",
-   "Reviews right next to the price are the strongest trust signal.",
-   ["Shopify → Online Store → Customize → product template → add the Judge.me Reviews block under the price.","Show all reviews, including critical ones."]],
+   "Reviews next to the price are the strongest trust signal.",
+   ["Add the Judge.me block under the price. Show all reviews, including critical ones."]],
   ["w3c","Wed 17 Dec","Decide the cash-on-delivery test","Loya + Dr. Annie","Decision",
-   "Up to 3 in 4 checkouts are abandoned. COD may unlock some, but refused parcels cost money.",
-   ["Only start if tracking is clean.","1-month pack only, ₹49 COD fee shown upfront, for 2 weeks.","Stop if more than 1 in 4 COD parcels come back."]],
+   "Up to 3 in 4 checkouts are abandoned; COD may unlock some.",
+   ["1-month only, ₹49 fee shown upfront, 2 weeks. Stop if more than 1 in 4 COD parcels come back."]],
   ["w3d","All week","Check every creator post before it goes live","Loya","Approval",
-   "One bad health claim from a creator is our legal problem, not theirs.",
-   ["Check for #ad / Paid partnership at the start.","No 'proven', 'cures', 'no side effects', 'crack UPSC'.","Ask for partnership-ad permission on the best ones."]],
-  ["w3e","Optional","₹3,000 boost on the best founder reel","Loya","Spend",
-   "A small boost to the right people can speed up follower growth.",
-   ["Boost from Instagram: goal 'More profile visits', ages 24–40, top metro cities, 10 days.","Stop if each new follower costs more than ₹15."]]
+   "A creator's bad claim is our legal problem.",
+   ["#ad / Paid partnership at the start. None of the red-list words."]]
  ]},
- {id:"w4",name:"Week 4",dates:"23–31 Dec",goal:"Scale what works, plan January.",tasks:[
-  ["w4a","Tue 23 Dec","Run the best creator reel as a partnership ad","Loya","Approval",
-   "Ads shown from a creator's own handle reach their followers, who already trust them.",
-   ["Creator grants partnership access in Instagram.","Add it as a new ad in the professionals campaign (Part E of the Meta guide)."]],
-  ["w4b","Every 3–4 days","Scale winners by +20%","Loya","Approval",
-   "Bigger jumps restart Meta's learning and usually push costs up.",
-   ["Only if cost per purchase has stayed ≤ ₹600 for 3 days running.","Raise the campaign budget by 20%, never more."]],
-  ["w4c","Fri 26 Dec","Prepare the New Year ad","Me (draft) → Loya","Approval",
-   "'12 weeks from 1 January takes you to the end of March' is a natural, honest hook.",
+ {id:"w4",name:"Week 4",dates:"22–31 Dec",goal:"Scale what works, plan January.",tasks:[
+  ["w4a","Every 3–4 days","Scale winners by +20%","Loya","Approval",
+   "Bigger jumps restart Meta's learning.",
+   ["Only while cost per purchase stays ≤ ₹800 (Shopify-checked)."]],
+  ["w4b","Tue 23 Dec","Best creator reel as a partnership ad","Loya","Approval",
+   "It reaches the creator's followers, who already trust them.",
+   ["Creator grants partnership access; add as a new ad in Prospecting."]],
+  ["w4c","Fri 26 Dec","New Year ad: '12 weeks from 1 Jan'","Me (draft) → Loya","Approval",
+   "An honest, natural hook for a 12-week course.",
    ["Ask me to draft it. No 'resolution miracle' claims."]],
   ["w4d","Wed 31 Dec","Month-end report and lessons","Me (draft) → Loya","",
    "Writing down what worked stops us repeating mistakes.",
-   ["Send me the Ads Manager and Shopify numbers.","I'll write the report and add the lessons to ads-history.md.","Also run the 30-day SEO recheck from the SEO audit."]]
+   ["Send me the Meta, Google and Shopify numbers. I'll update ads-history.md and the Learnings section."]]
  ]}
 ];
 const KEY="smb_plan_v1";let done={};

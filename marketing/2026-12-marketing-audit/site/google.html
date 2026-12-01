@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Google Ads Starter Guide</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Newsreader:opsz,wght@6..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+
+<header class="band hero">
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="index.html">save my brain. marketing handbook</a>
+      <nav class="nav"><a href="index.html">Start</a><a href="audit.html">Audit</a><a href="learn.html">Learn</a><a href="meta.html">Meta ads</a><a href="google.html" aria-current="page">Google ads</a><a href="plan.html">30-day plan</a></nav>
+    </div>
+    <span class="draft">Reference draft · start only after Meta's tracking check passes</span>
+    <h1>Meta creates demand. Google catches people already searching.</h1>
+    <p class="lede">On Google you pay only when someone who typed "BacoMind" or "save my brain" clicks. Few people search for these yet, so spend stays small by itself. Start with two tiny Search campaigns, skip everything automated, and grow only after purchases come in.</p>
+    <div class="kpis">
+      <div class="kpi"><b>₹100/day</b><span>lean budget, 2 campaigns</span></div>
+      <div class="kpi"><b>≤ ₹15</b><span>max price per click</span></div>
+      <div class="kpi"><b>0</b><span>Performance Max, Display or YouTube campaigns for now</span></div>
+      <div class="kpi"><b>Weekly</b><span>search-terms check to block wasted clicks</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="band"><div class="wrap">
+  <nav class="toc"><a href="#why">What to run</a><a href="#setup">Account setup</a><a href="#settings">Campaign settings</a><a href="#kw">Keywords</a><a href="#ads">Ads</a><a href="#rules">Weekly rules</a><a href="#amazon">Amazon note</a><a href="#src">Sources</a></nav>
+
+  <section id="why">
+    <h2 style="margin-top:28px">What to run, in order of value</h2>
+    <div class="scroll"><table class="stack"><thead><tr><th>Campaign</th><th>What it catches</th><th class="n">Lean</th><th class="n">Stretch</th><th>Verdict</th></tr></thead><tbody>
+      <tr><td data-l="Campaign"><b>G1 · Brand Search</b></td><td data-l="Catches">People searching "save my brain", often after seeing an Instagram ad or a friend's jar</td><td class="n" data-l="Lean">₹30/day</td><td class="n" data-l="Stretch">₹30/day</td><td data-l="Verdict"><span class="tag t-ok">Start now</span> Cheapest, highest-intent clicks, and stops other brands or resellers from appearing above you.</td></tr>
+      <tr><td data-l="Campaign"><b>G2 · High-intent Search</b></td><td data-l="Catches">"bacomind", "caffeine l theanine capsules", "nootropics india"</td><td class="n" data-l="Lean">₹70/day</td><td class="n" data-l="Stretch">₹70/day</td><td data-l="Verdict"><span class="tag t-ok">Start now</span> People comparing exactly what we sell.</td></tr>
+      <tr><td data-l="Campaign"><b>G3 · Standard Shopping</b></td><td data-l="Catches">Product searches showing a photo and price</td><td class="n" data-l="Lean">—</td><td class="n" data-l="Stretch">₹70/day</td><td data-l="Verdict"><span class="tag t-amb">If approved</span> Only if the product is approved in Merchant Center.</td></tr>
+      <tr><td data-l="Campaign">Performance Max · Display · YouTube · Demand Gen</td><td data-l="Catches">Broad, automated reach</td><td class="n" data-l="Lean">₹0</td><td class="n" data-l="Stretch">₹0</td><td data-l="Verdict"><span class="tag t-red">Not now</span> These need steady purchase data. Without it they spend on cheap, low-intent placements and take credit for brand searches.</td></tr>
+    </tbody></table></div>
+    <p class="warn"><b>Unknown: how many people search these words in India.</b> The SEO audit couldn't measure search volumes. Before launching, open <b>Google Ads → Tools → Keyword Planner → Get search volume</b> (free) and paste the keyword list below. If a keyword shows almost no searches, skip it.</p>
+  </section>
+
+  <section id="setup">
+    <h2 style="margin-top:40px">Account setup (once, about 1 hour)</h2>
+    <ol class="steps">
+      <li>Create the Google Ads account in <b>expert mode</b> ("Switch to Expert Mode" at the bottom of the setup screen). Smart campaigns hide every control.</li>
+      <li>Currency <b>INR</b>, time zone <b>(GMT+05:30) India</b>. Neither can be changed later. Add the company GSTIN in billing (Google also charges 18% GST).</li>
+      <li><b>Conversion tracking:</b> install Shopify's <b>Google &amp; YouTube</b> app and connect this ads account. In Google Ads → Goals → Conversions, keep only <b>Purchase</b> as the primary goal; set add to cart and begin checkout as secondary.</li>
+      <li>Turn on <b>enhanced conversions</b> in the same goal settings, and <b>auto-tagging</b> in Admin → Account settings.</li>
+      <li>Link <b>GA4</b> and <b>Merchant Center</b> (Admin → Linked accounts). In Merchant Center, check focus. shows "Approved" with no policy warnings.</li>
+      <li><b>Recommendations → Auto-apply:</b> untick everything. Otherwise Google changes keywords, bids and ads by itself.</li>
+    </ol>
+  </section>
+
+  <section id="settings">
+    <h2 style="margin-top:40px">Campaign settings (same for G1 and G2)</h2>
+    <div class="fields">
+      <div class="field fhead"><span>Setting</span><span>Pick</span><span>Why</span></div>
+      <div class="field"><span class="k">Objective · type</span><span class="val">Sales · Search</span><span class="why">Text ads on Google search results.</span></div>
+      <div class="field"><span class="k">Conversion goals</span><span class="val">Account default (Purchase only)</span><span class="why">So Google optimises for sales.</span></div>
+      <div class="field"><span class="k">Names</span><span class="val">SMB_G1_Brand · SMB_G2_HighIntent</span><span class="why">Separate budgets, so brand can't eat everything.</span></div>
+      <div class="field"><span class="k">Networks</span><span class="val"><span class="off">Untick</span> Search Partners and Display Network</span><span class="why">Both add cheaper, lower-quality clicks.</span></div>
+      <div class="field"><span class="k">Locations</span><span class="val">India · "Presence: people in or regularly in"</span><span class="why">Search intent is strong anywhere we ship; the default "interest" option also shows ads to people outside India.</span></div>
+      <div class="field"><span class="k">Languages</span><span class="val">English, Hindi</span><span class="why">Many people search in English with Hindi phone settings.</span></div>
+      <div class="field"><span class="k">AI Max for Search</span><span class="val"><span class="off">Off</span></span><span class="why">It expands keywords and rewrites ad text, which is risky for health claims and loses control.</span></div>
+      <div class="field"><span class="k">Automatically created assets</span><span class="val"><span class="off">Off</span></span><span class="why">Same reason: Google would write text from our website.</span></div>
+      <div class="field"><span class="k">Bidding</span><span class="val">Manual CPC · max ₹10 brand, ₹15 non-brand</span><span class="why">At 1.5% conversion, ₹12 a click roughly breaks even. After 15+ purchases in 30 days, switch to "Maximise conversions".</span></div>
+      <div class="field"><span class="k">Budget</span><span class="val">G1 ₹30/day · G2 ₹70/day</span><span class="why">Google may spend up to 2× on a busy day but balances out across the month.</span></div>
+      <div class="field"><span class="k">Ad schedule · devices</span><span class="val">All day · all devices</span><span class="why">Not enough data to restrict yet.</span></div>
+      <div class="field"><span class="k">Audience segments</span><span class="val">Observation only (optional)</span><span class="why">"Targeting" mode would shrink tiny volumes further.</span></div>
+      <div class="field"><span class="k">Match types</span><span class="val">Exact and phrase only; no broad match</span><span class="why">Broad match brings unrelated searches on small budgets.</span></div>
+    </div>
+  </section>
+
+  <section id="kw">
+    <h2 style="margin-top:40px">Keywords, negatives and extensions</h2>
+    <p>Layout follows the ad-writing standard in our ads playbook: structure, then negatives, then extensions, then ads. <b>[exact]</b> and <b>"phrase"</b> show the match type to choose.</p>
+    <h3>Ad group structure</h3>
+    <div class="scroll"><table class="stack"><thead><tr><th>Campaign · ad group</th><th>Keywords</th><th>Ad</th></tr></thead><tbody>
+      <tr><td data-l="Group">G1 · Brand</td><td data-l="Keywords">[save my brain] · "save my brain" · [savemybrain] · "save my brain focus" · "save my brain nootropics" · "save my brain capsules"</td><td data-l="Ad">RSA1</td></tr>
+      <tr><td data-l="Group">G2 · BacoMind</td><td data-l="Keywords">[bacomind] · "bacomind capsules" · "bacomind supplement" · "bacopa monnieri capsules" · "bacopa extract capsules"</td><td data-l="Ad">RSA2</td></tr>
+      <tr><td data-l="Group">G2 · Caffeine + L-theanine</td><td data-l="Keywords">"caffeine l theanine" · "l theanine and caffeine" · "caffeine l theanine capsules" · "l theanine caffeine supplement"</td><td data-l="Ad">RSA2</td></tr>
+      <tr><td data-l="Group">G2 · Nootropics</td><td data-l="Keywords">"nootropics india" · "buy nootropics" · "nootropic supplement" · "nootropic capsules" · "focus supplement" · "supplement for focus and concentration"</td><td data-l="Ad">RSA2</td></tr>
+    </tbody></table></div>
+    <h3>Negative keywords (add before launch)</h3>
+    <div class="grid2">
+      <div class="card"><h3>Campaign level (both)</h3><p>free · jobs · salary · wholesale · distributor · manufacturer · pdf · meaning · in hindi · reddit · kids · children · child · jee · neet · class 10 · class 12 · syrup · oil · powder · seeds · plant · pregnancy · adhd · dementia · alzheimer · anxiety · depression</p><p class="plain">Students under 18, disease searches, and people wanting brahmi oil or powder aren't our buyers, and disease words also invite claims trouble.</p></div>
+      <div class="card"><h3>Ad group level</h3><p><b>All G2 groups:</b> save my brain · savemybrain (sends brand searches to G1).</p><p><b>BacoMind:</b> himalaya · patanjali · dabur · tablet price · ayurvedic tablet.</p><p><b>Nootropics:</b> modafinil · armodafinil · piracetam · smart drug · adderall (prescription or banned products we never want next to).</p></div>
+    </div>
+    <h3>Sitelinks</h3>
+    <div class="scroll"><table class="stack"><thead><tr><th>Title (≤ 25)</th><th>Line 1 (≤ 35)</th><th>Line 2 (≤ 35)</th><th>URL</th></tr></thead><tbody>
+      <tr><td data-l="Title">Shop focus.</td><td data-l="Line 1">One capsule, three jobs</td><td data-l="Line 2">₹25/day on the 12-week course</td><td data-l="URL">/products/focus</td></tr>
+      <tr><td data-l="Title">How it works</td><td data-l="Line 1">Every ingredient and dose</td><td data-l="Line 2">Why each one is there</td><td data-l="URL">/pages/ingredients</td></tr>
+      <tr><td data-l="Title">BacoMind® explained</td><td data-l="Line 1">The brahmi extract we use</td><td data-l="Line 2">Studied over 12 weeks</td><td data-l="URL">/pages/bacomind</td></tr>
+      <tr><td data-l="Title">Nootropics 101</td><td data-l="Line 1">70 ingredients, graded</td><td data-l="Line 2">With the research behind each</td><td data-l="URL">/pages/nootropics101</td></tr>
+      <tr><td data-l="Title">Corporate gifting</td><td data-l="Line 1">Brain-health gifts for teams</td><td data-l="Line 2">GST invoice included</td><td data-l="URL">/pages/corporate</td></tr>
+    </tbody></table></div>
+    <h3>Callouts (≤ 25 characters each)</h3>
+    <p class="copy">Free Shipping, All India · Doctor-formulated · Every Dose on the Label · WHO-GMP Facility · FSSAI Licensed · 100% Vegetarian · No Proprietary Blends · UPI &amp; Card Checkout</p>
+  </section>
+
+  <section id="ads">
+    <h2 style="margin-top:40px">The ads (Responsive Search Ads)</h2>
+    <p>Google mixes and matches these lines. Every headline is checked at 30 characters or less, every description at 90 or less. Nothing is pinned. If Google flags the full stop in "save my brain.", drop only that full stop.</p>
+    <div class="grid2">
+      <div class="card"><h3>RSA1 · Brand (G1)</h3><p><b>Final URL:</b> https://savemybrain.in/products/focus · <b>Paths:</b> focus / nootropics</p>
+        <div class="scroll" style="margin:6px 0"><table><thead><tr><th>Headline</th><th class="n">Chars</th></tr></thead><tbody>
+          <tr><td>save my brain. Official Site</td><td class="n">28</td></tr><tr><td>focus. by save my brain.</td><td class="n">24</td></tr><tr><td>Doctor-formulated Nootropic</td><td class="n">27</td></tr><tr><td>Every Dose on the Label</td><td class="n">23</td></tr><tr><td>One Capsule, Three Jobs</td><td class="n">23</td></tr><tr><td>BacoMind® + L-Theanine</td><td class="n">22</td></tr><tr><td>Calm Focus Today</td><td class="n">16</td></tr><tr><td>Sharper Every Week</td><td class="n">18</td></tr><tr><td>₹25/day on the 12-Week Course</td><td class="n">29</td></tr><tr><td>10% Off Your First Order</td><td class="n">24</td></tr><tr><td>Free Shipping Across India</td><td class="n">26</td></tr><tr><td>Made in a WHO-GMP Facility</td><td class="n">26</td></tr><tr><td>No Proprietary Blends</td><td class="n">21</td></tr><tr><td>Clinically Studied Ingredients</td><td class="n">30</td></tr><tr><td>Shop focus. Online</td><td class="n">18</td></tr>
+        </tbody></table></div>
+        <div class="scroll" style="margin:6px 0"><table><thead><tr><th>Description</th><th class="n">Chars</th></tr></thead><tbody>
+          <tr><td>Natural caffeine + L-theanine, BacoMind® brahmi and B vitamins in one daily capsule.</td><td class="n">84</td></tr><tr><td>Doctor-formulated. Every dose on the label, lab report public. Adults 18+.</td><td class="n">74</td></tr><tr><td>Calm focus within the hour, memory support over weeks. Individual experiences vary.</td><td class="n">83</td></tr><tr><td>Use code focus2026 for 10% off your first order. Free shipping across India.</td><td class="n">76</td></tr>
+        </tbody></table></div></div>
+      <div class="card"><h3>RSA2 · High-intent (all G2 groups)</h3><p><b>Final URL:</b> https://savemybrain.in/products/focus · <b>Paths:</b> nootropics / bacomind</p>
+        <div class="scroll" style="margin:6px 0"><table><thead><tr><th>Headline</th><th class="n">Chars</th></tr></thead><tbody>
+          <tr><td>BacoMind® Brahmi 300 mg</td><td class="n">23</td></tr><tr><td>Caffeine + L-Theanine 1:2</td><td class="n">25</td></tr><tr><td>Nootropics, Without the Hype</td><td class="n">28</td></tr><tr><td>One Capsule, Three Jobs</td><td class="n">23</td></tr><tr><td>Every Dose on the Label</td><td class="n">23</td></tr><tr><td>Doctor-formulated in India</td><td class="n">26</td></tr><tr><td>Clinically Studied Ingredients</td><td class="n">30</td></tr><tr><td>No Proprietary Blends</td><td class="n">21</td></tr><tr><td>Calm Focus Within the Hour</td><td class="n">26</td></tr><tr><td>₹25/day · 12-Week Course</td><td class="n">24</td></tr><tr><td>10% Off Your First Order</td><td class="n">24</td></tr><tr><td>Free Shipping Across India</td><td class="n">26</td></tr><tr><td>Lab-tested, Report Public</td><td class="n">25</td></tr><tr><td>Only 40 mg Natural Caffeine</td><td class="n">27</td></tr><tr><td>Shop focus. by save my brain.</td><td class="n">29</td></tr>
+        </tbody></table></div>
+        <div class="scroll" style="margin:6px 0"><table><thead><tr><th>Description</th><th class="n">Chars</th></tr></thead><tbody>
+          <tr><td>300 mg BacoMind®, 80 mg L-theanine, 40 mg natural caffeine and B6, B9, B12. One a day.</td><td class="n">86</td></tr><tr><td>BacoMind® is the brahmi extract used in 12-week human trials on memory and learning.</td><td class="n">84</td></tr><tr><td>Doctor-formulated, WHO-GMP made, FSSAI licensed. Nutraceutical, not a medicine. 18+.</td><td class="n">84</td></tr><tr><td>Calm focus today, sharper every week. Individual experiences vary. Free shipping.</td><td class="n">81</td></tr>
+        </tbody></table></div></div>
+    </div>
+    <p class="plain">"Calm focus within the hour" is founder-approved wording but amber on our compliance list. "Individual experiences vary" sits in the descriptions, and the product page carries it too (fix C5 in the audit).</p>
+  </section>
+
+  <section id="rules">
+    <h2 style="margin-top:40px">Weekly rules</h2>
+    <div class="scroll"><table class="stack"><thead><tr><th>Check</th><th>Do</th></tr></thead><tbody>
+      <tr><td data-l="Check">Insights &amp; reports → Search terms (every Monday)</td><td data-l="Do">Any search that isn't about buying our kind of product → add it as a negative.</td></tr>
+      <tr><td data-l="Check">A keyword spent ₹300 with 0 checkouts</td><td data-l="Do">Pause it.</td></tr>
+      <tr><td data-l="Check">A keyword gets impressions but almost no clicks</td><td data-l="Do">Check whether the ad's headlines match the search; add a headline using that word.</td></tr>
+      <tr><td data-l="Check">"Limited by budget" on G1 Brand</td><td data-l="Do">Raise brand only. It's the cheapest, most profitable click.</td></tr>
+      <tr><td data-l="Check">15+ purchases in 30 days</td><td data-l="Do">Switch G2 to "Maximise conversions" and consider Standard Shopping.</td></tr>
+    </tbody></table></div>
+  </section>
+
+  <section id="amazon">
+    <h2 style="margin-top:40px">A note on Amazon</h2>
+    <p>focus. is already on Amazon.in at ₹849. People searching Amazon for "brahmi capsules" or "l theanine" are ready to buy. A small Sponsored Products test (₹100–150/day, exact-match keywords) may produce a first sale faster than Meta. It's a separate decision, and Amazon orders don't feed Meta's pixel. Worth discussing after the proof phase.</p>
+  </section>
+
+  <section id="src">
+    <h2 style="margin-top:40px">Sources</h2>
+    <ul>
+      <li><a href="https://support.google.com/adspolicy/answer/176031?hl=en">Google: Healthcare and medicines policy</a> · <a href="https://support.google.com/adspolicy/answer/15595718?hl=en">Google: Unapproved substances</a> · <a href="https://www.adboost.health/advertising/supplements-on-google/">Supplements on Google 2026 (AdBoost)</a></li>
+      <li><a href="https://www.storegrowers.com/performance-max-campaigns/">PMax for ecommerce 2026 (Store Growers)</a> · <a href="https://www.monastic.media/insights/performance-max-d2c-brands-india">PMax for Indian D2C (Monastic)</a> · <a href="https://autsync.in/google-performance-max-for-indian-d2c-brands-the-complete-2026-guide/">PMax guide for Indian D2C (Autsync)</a> · <a href="https://www.attnagency.com/blog/pmax-vs-standard-shopping-dtc">PMax vs Standard Shopping (ATTN)</a> · <a href="https://www.veloxisglobal.com/blog/google-ads-for-d2c-brands">Google Shopping in India (Veloxis)</a></li>
+      <li>Internal: ads playbook (Google search playbook, RSA spec), savemybrain.in SEO audit keyword findings</li>
+    </ul>
+  </section>
+</div></main>
+<footer class="band foot"><div class="wrap">Internal draft · 1 Dec 2026. <a href="plan.html">Next: the 30-day plan →</a></div></footer>
+</body></html>
