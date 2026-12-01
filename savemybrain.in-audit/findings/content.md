@@ -125,7 +125,7 @@ Context: the site correctly carries disclaimers ("not medicines... not intended 
 ## E-E-A-T assessment
 
 Strengths:
-- Every blog post has a visible "Written by / Reviewed by / Last reviewed" block, a "Disclosure" section on product-related posts, a medical disclaimer and a References/Sources section (38 to 44 linked sources per top posts such as most-effective-nootropics; 6 to 14 on most). Extracted text drops link titles, but raw HTML shows linked references (6 to 31 external links per post).
+- Every blog post has a visible "Written by / Reviewed by / Last reviewed" block, a "Disclosure" section on product-related posts, a medical disclaimer and a References/Sources section (24 reference lines in most-effective-nootropics, 6 to 20 in most others). Extracted text drops some link titles, but raw HTML shows linked references (11 to 31 external links per post, up to 19 PubMed/DOI links).
 - Candid evidence grading (e.g. Bacopa post: "modest ... trials were small", "Same-day effect: Not supported"). This is rare and trust-building.
 - About / Contact: registered entity (Anitya Mind Private Limited, Thane), FSSAI licences for brand and manufacturer, named grievance officer, ToS phone number.
 - /pages/bacomind includes a batch certificate-of-analysis (batch FBD2608057, 27.4% total bacosides) and discloses the manufacturer's involvement in trials.
