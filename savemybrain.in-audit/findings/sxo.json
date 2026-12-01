@@ -1,0 +1,221 @@
+{
+ "category": "SXO",
+ "score": 63,
+ "sxo_gap_score": {
+  "overall": 63,
+  "pages": {
+   "/": 62,
+   "/products/focus": 76,
+   "/products/focus-student": 57,
+   "/pages/ingredients": 58
+  }
+ },
+ "what_works": [
+  "/products/focus is the right page type (PDP) for transactional supplement queries and has Product+Offer+FAQPage+Breadcrumb schema",
+  "All six doses disclosed, no proprietary blend, COA link and FSSAI licence numbers shown",
+  "Caffeine 40 mg : L-theanine 80 mg is a clear differentiator vs Indian competitors at 95-200 mg caffeine",
+  "/pages/ingredients is a strong evidence-led explainer with DietarySupplement and FAQPage schema",
+  "Large guide library in /blogs/resources matches informational SERP intent (brain fog, legality, L-theanine+caffeine)",
+  "Responsible disclaimers (not a medicine, 18+, pregnancy/caffeine cautions)"
+ ],
+ "serp_consensus": [
+  {
+   "query": "nootropics India",
+   "dominant_type": "marketplace PDP/category",
+   "confidence_pct": 65,
+   "mismatch": "HIGH (homepage)"
+  },
+  {
+   "query": "brahmi supplement",
+   "dominant_type": "marketplace PDP",
+   "confidence_pct": 85,
+   "mismatch": "MEDIUM (/products/focus)"
+  },
+  {
+   "query": "focus supplement for students India",
+   "dominant_type": "education/coaching content (no supplement results)",
+   "confidence_pct": 90,
+   "mismatch": "CRITICAL (student PDP noindex)"
+  },
+  {
+   "query": "brain fog supplement India",
+   "dominant_type": "informational listicle/guide (mixed with PDP)",
+   "confidence_pct": 45,
+   "mismatch": "HIGH"
+  },
+  {
+   "query": "L-theanine caffeine capsules India",
+   "dominant_type": "marketplace PDP",
+   "confidence_pct": 90,
+   "mismatch": "MEDIUM"
+  }
+ ],
+ "serp_features": {
+  "ai_overview": "unverified",
+  "featured_snippet": "unverified",
+  "paa": "hidden; question-mining fallback used",
+  "video_image_packs": "unverified",
+  "local_pack": "not observed",
+  "discussions": "not observed",
+  "related_searches": "unavailable (autocomplete unavailable)"
+ },
+ "question_signals": {
+  "source": "Question-mining fallback (live Google PAA box hidden in WebSearch)",
+  "questions": [
+   "Does bacopa/brahmi work?",
+   "Is bacopa safe / side effects, thyroid medication interaction?",
+   "Are nootropics legal in India?",
+   "What is the best supplement for brain fog?",
+   "Do B vitamins/L-theanine help brain fog?",
+   "How much caffeine is in L-theanine capsules?"
+  ]
+ },
+ "persona_scores": {
+  "personas": [
+   "student",
+   "working_professional",
+   "skeptic",
+   "parent_gift",
+   "corporate_hr"
+  ],
+  "pages": {
+   "/": [
+    59,
+    63,
+    51,
+    45,
+    34
+   ],
+   "/products/focus": [
+    67,
+    76,
+    58,
+    55,
+    55
+   ],
+   "/products/focus-student": [
+    78,
+    55,
+    47,
+    51,
+    26
+   ],
+   "/pages/ingredients": [
+    55,
+    53,
+    59,
+    39,
+    29
+   ]
+  },
+  "note": "each score = Relevance+Clarity+Trust+Action, 25 each; analyst heuristic"
+ },
+ "findings": [
+  {
+   "title": "Student pack page is noindex,nofollow",
+   "severity": "Critical",
+   "description": "/products/focus-student has meta robots noindex,nofollow (parse of fetched HTML), so it cannot rank for student/exam queries. Its meta description duplicates /products/focus (crawl-summary duplicate_descriptions) and og:image is identical.",
+   "recommendation": "Confirm intent; if the page should rank, remove noindex/nofollow and write a unique title and meta description. TO CONFIRM with owner.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Fetch page and confirm no robots meta noindex; check Search Console indexing once connected."
+  },
+  {
+   "title": "Homepage is brand-story page type vs marketplace/legal-explainer SERP for 'nootropics India'",
+   "severity": "High",
+   "description": "Results for 'nootropics India' are 1mg, PharmEasy, Flipkart, ubuy listings plus legal/explainer articles; homepage (1,013 words) is brand story, app and tools, with no ItemList/Product schema.",
+   "recommendation": "Add a clear product module with price and CTA near the top, link /pages/nootropics101 and are-nootropics-legal-in-india prominently, and consider Product/ItemList schema.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Homepage shows price, rating-free Product schema and links to the two guides."
+  },
+  {
+   "title": "Informational queries (brain fog, students) are guide-intent; in-scope PDPs are the wrong type",
+   "severity": "High",
+   "description": "Brain fog SERP is led by Healthline/MedicineNet/Outlook listicles and brand blogs; student query returns exam-prep content only. Matching blog posts exist (brain-fog-what-causes-it-and-what-actually-helps, best-nootropics-for-students-exam-prep).",
+   "recommendation": "Make those blog posts the landing target for these queries, interlink to PDP, and track them separately. Use /seo content.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Blog posts are internally linked from home and PDP with query-led H1/title."
+  },
+  {
+   "title": "/products/focus title/H1 not aligned to query language",
+   "severity": "Medium",
+   "description": "H1 'Calm focus today. Sharper every week.' contains none of: brahmi, L-theanine, capsules, India; title does contain BacoMind brahmi, L-theanine, caffeine.",
+   "recommendation": "Lead H1 or subheading with 'Brahmi + L-theanine + caffeine capsules' and add a comparison vs 95-200 mg caffeine competitors; add bacoside % (TO CONFIRM from COA).",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "H1/subhead include target terms; comparison table present."
+  },
+  {
+   "title": "Student page lacks Product schema",
+   "severity": "Medium",
+   "description": "Schema on /products/focus-student: Organization, WebSite, BreadcrumbList only. /products/focus has Product+Offer.",
+   "recommendation": "Add Product/Offer JSON-LD (price Rs 749 matching visible price). Use /seo schema.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Rich Results Test shows Product with offers."
+  },
+  {
+   "title": "Price and policy consistency",
+   "severity": "Medium",
+   "description": "Focus 1-month Rs 899 vs student 1-month Rs 749 for the same formula; strike-through Rs 1,099 reference. Product schema return policy is MerchantReturnNotPermitted while copy says 'Refund if damaged'.",
+   "recommendation": "Confirm real MRP/reference price; align schema return policy with the actual refund policy. TO CONFIRM.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Schema policy matches /policies/refund-policy; reference price substantiated."
+  },
+  {
+   "title": "Health/efficacy claims need FSSAI/ASCI substantiation review",
+   "severity": "High",
+   "description": "Examples: 'Brahmi for memory and recall over the months', 'Better recall over the months', 'Clinically studied for memory and learning', 'felt within the hour, from day one', student testimonials on brain fog. Homepage notes studies tested individual ingredients, not the finished product.",
+   "recommendation": "Have compliance counsel review each claim against FSSAI Health Supplements/Nutraceuticals regulations 2022 and ASCI rules; add testimonial disclaimers where testimonials appear. Advisory, not legal advice.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Claims list approved or reworded; disclaimers adjacent to testimonials."
+  },
+  {
+   "title": "Weak corporate/HR path",
+   "severity": "Medium",
+   "description": "Corporate HR persona scores 26-55 across pages; homepage visible text has no corporate/gift/bulk mention (0 matches); /products/focus has a bulk-from-5-bottles block; GST/invoice not found.",
+   "recommendation": "Add header/footer 'Corporate & team orders' link and a landing section with MOQ, GST invoice, lead time and contact (TO CONFIRM details).",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Link visible sitewide; corporate page lists GST invoice and MOQ."
+  },
+  {
+   "title": "Parent/under-18 student path is undefined",
+   "severity": "Medium",
+   "description": "Site is 18+ only and 'not for children'; student pack targets exam preppers, many under 18. Parent persona scores 39-55.",
+   "recommendation": "State age limit on student pack, and route under-18 visitors/parents to the study-habits guide; add adult-gift path.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Student page shows age note above the fold."
+  },
+  {
+   "title": "Ingredients page: thin citations and no purchase path",
+   "severity": "Medium",
+   "description": "/pages/ingredients (1,365 words, 7 images) shows only 2 'et al' and one year-style citation string; no price/add-to-cart; skeptic persona 59, other personas 29-55.",
+   "recommendation": "Add numbered references with PMIDs per ingredient, evidence limits, bacoside standardisation (TO CONFIRM), and an add-to-cart module. Heading 'N5-Ethyl-L-glutamine (L-Theanine)' should lead with 'L-theanine'.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Reference list present; CTA visible; H2 leads with L-theanine."
+  },
+  {
+   "title": "Marketplace-dominated SERPs",
+   "severity": "Info",
+   "description": "Tata 1mg, PharmEasy, Apollo, HealthKart, Flipkart and BigBasket hold most results on 3 of 5 queries. PDP links to Amazon only.",
+   "recommendation": "Consider marketplace listings and reviews as an off-site channel (business decision; presence unknown).",
+   "effort": "High",
+   "surface": "Codebase/CMS",
+   "verify_check": "Listings exist on at least 2 pharmacy marketplaces with matching label data."
+  }
+ ],
+ "limitations": [
+  "No GSC/GA4/rank data; savemybrain.in rank not measured",
+  "WebSearch is not live Google, not India-localised; SERP feature boxes unobservable",
+  "One search per query; consensus percentages approximate",
+  "Freshness, video presence not verified; persona scores heuristic",
+  "Chromium unsandboxed as root (known)"
+ ]
+}

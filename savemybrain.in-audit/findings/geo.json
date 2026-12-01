@@ -1,0 +1,54 @@
+{
+ "category": "GEO / AI Search Readiness",
+ "score": 71,
+ "dimension_scores": {"citability":78,"structural_readability":82,"multi_modal":50,"authority_brand":55,"technical_accessibility":85},
+ "what_works": [
+  "robots.txt has no AI-bot blocks; OAI-SearchBot, Claude-SearchBot, PerplexityBot, GPTBot, ClaudeBot, Google-Extended, Applebot-Extended all allowed by default",
+  "Custom, well-formed /llms.txt (115 lines) with facts, FSSAI licence numbers and links to ~35 posts",
+  "Answer-first 70-105 word openers, question H2s, tables, 14-27 cited sources per sampled post",
+  "SSR Shopify HTML with BlogPosting/Organization JSON-LD, dates, author and reviewedBy",
+  "Honest evidence-limits language and FSSAI status per ingredient"
+ ],
+ "assistant_visibility": {
+  "label": "Search & Entity Grounding Check (WebSearch Proxy)",
+  "date": "2026-12-01",
+  "recheck_date": "2026-12-31",
+  "disclaimer": "Point-in-time; LLM/search answers vary by model, session and location. Not a Live Assistant Visibility Snapshot.",
+  "queries": [
+   {"query":"save my brain nootropics","query_type":"brand","appeared":"No","domain_cited":"No","sources_cited":["tampabay.com","healthline.com","scribd.com","naturalgrocers.com","hims.com","reviewjournal.com","mindbodygreen.com","thorne.com","outlookindia.com","fortune.com"],"factual_errors":"none"},
+   {"query":"save my brain focus review","query_type":"brand","appeared":"No","domain_cited":"No","sources_cited":["financialcontent.com","outliyr.com","coda.io","buttondown.com","dhruvirzala.com","thetechreviewer.com","sites.google.com"],"factual_errors":"none; collided with Brain Savior, Brain.fm, The Brain Song"},
+   {"query":"best nootropics India","query_type":"category","appeared":"No","domain_cited":"No","sources_cited":["outlookindia.com","purenutrition.in","mindlabpro.com","theswaddle.com","fortune.com","deccanherald.com"],"factual_errors":"none"},
+   {"query":"bacopa supplement India","query_type":"category","appeared":"No","domain_cited":"No","sources_cited":["1mg.com","himalayawellness.in","indiamart.com","healthkart.com","cureka.com","pharmeasy.in","imsear.searo.who.int","alzdiscovery.org"],"factual_errors":"none"},
+   {"query":"supplement for brain fog India","query_type":"use-case","appeared":"No","domain_cited":"No","sources_cited":["1mg.com","apollopharmacy.in","outlookindia.com","healthline.com","medicinenet.com","clinikally.com"],"factual_errors":"none"},
+   {"query":"L-theanine caffeine India","query_type":"use-case","appeared":"No","domain_cited":"No","sources_cited":["1mg.com","bigbasket.com","pharmeasy.in","healthyhey.com","healthkart.com","flipkart.com","purenutrition.in","examine.com"],"factual_errors":"none"}
+  ]
+ },
+ "offsite_entity": {
+  "matrix": [
+   {"platform":"Instagram","url":"https://www.instagram.com/savingmybrain/","links_to_site":"TO CONFIRM","name_match":"handle savingmybrain differs from brand","facts_status":"not verifiable","notes":"declared in sameAs and llms.txt"},
+   {"platform":"LinkedIn","url":"https://www.linkedin.com/company/savemybrain/","links_to_site":"TO CONFIRM","name_match":"slug matches","facts_status":"not verifiable; not surfaced by search","notes":""},
+   {"platform":"YouTube","url":"https://www.youtube.com/@DoctorSaveMyBrain","links_to_site":"TO CONFIRM","name_match":"third handle variant","facts_status":"not verifiable","notes":""},
+   {"platform":"X","url":"https://x.com/SaveMyBrain4you","links_to_site":"TO CONFIRM","name_match":"fourth handle variant","facts_status":"not verifiable","notes":""},
+   {"platform":"Amazon India","url":"https://www.amazon.in/gp/product/B0HQP46GDC","links_to_site":"TO CONFIRM","name_match":"TO CONFIRM","facts_status":"not surfaced by WebSearch","notes":"from llms.txt"},
+   {"platform":"Flipkart","url":null,"links_to_site":null,"name_match":null,"facts_status":"none found","notes":""},
+   {"platform":"Google Business Profile","url":null,"links_to_site":null,"name_match":null,"facts_status":"none found","notes":"coworking address Thane; eligibility TO CONFIRM"},
+   {"platform":"Dr. Annie Jain profiles","url":null,"links_to_site":null,"name_match":"consistent on-site","facts_status":"no external profile found; Person schema lacks sameAs","notes":"credential shown as homeopathic doctor"},
+   {"platform":"Press","url":null,"links_to_site":null,"name_match":null,"facts_status":"no third-party mentions found","notes":""}
+  ],
+  "fact_contradictions": [
+   "Four different social handles for one brand",
+   "Legal entity Anitya Mind Private Limited (schema) vs marketed-by save my brain. FSSAI licence name: confirm match",
+   "'doctor-led' framing vs founder credential shown as homeopathic doctor: substantiate (ASCI)",
+   "UCP endpoints advertise myshopify.com host"
+  ]
+ },
+ "findings": [
+  {"title":"Brand and domain absent from all 6 grounding queries and off-site entity footprint is near zero","severity":"High","description":"0/6 WebSearch queries surfaced savemybrain.in; brand, founder, Instagram, LinkedIn, Amazon listing queries returned nothing relevant. Results dominated by 1mg, PharmEasy, Apollo, HealthKart, Outlook India advertorials.","recommendation":"Build corroborating third-party presence (marketplace listing, YouTube, press, Reddit) and recheck 2026-12-31.","effort":"High","surface":"Off-Site Accounts","verify_check":"Rerun the 6 queries on 2026-12-31; check any appearance/citation."},
+  {"title":"Inconsistent brand handles across social profiles","severity":"Medium","description":"savingmybrain (IG), savemybrain (LinkedIn), DoctorSaveMyBrain (YouTube), SaveMyBrain4you (X) per Organization sameAs.","recommendation":"Standardize display name 'save my brain.', bio, and link to https://savemybrain.in; rename handles where possible.","effort":"Low","surface":"Off-Site Accounts","verify_check":"Open each sameAs URL; confirm name, bio, website link."},
+  {"title":"Founder entity lacks sameAs and explicit credential","severity":"Medium","description":"Person Dr. Annie Jain (about-us#annie-jain) has no sameAs; about page labels her 'Homeopathic doctor' while brand says 'doctor-led'. Posts authored by pharmacist Swayam Loya with reviewedBy Annie Jain.","recommendation":"Add Person.sameAs (LinkedIn), state degree/registration (TO CONFIRM), add visible reviewed-by date on posts.","effort":"Low","surface":"Codebase/CMS","verify_check":"Rich Results/Schema validator on a blog post and about page."},
+  {"title":"AI crawler access fully open; Cloudflare-layer behaviour unverified","severity":"Info","description":"robots.txt has no AI-bot-specific rules; all allowed. Spoofed-UA curl returned 200 but is not proof for verified bots.","recommendation":"Check Cloudflare AI Scrapers/Crawlers settings and managed robots.txt so search bots are not challenged.","effort":"Low","surface":"Hosting/DNS","verify_check":"Cloudflare Security > Bots; review Bot Analytics for OAI-SearchBot/Claude-SearchBot/PerplexityBot."},
+  {"title":"llms.txt present, custom and well-formed","severity":"Info","description":"/llms.txt 200 text/markdown, 115 lines; /agents.md and /.well-known/ucp are Shopify defaults (UCP exposes zc7dys-y5.myshopify.com).","recommendation":"Keep llms.txt synchronized when posts/team change; no Google ranking weight.","effort":"Low","surface":"Codebase/CMS","verify_check":"curl -I https://savemybrain.in/llms.txt"},
+  {"title":"Strong passage-level citability; add FAQPage markup and review dates","severity":"Low","description":"Sampled posts have 70-105 word answer-first openers, question H2s, tables, 14-27 external sources. No FAQPage JSON-LD despite visible FAQs; ~7 posts have only 1 inlink.","recommendation":"Add FAQPage JSON-LD where FAQs are visible; add 'last reviewed' byline; internal-link orphan-ish posts.","effort":"Low","surface":"Codebase/CMS","verify_check":"grep FAQPage in rendered HTML of posts."},
+  {"title":"No GBP and unverified Amazon listing","severity":"Low","description":"Address is a WeWork in Thane; no GBP found; Amazon ASIN B0HQP46GDC from llms.txt not surfaced by search.","recommendation":"Confirm Amazon listing title/brand/claims parity; evaluate GBP eligibility.","effort":"Medium","surface":"Off-Site Accounts","verify_check":"Open the Amazon URL manually and compare to product page."}
+ ]
+}
