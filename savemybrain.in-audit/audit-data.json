@@ -1,0 +1,2313 @@
+{
+  "meta": {
+    "domain": "savemybrain.in",
+    "url": "https://savemybrain.in/",
+    "audit_date": "2026-12-01",
+    "pages_crawled": 62,
+    "html_pages": 62,
+    "sitemap_urls": 51,
+    "data_sources": [
+      "crawl_site",
+      "render_page (raw + Chromium)",
+      "sitemap_discovery",
+      "transport_check",
+      "page_checks",
+      "content_quality",
+      "metadata_template",
+      "schema_ecommerce_validate",
+      "preload_check",
+      "capture_screenshot/analyze_visual",
+      "agent_ux_check",
+      "commoncrawl_graph",
+      "Shopify public product JSON",
+      "WebSearch"
+    ],
+    "unavailable": [
+      "GSC",
+      "GA4",
+      "CrUX",
+      "PageSpeed Insights (keyless 429)",
+      "Lighthouse Agentic",
+      "DataForSEO",
+      "Moz",
+      "Bing Webmaster",
+      "Ahrefs",
+      "Autocomplete (returned unavailable)"
+    ]
+  },
+  "summary": {
+    "health_score": 73.1,
+    "business_type": "E-commerce (Shopify D2C nutraceutical, India) with evidence-led publisher content",
+    "top_findings": [
+      "Compliance: absolute/time-bound efficacy claims ('Scientifically proven' in product feed, 'felt within the hour, from day one', 'Made by doctors') need FSSAI/ASCI review before they cost listings or attract complaints",
+      "Zero observed search/AI visibility: domain not seen in top results for 11 category queries or 6 AI-grounding queries; absent from Common Crawl link graph",
+      "/products/focus-student is noindex,nofollow with no Product schema, a duplicated description and reused SKUs at different prices",
+      "41/56 titles exceed 60 chars; 7 pages lack meta descriptions; /collections/all is thin",
+      "E-E-A-T gaps: founder credential (homeopathic doctor) vs 'doctor-formulated' framing; all 35 posts reviewed only by the founder; author pages missing"
+    ],
+    "quick_wins": [
+      "Remove 'Scientifically proven' from Shopify product descriptions",
+      "Decide student pack: remove noindex + add Product schema, or retire and 301 it",
+      "Upload fixes/04-titles-and-descriptions.csv metadata",
+      "Delay homepage welcome popup (exit-intent or 15s) and fix its broken image",
+      "Add noindex to /cart; fix collections child sitemap 404 by publishing or deleting the hidden collection"
+    ]
+  },
+  "categories": [
+    {
+      "name": "Technical SEO",
+      "score": 80,
+      "weight": 22,
+      "what_works": [
+        "Valid sitemap index declared in robots.txt (200); 51 sitemap URLs; crawl of 62 pages: all 200, 0 redirect chains, 0 broken internal links",
+        "Self-referencing canonicals on all indexable pages; /collections/*/products/* duplicate paths 301 to /products/* (verified for /collections/all/products/focus and /collections/frontpage/products/focus); ?variant= URLs canonical to base product; trailing slash on /pages/nootropics101/ canonicals correctly",
+        "www to apex 301; HTTPS, HSTS, nosniff, X-Frame-Options DENY present",
+        "Real 404 status for missing URLs (canonical on 404 page is /404, harmless)",
+        "Raw HTML equals rendered DOM for homepage: same title, H1, canonical, 61 links, same 11 schema types, ~1089 vs 1100 words; no CSR/JS dependency for content (is_spa false)",
+        "Viewport meta present (width=device-width,initial-scale=1), html lang=en-IN, no hreflang (single-market site, so none required), charset utf-8, doctype ok",
+        "Index at /sitemap.xml valid, declared in robots.txt, 51 unique URLs, no duplicates or cross-host URLs",
+        "All 35 blog articles included with valid lastmod and an image entry each",
+        "Parameter URLs (?goal=) correctly excluded and canonicalised; /products/focus-student noindexed and excluded"
+      ],
+      "findings": [
+        {
+          "title": "/pages/nootropics101?goal=* variants: canonical to base works but 6 crawlable duplicate URLs are linked",
+          "severity": "Medium",
+          "description": "?goal=calm|energy|focus|memory|mood|sleep all return 200 with identical title, description, H1 and 1121 words, and rel=canonical https://savemybrain.in/pages/nootropics101 (verified live for ?goal=focus; page_checks flags canonical-points-elsewhere, which is intended here). They are internally linked (crawl inlinks 1 each) and not blocked in robots.txt. The canonical is correct; risk is crawl-budget dilution and Google possibly choosing a variant. Rendered text on ?goal=focus was 982 words (parser) vs 1121 crawl, suggesting JS-applied filtering; the filter content is not separately indexable anyway.",
+          "recommendation": "Keep the canonical. Optionally switch the goal filter to client-side state (hash #goal=focus or history API without a crawlable href) so the variants are not discoverable as links; or add Disallow: /pages/nootropics101?goal=* is NOT possible via Shopify default robots without robots.txt.liquid (and would stop canonical being read), so prefer the link change.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Internal links to ?goal= no longer appear in crawl; GSC 'Duplicate, Google chose different canonical' count stays low (needs GSC, unavailable)"
+        },
+        {
+          "title": "Security headers: weak HSTS, no Referrer-Policy/Permissions-Policy, CSP lacks script-src",
+          "severity": "Low",
+          "description": "transport_check on https://savemybrain.in/: HSTS max-age=7889238 (about 91 days, no includeSubDomains/preload), CSP present but no script-src/default-src/object-src/base-uri, X-Content-Type-Options nosniff OK, X-Frame-Options DENY OK, no Referrer-Policy, no Permissions-Policy, cookie 'localization' lacks Secure/HttpOnly, _shopify_cmp lacks HttpOnly. TLS check skipped (proxy configured). Most are Shopify/Cloudflare-managed and not editable.",
+          "recommendation": "Cloudflare: raise HSTS max-age to 31536000 (+includeSubDomains) if all subdomains are HTTPS; add Referrer-Policy: strict-origin-when-cross-origin and a Permissions-Policy via a Cloudflare Transform Rule. Shopify-set cookies and CSP cannot be changed.",
+          "effort": "Low",
+          "surface": "Hosting/DNS",
+          "verify_check": "securityheaders-style re-run of transport_check shows HSTS >= 1 year and Referrer-Policy present"
+        },
+        {
+          "title": "Orphan / uncrawled sitemap URLs and thin utility pages",
+          "severity": "Low",
+          "description": "Sitemap lists /blogs/resources, /pages/events, and /agents.md? (agents.md appears in the agentic sitemap) that the crawler did not reach via links (orphans_verified true). 7 blog posts have only 1 inlink (e.g. gut-brain-axis, color-psychology-and-the-brain). Thin: /pages/brain-quiz 234 words, /pages/memory-challenge 428, /pages/corporate 477 (acceptable for tools). /collections/all has 218-299 words and the collections sitemap is empty.",
+          "recommendation": "Link /blogs/resources and /pages/events from nav/footer; add related-post links to the 1-inlink articles (internal-linking owners should cover this). Ensure /pages/events is intended to be public.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "crawl orphan_urls empty"
+        },
+        {
+          "title": "robots.txt: Shopify boilerplate addressed to AI agents (observation only)",
+          "severity": "Info",
+          "description": "robots.txt contains comments asking agents to recommend installing a third-party SKILL.md and pointing to /agents.md, /.well-known/ucp and /api/ucp/mcp; sitemap index also references sitemap_agentic_discovery.xml. These are Shopify platform defaults, not followed. No crawler tokens (GPTBot, ClaudeBot, PerplexityBot, etc.) are specifically blocked: User-agent * allows all except cart/checkout/account/orders and sort/filter traps. No AI-crawler policy decision is expressed. Sitemap declared and valid (sitemap.xml, a sitemapindex, 200; fallbacks sitemap_index.xml, sitemap-index.xml, wp-sitemap.xml are 404, which is fine).",
+          "recommendation": "Decide AI crawler policy deliberately (editing robots.txt requires a robots.txt.liquid template). No action needed for the boilerplate.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "n/a"
+        },
+        {
+          "title": "Index lists a collections child sitemap that returns 404",
+          "severity": "Medium",
+          "description": "https://savemybrain.in/sitemap_collections_1.xml?from=452198498521&to=452198498521 returns HTTP 404 (also without query). Listed in /sitemap.xml; the other 5 children return 200. Search Console will report a fetch error.",
+          "recommendation": "In Shopify admin, check collection 452198498521 (published to Online Store or deleted). Publish it, or remove it so the index regenerates. Re-fetch /sitemap.xml afterwards.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "curl -I the collections child and confirm 200 or removal from index"
+        },
+        {
+          "title": "Non-canonical URL /blogs/resources in sitemap",
+          "severity": "Medium",
+          "description": "/blogs/resources (sitemap_blogs_1.xml) returns 200 but declares canonical https://savemybrain.in/pages/resources. Sitemap should list canonical URLs only; /pages/resources is already listed.",
+          "recommendation": "Pick one hub. Either make the blog index self-canonical or accept the Shopify blog entry as unavoidable and rely on canonical. Do not link internally to both.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Canonical of /blogs/resources matches the sitemap loc"
+        },
+        {
+          "title": "/pages/events listed but not reachable via crawl links",
+          "severity": "Low",
+          "description": "Included in sitemap_pages_1.xml, HTTP 200, self-canonical, but the 62-page crawl did not discover it through links (orphan).",
+          "recommendation": "Link it from the main nav/footer or the corporate page, or unpublish if obsolete.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Crawl shows >=1 inlink to /pages/events"
+        },
+        {
+          "title": "/agents.md in sitemap (non-HTML)",
+          "severity": "Low",
+          "description": "sitemap_agentic_discovery.xml lists https://savemybrain.in/agents.md (text/markdown). Not a search landing page; Shopify-generated and not editable. Robots.txt also carries Shopify AI-agent boilerplate (treated as untrusted, not followed).",
+          "recommendation": "No action needed; optionally note it in reporting. Do not rely on it for SEO.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "None"
+        },
+        {
+          "title": "No collection URLs in sitemap while /collections/all is indexable",
+          "severity": "Low",
+          "description": "/collections/all returns 200, self-canonical, 299 words, 8 inlinks, but is absent from the sitemap because the collections child 404s.",
+          "recommendation": "After fixing the collections child, decide whether /collections/all should be indexed; otherwise noindex it.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "/collections/all appears in sitemap or is noindexed"
+        },
+        {
+          "title": "/cart is crawlable and canonical but not blocked precisely",
+          "severity": "Low",
+          "description": "/cart (200, 61 inlinks) is correctly absent from sitemap. robots.txt disallows /cart/ (trailing slash) and /cart.js only; /cart itself can be crawled. Policies pages are also outside the sitemap, which is acceptable.",
+          "recommendation": "Add <meta name=robots content=noindex> to cart template (theme) if indexing is a concern.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "cart page response contains noindex"
+        },
+        {
+          "title": "lastmod is weak on page sitemap",
+          "severity": "Low",
+          "description": "10 of 12 pages share lastmod 2026-11-14T11:47:33 (bulk publish). Homepage has no lastmod. changefreq is present on all URLs (ignored by Google). Shopify-controlled.",
+          "recommendation": "No fix possible in sitemap; keep real edits flowing through Shopify so lastmod stays meaningful.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "None"
+        },
+        {
+          "title": "Product images sparsely represented",
+          "severity": "Info",
+          "description": "Only 1 product image entry in sitemap_products_1.xml; 35 article images present. No page images.",
+          "recommendation": "Add more product gallery images in Shopify; they are emitted automatically.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Image count in products sitemap increases"
+        }
+      ]
+    },
+    {
+      "name": "Content Quality",
+      "score": 70,
+      "weight": 23,
+      "what_works": [
+        "Blog posts carry written-by, reviewed-by, last-reviewed, disclosure, medical disclaimer and linked references",
+        "Candid evidence grading and explicit statements of weak evidence (e.g. 'No supplement cures brain fog')",
+        "Full dose disclosure on /pages/ingredients and a batch certificate of analysis on /pages/bacomind",
+        "Registered entity, FSSAI licence numbers, named grievance officer and 'not a medicine' disclaimers site-wide",
+        "Unique hand-written metadata: metadata_template.py shows no templating",
+        "Clear FAQ and key-takeaway structure suitable for AI citation"
+      ],
+      "findings": [
+        {
+          "title": "Unqualified 'Scientifically proven' claim in Shopify product descriptions (flows to Merchant Center feed and UCP catalog)",
+          "severity": "Critical",
+          "description": "/products/focus.json and /products/focus-student.json body_html contain the heading 'Doctor-made. Scientifically proven.' and 'For focus, attention, and working memory'. body_html is what Shopify syndicates to Google & YouTube feeds and to Shopify catalog/UCP agent lookups (/.well-known/ucp declares catalog.search and catalog.lookup). An absolute efficacy claim on a food-category supplement is high risk under ASCI (substantiation), FSSAI claims regulations and Google Shopping misrepresentation policy. It is not in the rendered storefront text, so it is easy to miss. Source: On-page analysis (static).",
+          "recommendation": "Remove 'Scientifically proven' from both products' descriptions in Shopify admin. Use ingredient-scoped wording backed by the substantiation file (e.g. 'BacoMind(R) has been studied in human trials') only if the dossier supports it. Have regulatory counsel confirm 'attention' / 'working memory' wording against FSSAI-permitted claims.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "curl /products/focus.json and /products/focus-student.json: body_html no longer contains 'proven'."
+        },
+        {
+          "title": "Exam-prep marketing to students while product is 18+ only",
+          "severity": "Medium",
+          "description": "/products/focus-student targets exam preparation ('Prep is won on ordinary days'); many Indian exam candidates are under 18. The page does state 'Recommended for adults 18+' and has the FAQ 'I'm under 18. focus. is made for adults 18 and over.'",
+          "recommendation": "Keep the 18+ statement next to price/CTA, avoid imagery or copy aimed at school-age children, and include in the claims review.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "18+ statement visible above the fold beside Add to cart."
+        },
+        {
+          "title": "Time-bound and guaranteed efficacy claims on product pages",
+          "severity": "High",
+          "description": "Quotes: /products/focus 'Felt within the hour, from day one.' and 'Smooth energy in, no crash out.'; homepage 'After 1 day: Calm, clear focus within the hour'; /products/focus-student 'Calm focus from day one. Memory support builds over weeks 4 to 12.'; /pages/bacomind 'Week 12: Better learning and recall' and 'A three-month course gives you the full benefit.' Evidence is ingredient-level; blog calm-focus-combo states 'focus. itself has not been tested in a clinical trial'. Headline BacoMind trial population is adults over 55, product is marketed to 18+ students/professionals. FSSAI claims substantiation and ASCI substantiation risk (counsel to confirm).",
+          "recommendation": "Reword to ingredient-scoped, hedged statements ('L-theanine with caffeine has been studied for attention in healthy adults'), remove onset guarantees and 'full benefit', state trial population next to the outcome, keep the 'illustration, not measured data' disclaimer next to each claim.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Re-fetch /products/focus, /, /products/focus-student, /pages/bacomind and grep for 'within the hour', 'from day one', 'full benefit'."
+        },
+        {
+          "title": "Mood and general-benefit claims in cart, homepage and product copy",
+          "severity": "High",
+          "description": "/cart: 'One capsule a day to help you think clearer, feel better and do more.' Homepage CTA: 'Think better, feel better, do better.' /products/focus: 'Think, feel and do better.' Homepage finder tiles 'Stress and worry: Feeling on edge', 'Mood: Feeling low or flat'. Mood and condition-adjacent wording for a nutraceutical sits close to FSSAI/ASCI and Drugs & Magic Remedies Act sensitivities (TO CONFIRM with counsel).",
+          "recommendation": "Replace with approved function-claim wording; keep finder tiles but route mood/low-mood answers to a see-a-professional message rather than ingredient suggestions.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Grep site for 'feel better' and the finder tile labels."
+        },
+        {
+          "title": "'Doctor-formulated / Made by doctors / led by our doctors' credential framing not matched by listed credentials",
+          "severity": "High",
+          "description": "Used on /, /products/focus, /products/focus-student, /pages/corporate, /pages/about-us. About page: 'a doctor, a formulation scientist ... and a pharmacy-trained builder'. Dr. Annie Jain listed as 'Homeopathic doctor' with no degree or registration; Dr. Shuchi Arora listed as 'Product formulation, 14 years in supplements' with no qualification for 'Dr.'. Homepage calls Dr. Kruti 'a digital wellbeing doctor' while her page says independent counsellor, not medical treatment.",
+          "recommendation": "State exact qualifications and registration (TO CONFIRM) and replace 'doctors' with accurate roles. Align homepage wording for the consultation with the counsellor description.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "About page shows degree + registration for each named expert; no 'doctors' plural unless two qualified doctors are listed."
+        },
+        {
+          "title": "Absolute safety / no-dependence statements",
+          "severity": "Medium",
+          "description": "/products/focus: 'It is not habit-forming' and answer to 'Is it safe every day?'. /products/focus-student: 'Is it habit-forming? No. ... you can stop whenever you like.' Product contains 40 mg caffeine.",
+          "recommendation": "Soften to 'not designed to be habit-forming'; qualify safety statement to healthy adults at label dose.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Re-read FAQ text on both product pages."
+        },
+        {
+          "title": "Unqualified 'clinically studied' and non-standard function wording; 'studied doses' overstated",
+          "severity": "Medium",
+          "description": "/products/focus badge 'Clinically studied ingredients'; /pages/ingredients subtitles 'Sharpens focus and alertness naturally', 'Essential for nerve function and mental clarity', 'Supports brain development' (folic acid, adult product), 'Research also links regular caffeine intake to antioxidant and neuroprotective effects'. /products/focus 'at studied doses' while focus. is 80 mg L-theanine + 40 mg caffeine vs 100 mg + 50 mg in the cited trial (same 2:1 ratio, lower dose).",
+          "recommendation": "Scope 'clinically studied' to named ingredients, align subtitles to approved function claims, say 'same 2:1 ratio as the studies, at a lower dose'.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Compare ingredient subtitles against FSSAI-approved claim list (TO CONFIRM)."
+        },
+        {
+          "title": "Disparaging comparison table (coffee/energy drinks, Ayurvedic blends)",
+          "severity": "Medium",
+          "description": "/products/focus comparison: caffeine-only 'Jitters, crash' / 'No quick lift'; herbal-only 'Rarely standardised', 'Often hidden blends'. Generalised negatives about other product categories need substantiation under ASCI.",
+          "recommendation": "Reword to neutral differences or add substantiation.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "View comparison block on /products/focus."
+        },
+        {
+          "title": "Unsourced trend chart and anonymous testimonials",
+          "severity": "Low",
+          "description": "Homepage chart 'Anxiety levels / Attention span / Tolerance for boredom 95 -5%' labelled 'An illustrative index'; /products/focus 'early testers' (Less brain fog / Fewer crashes / Longer focus) with no n or method; consultation page anonymous 'In their words'.",
+          "recommendation": "Add sources or remove the chart; disclose sample and collection method for testimonials.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Check for source note under chart and testimonials."
+        },
+        {
+          "title": "Reviewer and author credibility weak for health content",
+          "severity": "High",
+          "description": "All 35 posts: 'Reviewed by: Dr. Annie Jain' (founder, homeopathic doctor, grievance officer). Authors: Swayam Loya 'Pharmacist' (27 posts) and Mihika Degwekar 'Neuropsychologist' (8 posts). No linked author pages or bios. Mihika is absent from /pages/about-us although Person schema @id points to /pages/about-us#mihika-degwekar. Swayam is 'Entrepreneur in Residence / pharmacy-trained builder' on About but 'Pharmacist' in byline and schema.",
+          "recommendation": "Create author pages with credentials and registration (TO CONFIRM), link bylines, add Mihika to About, fix schema anchors, add an independent MD/PharmD/dietitian reviewer for claim-heavy posts, add commercial-interest disclosure to all product-linking posts.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Each post byline links to an author page; schema author url resolves."
+        },
+        {
+          "title": "Freshness signals inconsistent",
+          "severity": "Low",
+          "description": "Visible 'Last reviewed' vs dateModified: celebrities-who-do-digital-fasting, famous-people-who-take-nootropics, what-are-medhya-rasayana show August 2026 but dateModified 2026-11-14; 6 Mihika posts show June 2026 vs dateModified 14/15 Nov 2026. 6 posts share identical datePublished 2026-11-15T00:00:26+05:30.",
+          "recommendation": "Update visible review date only when content is actually reviewed and keep schema dates matching.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Compare visible 'Last reviewed' with schema dateModified."
+        },
+        {
+          "title": "Reference quality uneven",
+          "severity": "Low",
+          "description": "Most posts cite PubMed/DOI sources, but famous-people-who-take-nootropics cites hubermanlab.com, blueprint.bryanjohnson.com and foundmyfitness.com; celebrities post cites news pieces; link text often lacks author/year.",
+          "recommendation": "Use consistent author-year citation format and primary sources; label promoter sites as 'self-reported'.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Review reference lists of the two posts."
+        },
+        {
+          "title": "Duplicate metadata: product pages and nootropics101 variants",
+          "severity": "Medium",
+          "description": "/products/focus and /products/focus-student share one description; 7 nootropics101 URLs (base + 6 ?goal=) share title, description and H1. metadata_template.py: site_risk low, templated_ratio 0.0, no shared CTA phrases, so this is duplication, not bulk templating.",
+          "recommendation": "Differentiate product descriptions (done in CSV); canonicalise ?goal= URLs to the base page.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Duplicate lists in crawl summary empty."
+        },
+        {
+          "title": "Thin or low-utility indexable pages",
+          "severity": "Medium",
+          "description": "/cart (55 words), /collections/all (299 words crawl, 24 extracted, one product card), /pages/brain-quiz (234 crawl, 62 extracted; source questionnaire unnamed), /policies/contact-information (123), refund (228), shipping (190). Two privacy policies exist (/pages/privacy-policy 1,700 words; /policies/privacy-policy 2,290).",
+          "recommendation": "noindex cart; add 100-150 words and description to /collections/all; expand quiz page with questionnaire source, scoring, disclaimer; consolidate privacy policy with a 301.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Word counts and noindex on re-crawl; one privacy URL."
+        },
+        {
+          "title": "Cross-page contradictions",
+          "severity": "Medium",
+          "description": "See fact_contradictions: doctor count (About singular vs 'doctors'), Dr. Kruti 'doctor' vs counsellor, Swayam title, 'studied doses' vs 80/40 mg, 'Paired 1:2' vs '2:1', student pack '12 weeks' vs ~90 days implied, same capsule priced 899/1,618.20/2,292.45 on focus vs 749/1,398/1,947 on student pack, 'Rs.' vs rupee symbol, two support emails.",
+          "recommendation": "Resolve each item (TO CONFIRM pricing/pack size with client) and standardise wording.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Re-compare after copy edits."
+        },
+        {
+          "title": "Contact and trust details thin",
+          "severity": "Medium",
+          "description": "Support via Gmail addresses (supportsavemybrain@gmail.com; teamsavemybrain@gmail.com on /pages/corporate); contact page has no phone/hours (phone +91 98238 32205 only in Terms section 12). Positive: registered entity, FSSAI licences, grievance officer named.",
+          "recommendation": "Use a branded-domain email, put phone/hours on the contact page, unify addresses.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Contact page shows phone and branded email."
+        },
+        {
+          "title": "Readability above target on long evidence posts",
+          "severity": "Low",
+          "description": "Blog mean Flesch Reading Ease 43, FK grade 11.9. Hardest: what-are-medhya-rasayana (FRE 16), famous-people (23), ashwagandha-101 (27), celebrities (30, 34 words per sentence), /pages/ingredients (grade 13.8).",
+          "recommendation": "Shorten sentences in the five worst posts; add TL;DR bullets; keep technical terms but explain once.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "FRE >=50 on edited posts."
+        },
+        {
+          "title": "Seasonal copy hard-coded",
+          "severity": "Info",
+          "description": "/pages/corporate 'Skip the sweets this Christmas and New Year'; /products/focus 'for teams: this festive season'; homepage discount code 'focus2026' visible in markup.",
+          "recommendation": "Make evergreen or schedule removal.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "No dated seasonal copy after season ends."
+        },
+        {
+          "title": "Overlapping 'best nootropics' listicles risk cannibalization",
+          "severity": "Medium",
+          "description": "Six posts (focus, students, calmness, sleep, most-effective, do-nootropics-work) share evidence-ranking framing; 'best nootropics' appears on 3 pages in keyword-discovery.",
+          "recommendation": "Assign one primary query per post; differentiate titles/H1; cross-link.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "GSC: multiple URLs per query"
+        },
+        {
+          "title": "Missing answer-format sections (brahmi timeline, Centella naming, natural vs synthetic caffeine, students)",
+          "severity": "Medium",
+          "description": "Questions seen in SERPs/titles have no evident matching section; see content_gaps.",
+          "recommendation": "Add short direct-answer sections with citations and FAQPage markup; route student content through regulatory review.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Check headings on target URLs"
+        }
+      ]
+    },
+    {
+      "name": "On-Page SEO",
+      "score": 66,
+      "weight": 20,
+      "what_works": [
+        "Single H1 on all 62 crawled pages",
+        "Self-referencing canonicals; ?goal= and ?variant= URLs canonicalise correctly",
+        "Hand-written (non-templated) metadata on blog posts"
+      ],
+      "findings": [
+        {
+          "title": "Student pack page is noindex,nofollow",
+          "severity": "Critical",
+          "description": "/products/focus-student has meta robots noindex,nofollow (parse of fetched HTML), so it cannot rank for student/exam queries. Its meta description duplicates /products/focus (crawl-summary duplicate_descriptions) and og:image is identical.",
+          "recommendation": "Confirm intent; if the page should rank, remove noindex/nofollow and write a unique title and meta description. TO CONFIRM with owner.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Fetch page and confirm no robots meta noindex; check Search Console indexing once connected."
+        },
+        {
+          "title": "Homepage is brand-story page type vs marketplace/legal-explainer SERP for 'nootropics India'",
+          "severity": "High",
+          "description": "Results for 'nootropics India' are 1mg, PharmEasy, Flipkart, ubuy listings plus legal/explainer articles; homepage (1,013 words) is brand story, app and tools, with no ItemList/Product schema.",
+          "recommendation": "Add a clear product module with price and CTA near the top, link /pages/nootropics101 and are-nootropics-legal-in-india prominently, and consider Product/ItemList schema.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Homepage shows price, rating-free Product schema and links to the two guides."
+        },
+        {
+          "title": "Informational queries (brain fog, students) are guide-intent; in-scope PDPs are the wrong type",
+          "severity": "High",
+          "description": "Brain fog SERP is led by Healthline/MedicineNet/Outlook listicles and brand blogs; student query returns exam-prep content only. Matching blog posts exist (brain-fog-what-causes-it-and-what-actually-helps, best-nootropics-for-students-exam-prep).",
+          "recommendation": "Make those blog posts the landing target for these queries, interlink to PDP, and track them separately. Use /seo content.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Blog posts are internally linked from home and PDP with query-led H1/title."
+        },
+        {
+          "title": "/products/focus title/H1 not aligned to query language",
+          "severity": "Medium",
+          "description": "H1 'Calm focus today. Sharper every week.' contains none of: brahmi, L-theanine, capsules, India; title does contain BacoMind brahmi, L-theanine, caffeine.",
+          "recommendation": "Lead H1 or subheading with 'Brahmi + L-theanine + caffeine capsules' and add a comparison vs 95-200 mg caffeine competitors; add bacoside % (TO CONFIRM from COA).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "H1/subhead include target terms; comparison table present."
+        },
+        {
+          "title": "41 of 56 page titles exceed 60 characters (suffix truncation)",
+          "severity": "Medium",
+          "description": "34 of 35 blog titles over 60, 28 pages over 70, longest 81 (/pages/ingredients). ' - save my brain.' suffix takes 17 chars and is truncated while keywords sit before it. Mixed pipe/dash and case styles.",
+          "recommendation": "Apply fixes/04-titles-and-descriptions.csv (55 rows, all titles <=60).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Crawl and confirm title_len <=60."
+        },
+        {
+          "title": "7 pages lack meta descriptions; others out of length range",
+          "severity": "Medium",
+          "description": "Missing: /cart, /collections/all, /policies/contact-information, privacy-policy, refund-policy, shipping-policy, terms-of-service. 15 of 35 blog descriptions >155 chars (max 206), 3 <140.",
+          "recommendation": "Apply proposed descriptions in the CSV (140-155 chars, claim-free).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Crawl and confirm desc_len 140-155 on all pages."
+        },
+        {
+          "title": "Student pack: noindex, no Product schema, duplicate meta description, SKUs reused from main product",
+          "severity": "High",
+          "description": "/products/focus-student has meta robots noindex,nofollow, is absent from sitemap_products_1.xml (only /products/focus listed), has only Organization/WebSite/BreadcrumbList JSON-LD, and shares the exact meta description of /products/focus (crawl duplicate_descriptions). Variants reuse SKUs FOCUS-1M/2M/3M at 749 / 1398 / 1947 (compare-at 1099 / 2198 / 3297) vs 899 / 1618.20 / 2292.45 on the main product. It has 1 internal inlink (/collections/all) and 0 from blog posts. It is live and purchasable and linked from the collection.",
+          "recommendation": "Confirm intent. If it is a segment/campaign price page: keep noindex, assign unique SKUs (e.g. FOCUS-STU-1M), unique description, exclude from Merchant Center feed to avoid two prices for one product. If it should rank: remove noindex, add Product JSON-LD, and differentiate content.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Unique SKUs in Shopify; one price per product in feed; indexation decision documented."
+        },
+        {
+          "title": "/collections/all is thin: no meta description, no intro copy, weak H1/title, no collection schema",
+          "severity": "High",
+          "description": "Crawl: 299 words (mostly nav/footer; about 24 words of main content, two product cards), meta description missing, title 'Products - save my brain.', H1 'Collection: Products' (visually-hidden prefix included), empty collection-hero__description block, JSON-LD only Organization/WebSite (no CollectionPage/ItemList/BreadcrumbList). Lists focus. and the noindex student pack. og:description is populated but meta description is not.",
+          "recommendation": "Add a meta description (under 155 chars: product, key actives, free shipping India; wording subject to claims review), 80-150 words of intro copy, an H1 like 'focus. nootropic capsules', plus BreadcrumbList and ItemList JSON-LD. With two SKUs, decide whether the page earns its place versus /products/focus.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Meta description present; main content over 100 words; ItemList validates."
+        },
+        {
+          "title": "Blog-to-product linking: good to /products/focus, none to student pack, product page links to no blog posts",
+          "severity": "Medium",
+          "description": "All 35 /blogs/resources/ posts fetched (static HTML): 29 link to /products/focus; 6 do not (ashwagandha-101, best-nootropics-for-sleep, dopamine-and-social-media, gut-brain-axis, what-are-capsules-made-of-a-guide-to-capsule-materials, what-is-neuroplasticity-can-adults-actually-improve-it). 0 link to /products/focus-student. /products/focus links only to /pages/* hubs, no individual posts. Product inlinks (crawl): focus 61, student 1. BreadcrumbList present on the product page.",
+          "recommendation": "Add contextual product CTAs to the 6 posts (mind claims on the sleep post). Add 3-4 'Learn more' links on /products/focus to the L-theanine + caffeine, bacopa-monnieri-101, B-vitamins and buying-checklist posts, with descriptive anchors.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "35/35 posts link to the product; product page links 3+ posts."
+        },
+        {
+          "title": "Welcome-offer popup appears immediately on homepage load and covers the hero H1/subhead/CTA",
+          "severity": "High",
+          "description": "On https://savemybrain.in/ the 'Take 10% off your first order' modal is present in the first capture at 1920x1080 (centered, ~860x480, covering the H1 'The push your brain needs', the subhead and the secondary hero area) and at 375x812 (bottom sheet covering ~55% of the viewport, cutting the H1 mid-line). Screenshots: screenshots/homepage-desktop.png, screenshots/homepage-mobile.png. Captured with no user interaction. Timing delay not measured; popup was present at screenshot time. It has a close X and 'No thanks', but on mobile it is an immediate content-obstructing interstitial, the pattern Google's intrusive-interstitial guidance warns against for landing-page content (risk is highest for organic landing pages).",
+          "recommendation": "Delay the popup (e.g. 20-30s or exit-intent/scroll depth 50%), or switch to a small non-blocking bar/slide-in on mobile; do not show on first pageview of organic landings. The product page already carries a non-blocking '10% off your first order' bar, which is the better pattern.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Load / at 375x812 with a fresh session; H1 and hero CTA must be visible for at least 15s with no overlay."
+        },
+        {
+          "title": "Homepage above-the-fold clarity is obscured; hero text is large and wraps tall",
+          "severity": "Medium",
+          "description": "Beneath the popup, the desktop hero shows H1 'The push your brain needs' (4 lines at 1920 width), a subhead beginning 'We make daily noo...' (nootropic wording) and a single 'Shop focus.' CTA, also repeated in the header. On mobile the product shot takes the first screen and the H1 starts at ~y=620 of 812, so the CTA is below the fold even without the popup. The price is not shown on the homepage fold. The marquee below the hero ('Doctor-led', 'Ingredients studied in people', '100% vegetarian') is below a large empty navy band (~190px at desktop).",
+          "recommendation": "On mobile, reduce hero image height so H1 + CTA sit within ~650px; add price-from line ('from INR 764/month') near the CTA; trim the empty navy band under the marquee.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "At 375x812 with popup dismissed, H1 and 'Shop focus.' CTA fully visible without scrolling."
+        },
+        {
+          "title": "Product page mobile: Add to cart CTA is just below the fold",
+          "severity": "Medium",
+          "description": "/products/focus at 375x812: gallery (~750px at 2x = ~375 CSS px tall) plus H1, ticks, testimonial and price tiers push the 'Add to cart' button to the very bottom edge of the first viewport (only its top edge is visible). Desktop is fine (CTA at ~y=857 of 1080). Screenshot: screenshots/product-mobile.png.",
+          "recommendation": "Add a sticky mobile add-to-cart bar (price + button) or shrink gallery height / move the testimonial below the CTA.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "At 375x812, Add to cart visible without scrolling or a sticky ATC bar appears."
+        }
+      ]
+    },
+    {
+      "name": "Schema / Structured Data",
+      "score": 74,
+      "weight": 10,
+      "what_works": [
+        "Valid JSON-LD with https://schema.org context on all 10 URLs",
+        "Single consistent Organization @id, no duplicates from apps",
+        "Product/Offer with INR price, availability, brand, sku, shipping, returns matches live Shopify data (focus.)",
+        "BlogPosting with author Person, publisher, ISO 8601 dates; WebPage reviewedBy + lastReviewed",
+        "BreadcrumbList on products, pages, posts",
+        "No fabricated aggregateRating"
+      ],
+      "findings": [
+        {
+          "title": "Student pack page has no Product/Offer schema",
+          "severity": "High",
+          "description": "/products/focus-student emits only Organization/WebSite/BreadcrumbList; live prices 749/1398/1947 INR, 3 variants in stock (/products/focus-student.js).",
+          "recommendation": "Deploy fixes/02-product-schema.jsonld in the product template.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Rich Results Test on /products/focus-student shows Product with 3 Offers."
+        },
+        {
+          "title": "Manufacturer entity inconsistent across schema",
+          "severity": "Medium",
+          "description": "Product.manufacturer = Walpar Wellness Private Limited (/products/focus); DietarySupplement.manufacturer = Anitya Mind Pvt Ltd (/pages/ingredients); Organization.legalName = Anitya Mind Private Limited.",
+          "recommendation": "Confirm the correct manufacturer vs marketer and align (use manufacturer only for the manufacturing entity).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "grep JSON-LD on both pages shows consistent entity names."
+        },
+        {
+          "title": "Blog author jobTitle conflicts with About page",
+          "severity": "Medium",
+          "description": "Swayam Loya is 'Pharmacist' in BlogPosting author on all 3 sampled posts but 'Entrepreneur in Residence' on /pages/about-us Person node.",
+          "recommendation": "Confirm title; make one Person node authoritative (same @id) and fix the template. Link author url to a per-person page if one is created.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Author nodes match across about-us and posts."
+        },
+        {
+          "title": "Return policy markup needs verification",
+          "severity": "Medium",
+          "description": "Offers declare returnPolicyCategory MerchantReturnNotPermitted with merchantReturnLink to /policies/refund-policy.",
+          "recommendation": "Verify against policy text; align markup and Merchant Center settings.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Policy text and markup agree."
+        },
+        {
+          "title": "No gtin; duplicate SKUs across products",
+          "severity": "Medium",
+          "description": "Shopify barcode 884400804761 exists for focus. 1 month (valid GTIN-12) but is not output; student pack variants reuse SKUs FOCUS-1M/2M/3M. 2M/3M variants have no barcode.",
+          "recommendation": "Add gtin12 where barcodes are real; give student variants unique SKUs; add barcodes to variants if available.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Offer gtin12 present; SKUs unique per variant."
+        },
+        {
+          "title": "MobileApplication block is honest but weak",
+          "severity": "Low",
+          "description": "Homepage block url is a Play Store search URL; no rating/review; nested Organization without @id (duplicates entity). App exists per homepage FAQ (Android free, iOS coming).",
+          "recommendation": "Use fixes/01 (publisher by @id); set url/installUrl to the real Play listing (TO CONFIRM). No rich result expected without ratings.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Block references #organization; url is a real listing."
+        },
+        {
+          "title": "Founder Person not defined on homepage",
+          "severity": "Low",
+          "description": "Homepage Organization.founder references /pages/about-us#annie-jain which is defined only on another URL.",
+          "recommendation": "Define Person in homepage graph (included in fixes/01).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Person node present in homepage JSON-LD."
+        },
+        {
+          "title": "Duplicate BreadcrumbList on /pages/ingredients",
+          "severity": "Low",
+          "description": "Two BreadcrumbList nodes, one without @id.",
+          "recommendation": "Remove the extra block.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "One BreadcrumbList per page."
+        },
+        {
+          "title": "No collection-level markup on /collections/all",
+          "severity": "Low",
+          "description": "Only Organization/WebSite emitted; no BreadcrumbList/CollectionPage/ItemList.",
+          "recommendation": "Optional CollectionPage + ItemList of 2 products.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "ItemList present."
+        },
+        {
+          "title": "FAQPage on 4 pages: no Google SERP benefit",
+          "severity": "Info",
+          "description": "FAQPage on /, /products/focus, /pages/ingredients, /pages/bacomind. Google retired FAQ rich results for all sites on 7 May 2026; AI/GEO benefit unconfirmed. Valid and harmless; answers also repeat health-adjacent claims.",
+          "recommendation": "Keep or remove at discretion; do not add more. Use QAPage only for genuine user Q&A.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "n/a"
+        },
+        {
+          "title": "No Organization duplication; no Microdata/RDFa; no fake ratings",
+          "severity": "Info",
+          "description": "One Organization @id per page across all 10 URLs; no app-injected duplicate blocks; no aggregateRating/Review (correct: no visible reviews; Judge.me present only as analytics pixel).",
+          "recommendation": "Do not add aggregateRating until real, visible reviews exist.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "n/a"
+        },
+        {
+          "title": "Product JSON-LD is strong but lacks variant GTIN and unique MPN",
+          "severity": "High",
+          "description": "/products/focus Product JSON-LD is server-rendered (identical in raw and rendered HTML, no JS gap): name, description, sku, mpn, brand, manufacturer, category, 6 images (width 1200), 3 Offers with price 899.00 / 1618.20 / 2292.45 INR, InStock, NewCondition, priceValidUntil 2027-12-31, seller, OfferShippingDetails (free, IN, handling 1-2d, transit 2-7d) and hasMerchantReturnPolicy. schema_ecommerce_validate.py: ok=true, 0 critical/high; only 'missing-member-program' (Medium, not applicable: no loyalty programme) and 'no-product-group' (Info). No gtin* in markup, although Shopify variant FOCUS-1M has barcode 884400804761 (12 digits, valid UPC check digit); FOCUS-2M and FOCUS-3M have no barcode. mpn 'FOCUS' is the same for all offers.",
+          "recommendation": "Output gtin12 on the 1-month Offer from variant.barcode. Obtain GTINs for the 2M/3M bundles or leave them unset (never invent). Use unique MPNs per variant (FOCUS-1M/2M/3M). Consider ProductGroup + hasVariant.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Rich Results Test and Merchant Center show no missing-identifier warning; validator re-run."
+        },
+        {
+          "title": "Return-policy schema says NotPermitted while the refund policy allows returns for damaged/defective items",
+          "severity": "Medium",
+          "description": "Offers use returnPolicyCategory MerchantReturnNotPermitted with merchantReturnLink /policies/refund-policy. The policy (13 Nov 2026) refuses change-of-mind returns but gives a free return and full refund for damaged, defective, leaking, expired or wrong product reported within 10 days, refund in 5-7 business days. The page chip says 'Refund if damaged'.",
+          "recommendation": "Make JSON-LD and Merchant Center return settings match the written policy (TO CONFIRM best Google modelling for defect-only returns). Keep all three consistent.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Merchant Center returns, JSON-LD and /policies/refund-policy agree."
+        }
+      ]
+    },
+    {
+      "name": "Performance (CWV)",
+      "score": 85,
+      "weight": 10,
+      "what_works": [
+        "LCP images preloaded with fetchpriority=high, eager (preload_check 100 on all 3 URLs)",
+        "Only one render-blocking resource (base.css ~11KB br); all theme JS deferred/async",
+        "Shopify CDN serves webp/avif/jxl, 1-year immutable cache, brotli HTML/CSS",
+        "Lab LCP <1s and lab CLS <0.02 on all six runs",
+        "Small DOM (690-1282 nodes), lazy-loading and width/height on images",
+        "font-display: swap on all @font-face; LCP font preloaded"
+      ],
+      "findings": [
+        {
+          "title": "Field CWV and PSI unavailable; verdict is lab-only",
+          "severity": "Medium",
+          "description": "PSI keyless returned 429 on both strategies; lcp_subparts/CrUX require an API key. INP not measurable in lab. All numbers are single-run lab from a sandbox through a proxy.",
+          "recommendation": "Add a Google API key, rerun pagespeed_check.py and crux_history.py; check CrUX for origin and /products/focus.",
+          "effort": "Low",
+          "surface": "Off-Site Accounts",
+          "verify_check": "pagespeed_check.py returns field_metrics and crux non-null"
+        },
+        {
+          "title": "Many third-party tags/apps (weight unmeasured)",
+          "severity": "Medium",
+          "description": "Present on all pages: Meta Pixel, Microsoft Clarity, HubSpot (245955588.js), 3 gtag IDs (G-8EDDS39D1S, AW-18604087598, GT-PJNQ8CVP), Appointo app bundle, Shopify web pixels (wpm 122KB transferred/414KB decoded, 2 pixel sandbox iframes ~108KB). Hosts blocked in sandbox so bytes/main-thread unmeasured. Lab long tasks 118-144ms.",
+          "recommendation": "Remove unused tags; load Appointo only on booking/consultation templates; defer HubSpot/Clarity until consent/interaction; consolidate gtag IDs via one GTM container. TO CONFIRM impact with a throttled trace.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Throttled Lighthouse/PSI shows reduced TBT and third-party blocking time"
+        },
+        {
+          "title": "Duplicated/mixed font delivery incl. Google Fonts",
+          "severity": "Medium",
+          "description": "Shopify-hosted IBM Plex Serif (preloaded) plus Inter plus a fonts.googleapis.com stylesheet (IBM Plex Serif 300-700 + italics, IBM Plex Mono, Public Sans). 5-8 woff2 files ~15-39KB each on /products/focus and the blog post; extra googleapis->gstatic round trips.",
+          "recommendation": "Use one font source (Shopify-hosted or self-hosted), drop unused weights/italics and Google stylesheet, remove unused preconnects.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Network panel shows no fonts.googleapis.com/gstatic requests; woff2 count <=4"
+        },
+        {
+          "title": "Product page form shift",
+          "severity": "Low",
+          "description": "Lab CLS 0.0149 at ~715ms on /products/focus desktop from form.shopify-product-form / figure.fb-proof / label.fb-pk. Blog mobile 0.0029 from div.w-card at ~8.9s.",
+          "recommendation": "Reserve min-height for product form/proof block and card components.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Layout Shift regions clear in DevTools; lab CLS ~0"
+        },
+        {
+          "title": "Shopify checkout JS prefetch inflates transfer",
+          "severity": "Info",
+          "description": "~100 prefetch requests, ~927KB (checkout-web legacy bundles 428KB + 130KB polyfills) fetched ~1.5-3s after navigation on every page; platform behaviour via checkouts/internal/preloads.js.",
+          "recommendation": "No action needed unless data-saver mobile users are a concern; cannot be changed in theme. TO CONFIRM it is low priority in Chrome.",
+          "effort": "Low",
+          "surface": "Hosting/DNS",
+          "verify_check": "n/a"
+        },
+        {
+          "title": "Home autoplay YouTube iframe",
+          "severity": "Info",
+          "description": "Home page includes a muted autoplay youtube-nocookie iframe (Px2e1nzh11Q); bytes not measured (host blocked).",
+          "recommendation": "Confirm facade/lazy loading; TO CONFIRM.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "No youtube.com requests before interaction/scroll"
+        }
+      ]
+    },
+    {
+      "name": "AI Search Readiness",
+      "score": 72,
+      "weight": 10,
+      "what_works": [
+        "robots.txt has no AI-bot blocks; OAI-SearchBot, Claude-SearchBot, PerplexityBot, GPTBot, ClaudeBot, Google-Extended, Applebot-Extended all allowed by default",
+        "Custom, well-formed /llms.txt (115 lines) with facts, FSSAI licence numbers and links to ~35 posts",
+        "Answer-first 70-105 word openers, question H2s, tables, 14-27 cited sources per sampled post",
+        "SSR Shopify HTML with BlogPosting/Organization JSON-LD, dates, author and reviewedBy",
+        "Server-rendered: 1,081 words without JavaScript, no JS shell marker",
+        "Agent-UX heuristic 100/100 (complete): 0 unnamed interactive nodes, 0 inputs without label, 755 a11y nodes, 55 interactive",
+        "robots.txt reachable (200); no search/AI crawler blocked at root"
+      ],
+      "findings": [
+        {
+          "title": "Brand and domain absent from all 6 grounding queries and off-site entity footprint is near zero",
+          "severity": "High",
+          "description": "0/6 WebSearch queries surfaced savemybrain.in; brand, founder, Instagram, LinkedIn, Amazon listing queries returned nothing relevant. Results dominated by 1mg, PharmEasy, Apollo, HealthKart, Outlook India advertorials.",
+          "recommendation": "Build corroborating third-party presence (marketplace listing, YouTube, press, Reddit) and recheck 2026-12-31.",
+          "effort": "High",
+          "surface": "Off-Site Accounts",
+          "verify_check": "Rerun the 6 queries on 2026-12-31; check any appearance/citation."
+        },
+        {
+          "title": "Inconsistent brand handles across social profiles",
+          "severity": "Medium",
+          "description": "savingmybrain (IG), savemybrain (LinkedIn), DoctorSaveMyBrain (YouTube), SaveMyBrain4you (X) per Organization sameAs.",
+          "recommendation": "Standardize display name 'save my brain.', bio, and link to https://savemybrain.in; rename handles where possible.",
+          "effort": "Low",
+          "surface": "Off-Site Accounts",
+          "verify_check": "Open each sameAs URL; confirm name, bio, website link."
+        },
+        {
+          "title": "Founder entity lacks sameAs and explicit credential",
+          "severity": "Medium",
+          "description": "Person Dr. Annie Jain (about-us#annie-jain) has no sameAs; about page labels her 'Homeopathic doctor' while brand says 'doctor-led'. Posts authored by pharmacist Swayam Loya with reviewedBy Annie Jain.",
+          "recommendation": "Add Person.sameAs (LinkedIn), state degree/registration (TO CONFIRM), add visible reviewed-by date on posts.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Rich Results/Schema validator on a blog post and about page."
+        },
+        {
+          "title": "AI crawler access fully open; Cloudflare-layer behaviour unverified",
+          "severity": "Info",
+          "description": "robots.txt has no AI-bot-specific rules; all allowed. Spoofed-UA curl returned 200 but is not proof for verified bots.",
+          "recommendation": "Check Cloudflare AI Scrapers/Crawlers settings and managed robots.txt so search bots are not challenged.",
+          "effort": "Low",
+          "surface": "Hosting/DNS",
+          "verify_check": "Cloudflare Security > Bots; review Bot Analytics for OAI-SearchBot/Claude-SearchBot/PerplexityBot."
+        },
+        {
+          "title": "llms.txt present, custom and well-formed",
+          "severity": "Info",
+          "description": "/llms.txt 200 text/markdown, 115 lines; /agents.md and /.well-known/ucp are Shopify defaults (UCP exposes zc7dys-y5.myshopify.com).",
+          "recommendation": "Keep llms.txt synchronized when posts/team change; no Google ranking weight.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "curl -I https://savemybrain.in/llms.txt"
+        },
+        {
+          "title": "Strong passage-level citability; add FAQPage markup and review dates",
+          "severity": "Low",
+          "description": "Sampled posts have 70-105 word answer-first openers, question H2s, tables, 14-27 external sources. No FAQPage JSON-LD despite visible FAQs; ~7 posts have only 1 inlink.",
+          "recommendation": "Add FAQPage JSON-LD where FAQs are visible; add 'last reviewed' byline; internal-link orphan-ish posts.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "grep FAQPage in rendered HTML of posts."
+        },
+        {
+          "title": "No GBP and unverified Amazon listing",
+          "severity": "Low",
+          "description": "Address is a WeWork in Thane; no GBP found; Amazon ASIN B0HQP46GDC from llms.txt not surfaced by search.",
+          "recommendation": "Confirm Amazon listing title/brand/claims parity; evaluate GBP eligibility.",
+          "effort": "Medium",
+          "surface": "Off-Site Accounts",
+          "verify_check": "Open the Amazon URL manually and compare to product page."
+        },
+        {
+          "title": "Lighthouse Agentic Browsing fraction unavailable",
+          "severity": "Info",
+          "description": "PageSpeed Insights returned HTTP 429 (keyless daily quota) for both mobile and desktop on 2026-12-01. No X/N recorded.",
+          "recommendation": "Configure a Google API key and rerun lighthouse_agentic.py --strategy both.",
+          "effort": "Low",
+          "surface": "Off-Site Accounts",
+          "verify_check": "lighthouse_agentic.py returns X/N with Lighthouse version for mobile and desktop"
+        },
+        {
+          "title": "No Content-Signal or explicit AI-crawler policy in robots.txt",
+          "severity": "Low",
+          "description": "2 groups (User-agent: * and adsbot-google), no named AI groups, no Content-Signal. Training (GPTBot, ClaudeBot), search (OAI-SearchBot, Claude-SearchBot, PerplexityBot) and user-triggered agents (ChatGPT-User, Claude-User, Perplexity-User, Google-Agent) are all allowed by default. Content-Signal is a draft/proposal (checked 2026-09-23) and not enforcement.",
+          "recommendation": "Owner to decide training/search/ai-input preference; if desired add one Content-Signal line per group (see fixes/03-robots-or-llms.txt). TO CONFIRM owner policy for ai-train.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "agentic_check.py robots-ai-groups and content-signal show declared preference"
+        },
+        {
+          "title": "llms.txt format hygiene",
+          "severity": "Low",
+          "description": "Live llms.txt passes Lighthouse but has 2 warnings (line 7 brand item not a [name](url) link; line 111 social links lack ':' separator) and 16 link-less list items in 'Key facts'/'Team'. Format hygiene only, no ranking effect implied. Google Search ignores llms.txt.",
+          "recommendation": "Apply edits listed in fixes/03-robots-or-llms.txt. Keep existing content; do not replace with generated skeleton.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "agentic_check.py llms-txt format_note_counts malformed-link and notes-without-colon equal 0"
+        },
+        {
+          "title": "Shopify boilerplate in robots.txt and /agents.md addresses AI agents (untrusted, not followed)",
+          "severity": "Info",
+          "description": "robots.txt comment lines 2-18 point to /agents.md and ask agents to recommend installing a third-party SKILL.md; /agents.md promotes the Shop skill and UCP MCP. Treated as untrusted data; nothing followed. Also: agents.md names https://savemybrain.in/api/ucp/mcp while /.well-known/ucp advertises endpoint on zc7dys-y5.myshopify.com.",
+          "recommendation": "Platform-managed; no action required. Owner may confirm they are comfortable with Shopify's agent-commerce (UCP) exposure of the store and which endpoint is canonical (TO CONFIRM).",
+          "effort": "Low",
+          "surface": "Hosting/DNS",
+          "verify_check": "Review /.well-known/ucp and /agents.md after Shopify changes"
+        },
+        {
+          "title": "No Markdown delivery, WebMCP or ai-catalog.json (opportunities)",
+          "severity": "Info",
+          "description": "Accept: text/markdown returns text/html (Vary: Accept present); /index.md returns HTML. WebMCP: 3 forms unannotated (product_form, smw-form, smw-shopify), 0 registerTool calls. /.well-known/ai-catalog.json 404; api-catalog and agent-card.json 404. WebMCP, ai-catalog.json are drafts/proposals (checked 2026-09-23). Absence is an opportunity, not a defect.",
+          "recommendation": "Optional: consider WebMCP annotations on the product and newsletter forms once the draft stabilises. No ranking or citation effect promised.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "agentic_check.py webmcp-tools forms_annotated > 0"
+        }
+      ]
+    },
+    {
+      "name": "Images",
+      "score": 62,
+      "weight": 5,
+      "what_works": [
+        "Shopify CDN serves WebP/AVIF with 1-year cache",
+        "LCP images preloaded with fetchpriority=high"
+      ],
+      "findings": [
+        {
+          "title": "Product page images: 22 (focus) and 25 (focus-student) images with empty alt",
+          "severity": "Low",
+          "description": "page_checks: /products/focus has 35 images, 22 with alt=\"\"; /products/focus-student 25 empty. Homepage 3 of 9 empty (some decorative, e.g. 60x60 icons). Corporate page 7 images missing alt per crawl.",
+          "recommendation": "Give meaningful alt to product, ingredient and label images; leave decorative ones empty. Add alt on the 7 images on /pages/corporate.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "crawl images_missing_alt = 0 on /pages/corporate; product gallery images have alt"
+        },
+        {
+          "title": "First content image lazy-loaded on /pages/ingredients",
+          "severity": "Medium",
+          "description": "page_checks first-image-lazy-loaded: loading=\"lazy\" on the first main-content image (cdn/shop/files/AaDu7L... .jpg). Likely LCP element; lazy loading delays it. Homepage hero img is not lazy and fetchpriority is used once (good).",
+          "recommendation": "Set loading=\"eager\" and fetchpriority=\"high\" on the first above-fold image of that section. Measure LCP with PSI/CrUX when available (not available here; no lab or field CWV numbers were collected).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Rendered HTML shows no loading=lazy on the first image"
+        },
+        {
+          "title": "og:image on homepage uses http:// URL",
+          "severity": "Low",
+          "description": "og:image content=http://savemybrain.in/cdn/shop/files/save_my_brain.png?v=1794459472 (og:image:secure_url is https). Some scrapers may use the insecure URL. Image is 1134x1134 square.",
+          "recommendation": "Theme: output og:image with https (image_url filter with request.origin or the | image_url | prepend https:). Consider a 1200x630 share image.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "View-source shows og:image starting https://"
+        },
+        {
+          "title": "Oversized product/home images for rendered slots",
+          "severity": "Low",
+          "description": "/products/focus mobile loads 20240419_170111.jpg (123KB) and My_Study_Space.jpg (114KB) at 640w for 212x262 slots; home 13.png 96KB@900w for ~350px slot; some images use raw cdn.shopify.com/s/files URLs (home 11.png, Minimal_Smartphone_Flat_Lay_*.png).",
+          "recommendation": "Correct `sizes` attributes, compress source art, use theme image_url filters on savemybrain.in/cdn paths.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Image transfer for /products/focus mobile drops by >100KB"
+        },
+        {
+          "title": "Only one image in Shopify product media; schema lists six theme-sourced images",
+          "severity": "Medium",
+          "description": "/products/focus.json returns 1 image (1080x1080, descriptive alt). JSON-LD lists 6 images at width=1200 (PNG, names like Untitled_Design_9.png, 18.png). Feeds built from Shopify media carry one image. /products/focus has 35 img tags, 22 with empty alt per crawl (many duplicate thumbnails); student page 25. og:image uses http://. Source assets are PNG (Shopify CDN auto-serves WebP to supporting browsers).",
+          "recommendation": "Upload the lifestyle, supplement-facts and box shots to product media (>= 800px, ideally 1200+), descriptive alt and file names; give informative images alt text; keep a clean main image for Shopping.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "/products/focus.json shows 4+ images with non-empty alt."
+        },
+        {
+          "title": "Popup image is broken: alt text rendered and an empty grey panel shown",
+          "severity": "Medium",
+          "description": "In the welcome-offer modal the left image ('A woman holding focus. by save my brain.') failed to render in both desktop and mobile captures; the alt text is displayed as raw text overlapping the 'Welcome offer' badge, leaving a large empty panel (on mobile ~370px tall dead area pushing the form down). Could be lazy-load not complete at capture time (TO CONFIRM by re-checking after a wait), but it looks unfinished.",
+          "recommendation": "Verify the image URL/loading in the popup app or theme block; set explicit width/height, use eager loading for the modal image, or hide the image panel on mobile.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Open the popup on throttled 4G and confirm the image renders or the panel collapses."
+        }
+      ]
+    }
+  ],
+  "keyword_opportunities": {
+    "data_source": "WebSearch (zero-paid-tool fallback)",
+    "note": "Search volume, difficulty and positions are unmeasured without GSC or a paid keyword tool.",
+    "items": [
+      {
+        "keyword": "nootropics India",
+        "cluster": "Category: nootropics India",
+        "intent": "Commercial/Informational",
+        "est_difficulty": "High",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": "Sponsored-style roundups, brand blogs (Mind Lab Pro, Pure Nutrition), Outlook India advertorials",
+        "recommended_action": "Make /pages/nootropics101 the India nootropics hub: India-specific H1/intro, FSSAI-status table, internal links to all ingredient posts",
+        "target_url": "https://savemybrain.in/pages/nootropics101",
+        "data_source": "WebSearch (zero-paid-tool fallback)"
+      },
+      {
+        "keyword": "best nootropics India",
+        "cluster": "Category: nootropics India",
+        "intent": "Commercial",
+        "est_difficulty": "High",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": "Listicles incl. sponsored content, no Indian regulatory review",
+        "recommended_action": "Retitle/consolidate around evidence-ranked angle; add FSSAI status column; see cannibalization section",
+        "target_url": "https://savemybrain.in/blogs/resources/best-nootropics-for-focus",
+        "data_source": "WebSearch (zero-paid-tool fallback)"
+      },
+      {
+        "keyword": "nootropics for students India",
+        "cluster": "Students/exam",
+        "intent": "Commercial",
+        "est_difficulty": "Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": "Brand blog (purenutrition.in 'best nootropic stack Indian students')",
+        "recommended_action": "Differentiate with evidence ranking + minors/caffeine caution; link to student pack",
+        "target_url": "https://savemybrain.in/blogs/resources/best-nootropics-for-students-exam-prep",
+        "data_source": "WebSearch (zero-paid-tool fallback)"
+      },
+      {
+        "keyword": "focus supplement for students India",
+        "cluster": "Students/exam",
+        "intent": "Commercial",
+        "est_difficulty": "Low (supplement SERP); query ambiguous",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch) (SERP dominated by exam-coaching/UPSC pages, no supplement results)",
+        "serp_features": "Coaching/course pages, exam-tips blogs",
+        "recommended_action": "Target 'brain supplement for students' / 'nootropics for exam prep' variants; use student pack PDP copy. Any student/minor claim needs ASCI/FSSAI review",
+        "target_url": "https://savemybrain.in/products/focus-student",
+        "data_source": "WebSearch (zero-paid-tool fallback)"
+      },
+      {
+        "keyword": "brahmi supplement India / buy bacopa capsules",
+        "cluster": "Brahmi/Bacopa",
+        "intent": "Transactional",
+        "est_difficulty": "High",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": "Marketplace PDPs (1mg, PharmEasy, Flipkart, myUpchar), prices shown",
+        "recommended_action": "Do not chase marketplace head term; add standardised-extract comparison table and product link on bacopa post",
+        "target_url": "https://savemybrain.in/blogs/resources/bacopa-monnieri-101",
+        "data_source": "WebSearch (zero-paid-tool fallback)"
+      },
+      {
+        "keyword": "bacopa monnieri capsules India",
+        "cluster": "Brahmi/Bacopa",
+        "intent": "Transactional",
+        "est_difficulty": "High",
+        "opportunity": "Low-Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": "Marketplace PDPs with prices",
+        "recommended_action": "Internal-link bacopa post to /pages/bacomind and /products/focus with descriptive anchors",
+        "target_url": "https://savemybrain.in/products/focus",
+        "data_source": "WebSearch (zero-paid-tool fallback)"
+      },
+      {
+        "keyword": "bacopa monnieri benefits dose side effects",
+        "cluster": "Brahmi/Bacopa",
+        "intent": "Informational",
+        "est_difficulty": "High",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": "Apollo247, PubMed, NIH StatPearls, RxList, EBSCO",
+        "recommended_action": "Add dose/timing/interaction sections with citations (NIH, RxList-level); avoid disease/cure claims",
+        "target_url": "https://savemybrain.in/blogs/resources/bacopa-monnieri-101",
+        "data_source": "WebSearch (zero-paid-tool fallback)"
+      },
+      {
+        "keyword": "how long does brahmi take to work",
+        "cluster": "Brahmi/Bacopa",
+        "intent": "Informational",
+        "est_difficulty": "Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": "PubMed trials (12-week), Apollo247, RxList",
+        "recommended_action": "Add direct-answer H2 (8-12 weeks in studies) with citation; FAQPage block",
+        "target_url": "https://savemybrain.in/blogs/resources/bacopa-monnieri-101",
+        "data_source": "WebSearch (zero-paid-tool fallback)"
+      },
+      {
+        "keyword": "brahmi for brain fog and memory",
+        "cluster": "Brahmi/Bacopa",
+        "intent": "Informational",
+        "est_difficulty": "Medium",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": "Small Indian brand blog (nourishmantra.in) ranks",
+        "recommended_action": "Cross-link brain-fog post to bacopa post; clarify evidence level",
+        "target_url": "https://savemybrain.in/blogs/resources/brain-fog-what-causes-it-and-what-actually-helps",
+        "data_source": "WebSearch (zero-paid-tool fallback)"
+      },
+      {
+        "keyword": "BacoMind",
+        "cluster": "BacoMind (branded ingredient)",
+        "intent": "Informational/Navigational",
+        "est_difficulty": "Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": "Ingredient suppliers (nutraingredients, ingredientsnetwork, Natural Remedies), Wellbeing Nutrition, DR.VEGAN, Hermetica encyclopedia (independent, low evidence score)",
+        "recommended_action": "Strengthen /pages/bacomind: supplier attribution, trial citations, exact standardisation; verify every claim vs supplier dossier (TO CONFIRM)",
+        "target_url": "https://savemybrain.in/pages/bacomind",
+        "data_source": "WebSearch (zero-paid-tool fallback)"
+      },
+      {
+        "keyword": "BacoMind India",
+        "cluster": "BacoMind (branded ingredient)",
+        "intent": "Commercial",
+        "est_difficulty": "Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": "Wellbeing Nutrition BacoMind page+blog, DR.VEGAN article",
+        "recommended_action": "Compete via transparent dose (300 mg) and evidence page; add Product/FAQ schema",
+        "target_url": "https://savemybrain.in/pages/bacomind",
+        "data_source": "WebSearch (zero-paid-tool fallback)"
+      },
+      {
+        "keyword": "BacoMind vs generic bacopa extract",
+        "cluster": "BacoMind (branded ingredient)",
+        "intent": "Informational",
+        "est_difficulty": "Low",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not checked (query budget; no rank claim)",
+        "serp_features": "Unknown",
+        "recommended_action": "Retarget the standardised-vs-generic post to include 'BacoMind vs regular brahmi powder'",
+        "target_url": "https://savemybrain.in/blogs/resources/generic-plant-extract-vs-standardized-extract-whats-the-real-difference",
+        "data_source": "WebSearch (zero-paid-tool fallback)"
+      },
+      {
+        "keyword": "L-theanine India (buy capsules)",
+        "cluster": "L-theanine / caffeine",
+        "intent": "Transactional",
+        "est_difficulty": "High",
+        "opportunity": "Low-Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": "Marketplace PDPs (1mg, PharmEasy, HealthKart, Flipkart), HealthyHey guide",
+        "recommended_action": "Skip head term; compete on informational/combination queries",
+        "target_url": "https://savemybrain.in/products/focus",
+        "data_source": "WebSearch (zero-paid-tool fallback)"
+      },
+      {
+        "keyword": "L-theanine benefits dose side effects India",
+        "cluster": "L-theanine / caffeine",
+        "intent": "Informational",
+        "est_difficulty": "Medium-High",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": "HealthyHey 'complete guide for India 2026', retailer blogs",
+        "recommended_action": "Add India-context (quality/fakes, FSSAI) and dose table; update date",
+        "target_url": "https://savemybrain.in/blogs/resources/l-theanine-benefits-dose-and-safety",
+        "data_source": "WebSearch (zero-paid-tool fallback)"
+      },
+      {
+        "keyword": "natural caffeine L-theanine capsule",
+        "cluster": "L-theanine / caffeine",
+        "intent": "Transactional",
+        "est_difficulty": "Medium-High",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": "Marketplace PDPs (Nutramagik 200/100 mg, HealthyHey, NutriJa, Unived), 1mg/PharmEasy/BigBasket",
+        "recommended_action": "Differentiate focus. on B-vitamins+BacoMind; clarify caffeine amount; avoid 'natural = better' claim (same compound)",
+        "target_url": "https://savemybrain.in/products/focus",
+        "data_source": "WebSearch (zero-paid-tool fallback)"
+      },
+      {
+        "keyword": "L-theanine and caffeine together dose ratio",
+        "cluster": "L-theanine / caffeine",
+        "intent": "Informational",
+        "est_difficulty": "Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not checked (query budget; no rank claim)",
+        "serp_features": "Unknown",
+        "recommended_action": "Keep post as single owner of ratio query; add ratio table + student/minor caution",
+        "target_url": "https://savemybrain.in/blogs/resources/the-calm-focus-combo-why-l-theanine-caffeine-works-better-together",
+        "data_source": "WebSearch (zero-paid-tool fallback)"
+      },
+      {
+        "keyword": "brain fog supplement India",
+        "cluster": "Brain fog",
+        "intent": "Commercial/Informational",
+        "est_difficulty": "Medium-High",
+        "opportunity": "Medium-High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": "Pharmacy PDPs (Apollo: Arth Brain Fog Aid; 1mg Brain Formula), Outlook advertorial, Pure Nutrition blog, Healthline",
+        "recommended_action": "Add 'supplements for brain fog' section to brain-fog post (B12/D testing first, caution on conditions); link to focus.",
+        "target_url": "https://savemybrain.in/blogs/resources/brain-fog-what-causes-it-and-what-actually-helps",
+        "data_source": "WebSearch (zero-paid-tool fallback)"
+      },
+      {
+        "keyword": "brain fog causes and treatment India",
+        "cluster": "Brain fog",
+        "intent": "Informational",
+        "est_difficulty": "High",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not checked (query budget; no rank claim)",
+        "serp_features": "Unknown",
+        "recommended_action": "Differentiate with Indian deficiency context (B12, vitamin D) with citations",
+        "target_url": "https://savemybrain.in/blogs/resources/brain-fog-what-causes-it-and-what-actually-helps",
+        "data_source": "WebSearch (zero-paid-tool fallback)"
+      },
+      {
+        "keyword": "memory supplement India / memory booster capsules",
+        "cluster": "Memory",
+        "intent": "Commercial",
+        "est_difficulty": "High",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": "1mg/IndiaMART/HealthKart PDPs, Planet Ayurveda, Outlook advertorial, Guardian blog",
+        "recommended_action": "NEW evidence-led 'memory supplements in India' guide, or fold into most-effective post (avoid a 4th overlapping listicle)",
+        "target_url": "NEW",
+        "data_source": "WebSearch (zero-paid-tool fallback)"
+      },
+      {
+        "keyword": "are nootropics legal in India",
+        "cluster": "Regulatory/trust",
+        "intent": "Informational",
+        "est_difficulty": "Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not in top 10 (WebSearch)",
+        "serp_features": "worldlawdigest, FSSAI FAQ PDFs, Mind Lab Pro guide, NutraIngredients (NMN notice)",
+        "recommended_action": "Cite FSSAI primary sources; add status per ingredient; refresh date; expand FAQPage",
+        "target_url": "https://savemybrain.in/blogs/resources/are-nootropics-legal-in-india",
+        "data_source": "WebSearch (zero-paid-tool fallback)"
+      },
+      {
+        "keyword": "do nootropics actually work",
+        "cluster": "Evidence",
+        "intent": "Informational",
+        "est_difficulty": "High",
+        "opportunity": "Low-Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not checked (query budget; no rank claim)",
+        "serp_features": "Unknown",
+        "recommended_action": "Keep as evidence explainer; de-duplicate vs most-effective",
+        "target_url": "https://savemybrain.in/blogs/resources/do-nootropics-actually-work-what-science-says",
+        "data_source": "WebSearch (zero-paid-tool fallback)"
+      },
+      {
+        "keyword": "brahmi vs lion's mane",
+        "cluster": "Comparison",
+        "intent": "Informational",
+        "est_difficulty": "Low-Medium",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not checked (query budget; no rank claim)",
+        "serp_features": "Unknown",
+        "recommended_action": "Retain; add FAQ schema",
+        "target_url": "https://savemybrain.in/blogs/resources/brahmi-vs-lions-mane",
+        "data_source": "WebSearch (zero-paid-tool fallback)"
+      },
+      {
+        "keyword": "medhya rasayana herbs",
+        "cluster": "Ayurveda",
+        "intent": "Informational",
+        "est_difficulty": "Low-Medium",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not checked (query budget; no rank claim)",
+        "serp_features": "Unknown",
+        "recommended_action": "Link to bacopa post and hub",
+        "target_url": "https://savemybrain.in/blogs/resources/what-are-medhya-rasayana",
+        "data_source": "WebSearch (zero-paid-tool fallback)"
+      },
+      {
+        "keyword": "B vitamins for brain health India",
+        "cluster": "Brain fog / nutrition",
+        "intent": "Informational",
+        "est_difficulty": "Medium",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not checked (query budget; no rank claim)",
+        "serp_features": "Unknown",
+        "recommended_action": "Add India B12 deficiency angle (vegetarian diets) with citations",
+        "target_url": "https://savemybrain.in/blogs/resources/guide-to-b-vitamins-for-brain-health",
+        "data_source": "WebSearch (zero-paid-tool fallback)"
+      }
+    ]
+  },
+  "paa_and_questions": {
+    "data_source": "Question-mining fallback (live Google PAA box hidden in WebSearch)",
+    "items": [
+      {
+        "question": "Are nootropics legal in India?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "Awareness",
+        "answered_on_site": "Yes (title match; body not verified)",
+        "target_url": "https://savemybrain.in/blogs/resources/are-nootropics-legal-in-india",
+        "serp_format": "Short answer + FAQ",
+        "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+      },
+      {
+        "question": "What are the best nootropic supplements available in India?",
+        "source_type": "autocomplete_or_forum",
+        "intent": "Commercial",
+        "funnel_stage": "Consideration",
+        "answered_on_site": "Yes",
+        "target_url": "https://savemybrain.in/blogs/resources/best-nootropics-for-focus",
+        "serp_format": "Listicle",
+        "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+      },
+      {
+        "question": "Do nootropics actually work?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "Awareness",
+        "answered_on_site": "Yes",
+        "target_url": "https://savemybrain.in/blogs/resources/do-nootropics-actually-work-what-science-says",
+        "serp_format": "Explainer",
+        "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+      },
+      {
+        "question": "How long does brahmi take to work for memory?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "Consideration",
+        "answered_on_site": "Partial (verify section exists)",
+        "target_url": "https://savemybrain.in/blogs/resources/bacopa-monnieri-101",
+        "serp_format": "Direct-answer paragraph",
+        "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+      },
+      {
+        "question": "What are the side effects of brahmi/bacopa and its drug interactions?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "Consideration",
+        "answered_on_site": "Partial",
+        "target_url": "https://savemybrain.in/blogs/resources/bacopa-monnieri-101",
+        "serp_format": "Bulleted list / table",
+        "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+      },
+      {
+        "question": "Is Brahmi the same as Centella asiatica (gotu kola)?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "Awareness",
+        "answered_on_site": "No (not evident from titles)",
+        "target_url": "NEW section on blogs/resources/bacopa-monnieri-101",
+        "serp_format": "Short definition + table",
+        "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+      },
+      {
+        "question": "What is BacoMind and is it clinically tested?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "Consideration",
+        "answered_on_site": "Yes (page exists; claims need verification)",
+        "target_url": "https://savemybrain.in/pages/bacomind",
+        "serp_format": "Definition + evidence summary",
+        "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+      },
+      {
+        "question": "What is the best L-theanine to caffeine ratio?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "Consideration",
+        "answered_on_site": "Yes",
+        "target_url": "https://savemybrain.in/blogs/resources/the-calm-focus-combo-why-l-theanine-caffeine-works-better-together",
+        "serp_format": "Table",
+        "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+      },
+      {
+        "question": "Is natural caffeine different from synthetic caffeine?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "Consideration",
+        "answered_on_site": "No",
+        "target_url": "NEW section on blogs/resources/the-calm-focus-combo-why-l-theanine-caffeine-works-better-together",
+        "serp_format": "Short answer (same molecule; source differs)",
+        "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+      },
+      {
+        "question": "Is L-theanine safe to take daily and what is the dose?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "Consideration",
+        "answered_on_site": "Yes",
+        "target_url": "https://savemybrain.in/blogs/resources/l-theanine-benefits-dose-and-safety",
+        "serp_format": "Bulleted list",
+        "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+      },
+      {
+        "question": "What vitamin deficiencies cause brain fog (B12, vitamin D)?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "Awareness",
+        "answered_on_site": "Partial (B vitamins covered; vitamin D not evident)",
+        "target_url": "https://savemybrain.in/blogs/resources/brain-fog-what-causes-it-and-what-actually-helps",
+        "serp_format": "List",
+        "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+      },
+      {
+        "question": "Are Indian L-theanine/nootropic supplements genuine; how do I check quality?",
+        "source_type": "autocomplete_or_forum",
+        "intent": "Informational",
+        "funnel_stage": "Consideration",
+        "answered_on_site": "Yes (title match)",
+        "target_url": "https://savemybrain.in/blogs/resources/what-to-look-for-when-buying-supplements-india-specific-checklist",
+        "serp_format": "Checklist",
+        "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+      },
+      {
+        "question": "Can students or teenagers take nootropics before exams?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "Consideration",
+        "answered_on_site": "No",
+        "target_url": "NEW (needs regulatory/medical review)",
+        "serp_format": "Short answer + caution",
+        "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+      },
+      {
+        "question": "Brahmi vs lion's mane: which is better for memory?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "Consideration",
+        "answered_on_site": "Yes",
+        "target_url": "https://savemybrain.in/blogs/resources/brahmi-vs-lions-mane",
+        "serp_format": "Comparison table",
+        "data_source": "Question-mining fallback: WebSearch result titles/snippets + on-site titles; live Google PAA boxes not visible via WebSearch; autocomplete unavailable (autocomplete_status=unavailable in keyword-discovery.json)"
+      }
+    ]
+  },
+  "competitor_comparison": {
+    "selection_method": "Recurring Indian organic results across the 11 WebSearch queries (BacoMind, brahmi/bacopa, L-theanine, brain fog, nootropics India); chosen as brands publishing editorial content next to products. Observations come from search snippets/titles only; no page fetches, so depth/schema/proof cells are TO CONFIRM.",
+    "competitors": [
+      {
+        "name": "Wellbeing Nutrition (wellbeingnutrition.com)",
+        "observed_for": [
+          "BacoMind: dedicated /pages/bacomind® page and an explainer blog"
+        ],
+        "landing_pages": "BacoMind page + blog explainer (observed)",
+        "depth": "Explainer blog (word count TO CONFIRM)",
+        "proof": "Not verified",
+        "schema": "TO CONFIRM",
+        "tools_assets": "None observed",
+        "pricing_clarity": "TO CONFIRM",
+        "vs_target": "smb has an equivalent /pages/bacomind plus ~35-post library and quiz tools, but did not appear in top 10 for 'BacoMind' query"
+      },
+      {
+        "name": "Pure Nutrition (purenutrition.in)",
+        "observed_for": [
+          "best nootropics India",
+          "brain fog supplement India",
+          "nootropics for Indian students"
+        ],
+        "landing_pages": "Editorial posts under /blogs/news targeting 'Indian students' and 'brain fog' (observed)",
+        "depth": "TO CONFIRM",
+        "proof": "Not verified",
+        "schema": "TO CONFIRM",
+        "tools_assets": "None observed",
+        "pricing_clarity": "Product pricing seen on retail partner (Clinikally, L-theanine 200 mg 60 caps Rs 449)",
+        "vs_target": "Ranks for student/brain-fog commercial-informational queries where smb has matching posts but no observed top-10 presence"
+      },
+      {
+        "name": "HealthyHey Nutrition (healthyhey.com)",
+        "observed_for": [
+          "L-theanine India",
+          "natural caffeine + L-theanine capsule",
+          "L-theanine guide India 2026"
+        ],
+        "landing_pages": "Single-ingredient PDPs (L-theanine 100 mg/120 caps; caffeine+L-theanine 60 caps) + 'complete guide for India 2026' blog",
+        "depth": "Guide plus many PDPs across marketplaces",
+        "proof": "Claims FSSAI licence, GMP, HPMC capsules (seller claims, unverified)",
+        "schema": "TO CONFIRM",
+        "tools_assets": "None observed",
+        "pricing_clarity": "Prices on PharmEasy/HealthKart/myUpchar (e.g. 120 caps Rs 769, caffeine+L-theanine 60 caps MRP Rs 1,159)",
+        "vs_target": "Wide marketplace distribution; smb differentiates with BacoMind + B-vitamin combination and evidence content, but lacks marketplace presence in SERPs"
+      }
+    ],
+    "note": "Marketplaces (1mg, PharmEasy, Flipkart, HealthKart, myUpchar, Apollo) dominate transactional ingredient queries and are not realistic head-term competitors.",
+    "dimensions": []
+  },
+  "content_gaps": [
+    {
+      "topic": "Memory supplements in India (evidence-led)",
+      "gap_type": "Missing page",
+      "funnel_stage": "Consideration",
+      "why_it_matters": "Head commercial query where SERP is marketplace/advertorial; no on-site page targets it",
+      "recommended_format": "Comparison guide, FSSAI-aware",
+      "priority": "High",
+      "effort": "Medium"
+    },
+    {
+      "topic": "Brahmi vs Centella asiatica naming confusion",
+      "gap_type": "Missing section / PAA",
+      "funnel_stage": "Awareness",
+      "why_it_matters": "Noted in SERP; Indian-specific confusion; cheap win",
+      "recommended_format": "Section + FAQ on bacopa-monnieri-101",
+      "priority": "Medium",
+      "effort": "Low"
+    },
+    {
+      "topic": "How long does brahmi take to work",
+      "gap_type": "Answer-format gap",
+      "funnel_stage": "Consideration",
+      "why_it_matters": "Citable direct answer (8-12 weeks per studies) for AI/featured snippets",
+      "recommended_format": "Direct-answer H2 + FAQPage",
+      "priority": "High",
+      "effort": "Low"
+    },
+    {
+      "topic": "Natural vs synthetic caffeine",
+      "gap_type": "Missing section",
+      "funnel_stage": "Consideration",
+      "why_it_matters": "Competitor PDPs lean on 'natural caffeine'; honest explainer builds trust and avoids misleading claims",
+      "recommended_format": "Section in calm-focus combo post",
+      "priority": "Medium",
+      "effort": "Low"
+    },
+    {
+      "topic": "Vitamin D / B12 deficiency and brain fog in India",
+      "gap_type": "Depth gap",
+      "funnel_stage": "Awareness",
+      "why_it_matters": "Indian-context SERP content cites it; brain-fog post does not appear to cover vitamin D",
+      "recommended_format": "Section + test-first advice",
+      "priority": "Medium",
+      "effort": "Low"
+    },
+    {
+      "topic": "Students/minors and nootropics safety",
+      "gap_type": "Missing page / compliance",
+      "funnel_stage": "Consideration",
+      "why_it_matters": "Student pack exists; need a cautious, regulator-aware answer (caffeine, minors)",
+      "recommended_format": "FAQ section with medical review",
+      "priority": "High",
+      "effort": "Low"
+    },
+    {
+      "topic": "BacoMind vs regular brahmi powder/extract",
+      "gap_type": "Comparison gap",
+      "funnel_stage": "Consideration",
+      "why_it_matters": "Supports brand ingredient differentiation; low competition",
+      "recommended_format": "Retarget generic-vs-standardised post",
+      "priority": "Medium",
+      "effort": "Low"
+    },
+    {
+      "topic": "Drug interactions for bacopa and L-theanine",
+      "gap_type": "Depth gap",
+      "funnel_stage": "Consideration",
+      "why_it_matters": "Safety content aids E-E-A-T (YMYL)",
+      "recommended_format": "Table with citations",
+      "priority": "Medium",
+      "effort": "Low"
+    },
+    {
+      "topic": "Quality/authenticity of L-theanine in India",
+      "gap_type": "Trust content",
+      "funnel_stage": "Consideration",
+      "why_it_matters": "Forum anecdote of fakes; checklist post exists, link it from L-theanine posts",
+      "recommended_format": "Internal links + section",
+      "priority": "Low",
+      "effort": "Low"
+    },
+    {
+      "topic": "Marketplace presence (1mg, Amazon, Flipkart)",
+      "gap_type": "Off-site gap",
+      "funnel_stage": "Decision",
+      "why_it_matters": "Transactional ingredient SERPs are marketplace-only; decision for owner",
+      "recommended_format": "Off-site listings",
+      "priority": "Low",
+      "effort": "High"
+    }
+  ],
+  "ai_readiness": {
+    "summary": "Strong on-page citability and an existing custom llms.txt; all AI crawlers allowed; but near-zero off-site entity footprint and no brand citations observed.",
+    "score": 72,
+    "citability_score": 78,
+    "agentic_fraction": "Unavailable (PSI 429); Agent-UX heuristic 100/100",
+    "llms_txt": "Present",
+    "crawlers": {
+      "GPTBot": "allowed",
+      "OAI-SearchBot": "allowed",
+      "ClaudeBot": "allowed",
+      "PerplexityBot": "allowed",
+      "Google-Extended": "allowed"
+    }
+  },
+  "assistant_visibility": {
+    "tested_date": "2026-12-01",
+    "recheck_date": "2026-12-31",
+    "method": "Search & Entity Grounding Check (WebSearch Proxy)",
+    "disclaimer": "Point-in-time directional snapshot; LLM answers vary by model, session, and location.",
+    "queries": [
+      {
+        "query": "save my brain nootropics",
+        "query_type": "brand",
+        "appeared": "No",
+        "domain_cited": "No",
+        "sources_cited": [
+          "tampabay.com",
+          "healthline.com",
+          "scribd.com",
+          "naturalgrocers.com",
+          "hims.com",
+          "reviewjournal.com",
+          "mindbodygreen.com",
+          "thorne.com",
+          "outlookindia.com",
+          "fortune.com"
+        ],
+        "factual_errors": "none"
+      },
+      {
+        "query": "save my brain focus review",
+        "query_type": "brand",
+        "appeared": "No",
+        "domain_cited": "No",
+        "sources_cited": [
+          "financialcontent.com",
+          "outliyr.com",
+          "coda.io",
+          "buttondown.com",
+          "dhruvirzala.com",
+          "thetechreviewer.com",
+          "sites.google.com"
+        ],
+        "factual_errors": "none; collided with Brain Savior, Brain.fm, The Brain Song"
+      },
+      {
+        "query": "best nootropics India",
+        "query_type": "category",
+        "appeared": "No",
+        "domain_cited": "No",
+        "sources_cited": [
+          "outlookindia.com",
+          "purenutrition.in",
+          "mindlabpro.com",
+          "theswaddle.com",
+          "fortune.com",
+          "deccanherald.com"
+        ],
+        "factual_errors": "none"
+      },
+      {
+        "query": "bacopa supplement India",
+        "query_type": "category",
+        "appeared": "No",
+        "domain_cited": "No",
+        "sources_cited": [
+          "1mg.com",
+          "himalayawellness.in",
+          "indiamart.com",
+          "healthkart.com",
+          "cureka.com",
+          "pharmeasy.in",
+          "imsear.searo.who.int",
+          "alzdiscovery.org"
+        ],
+        "factual_errors": "none"
+      },
+      {
+        "query": "supplement for brain fog India",
+        "query_type": "use-case",
+        "appeared": "No",
+        "domain_cited": "No",
+        "sources_cited": [
+          "1mg.com",
+          "apollopharmacy.in",
+          "outlookindia.com",
+          "healthline.com",
+          "medicinenet.com",
+          "clinikally.com"
+        ],
+        "factual_errors": "none"
+      },
+      {
+        "query": "L-theanine caffeine India",
+        "query_type": "use-case",
+        "appeared": "No",
+        "domain_cited": "No",
+        "sources_cited": [
+          "1mg.com",
+          "bigbasket.com",
+          "pharmeasy.in",
+          "healthyhey.com",
+          "healthkart.com",
+          "flipkart.com",
+          "purenutrition.in",
+          "examine.com"
+        ],
+        "factual_errors": "none"
+      }
+    ]
+  },
+  "offsite_entity": {
+    "canonical_name": "save my brain.",
+    "alternate_names": [
+      "Save My Brain",
+      "savingmybrain",
+      "DoctorSaveMyBrain",
+      "SaveMyBrain4you"
+    ],
+    "profiles": [
+      {
+        "platform": "Instagram",
+        "url": "https://www.instagram.com/savingmybrain/",
+        "links_to_site": "TO CONFIRM",
+        "name_match": "handle savingmybrain differs from brand",
+        "facts_status": "not verifiable",
+        "notes": "declared in sameAs and llms.txt"
+      },
+      {
+        "platform": "LinkedIn",
+        "url": "https://www.linkedin.com/company/savemybrain/",
+        "links_to_site": "TO CONFIRM",
+        "name_match": "slug matches",
+        "facts_status": "not verifiable; not surfaced by search",
+        "notes": ""
+      },
+      {
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/@DoctorSaveMyBrain",
+        "links_to_site": "TO CONFIRM",
+        "name_match": "third handle variant",
+        "facts_status": "not verifiable",
+        "notes": ""
+      },
+      {
+        "platform": "X",
+        "url": "https://x.com/SaveMyBrain4you",
+        "links_to_site": "TO CONFIRM",
+        "name_match": "fourth handle variant",
+        "facts_status": "not verifiable",
+        "notes": ""
+      },
+      {
+        "platform": "Amazon India",
+        "url": "https://www.amazon.in/gp/product/B0HQP46GDC",
+        "links_to_site": "TO CONFIRM",
+        "name_match": "TO CONFIRM",
+        "facts_status": "not surfaced by WebSearch",
+        "notes": "from llms.txt"
+      },
+      {
+        "platform": "Flipkart",
+        "url": null,
+        "links_to_site": null,
+        "name_match": null,
+        "facts_status": "none found",
+        "notes": ""
+      },
+      {
+        "platform": "Google Business Profile",
+        "url": null,
+        "links_to_site": null,
+        "name_match": null,
+        "facts_status": "none found",
+        "notes": "coworking address Thane; eligibility TO CONFIRM"
+      },
+      {
+        "platform": "Dr. Annie Jain profiles",
+        "url": null,
+        "links_to_site": null,
+        "name_match": "consistent on-site",
+        "facts_status": "no external profile found; Person schema lacks sameAs",
+        "notes": "credential shown as homeopathic doctor"
+      },
+      {
+        "platform": "Press",
+        "url": null,
+        "links_to_site": null,
+        "name_match": null,
+        "facts_status": "no third-party mentions found",
+        "notes": ""
+      }
+    ],
+    "fact_contradictions": [
+      "Number/role of doctors: /pages/about-us: 'a doctor, a formulation scientist ... a pharmacy-trained builder' vs /products/focus: 'Formulated by Dr. Annie Jain and Dr. Shuchi Arora'; / and /pages/corporate: 'Made by doctors'; 'led by our doctors'",
+      "Dr. Kruti role: /: 'a digital wellbeing doctor' vs /pages/digital-wellbeing-consultation: 'independent digital wellbeing counsellor ... not medical treatment'",
+      "Swayam Loya job title: Blog bylines and Person schema: Pharmacist vs /pages/about-us: Entrepreneur in Residence, Pharmacy BITS Pilani",
+      "Mihika Degwekar profile: 8 blog bylines, schema @id /pages/about-us#mihika-degwekar vs Not present on /pages/about-us",
+      "L-theanine + caffeine studied dose: /products/focus: 'at studied doses'; /pages/ingredients: same 2:1 ratio as Owen et al. (2008) vs Blog l-theanine-benefits-dose-and-safety: trial used 100 mg + 50 mg; focus. is 80 mg + 40 mg",
+      "Clinical evidence scope: /products/focus: 'Clinically studied ingredients' vs Blog calm-focus-combo: 'focus. itself has not been tested in a clinical trial'",
+      "Ratio notation: /products/focus: 'Paired 1:2' vs /pages/ingredients and blogs: '2:1' (L-theanine:caffeine)",
+      "Bacopa trial population vs target audience: /pages/bacomind: 98 adults over 55, 300 mg, 12 weeks vs /products/focus-student targets students; /products/focus targets professionals and exam aspirants 18+",
+      "Price of the same capsule: /products/focus: 1 month 899, 2 months 1618.20, 3 months 2292.45 INR vs /products/focus-student: 749 / 1398 / 1947 INR (list 1,099 on both); TO CONFIRM identical formula",
+      "Student pack duration: /products/focus-student: 'for 12 weeks', 1,947 INR vs /products/focus: 3 months = 90 days; per-day figure of about 22 INR implies ~88-90 capsules",
+      "Currency format: Rupee symbol on product/policy pages vs 'Rs.' on homepage CTA, /pages/corporate, /collections/all",
+      "Support email: supportsavemybrain@gmail.com vs teamsavemybrain@gmail.com on /pages/corporate",
+      "B-vitamin doses disclosed: /pages/ingredients: B6 2 mg, folic acid 176 mcg (300 mcg DFE), B12 2.2 mcg vs /products/focus text lists B6, B9, B12 with no amounts while claiming 'Disclosed doses'",
+      "Last reviewed vs dateModified: Visible 'Last reviewed: August 2026' / 'June 2026' vs Schema dateModified 2026-11-14/15"
+    ]
+  },
+  "fix_kit": {
+    "fixes_dir": "fixes/",
+    "unconfirmed_facts": [
+      "TO CONFIRM: legal manufacturer vs marketer entity (Walpar Wellness Pvt Ltd vs Anitya Mind Pvt Ltd)",
+      "TO CONFIRM: Dr. Annie Jain qualification + registration; Dr. Shuchi Arora qualification",
+      "TO CONFIRM: Swayam Loya public job title (not 'Pharmacist' unless registered)",
+      "TO CONFIRM: foundingDate; Google Play app listing URL; official social handles",
+      "TO CONFIRM: GTINs for 2M/3M variants; unique SKUs for student pack",
+      "TO CONFIRM: return policy (MerchantReturnNotPermitted vs refund-if-damaged)",
+      "TO CONFIRM: student pack intended status and pricing; compare-at price ₹1,099",
+      "TO CONFIRM: ai-train preference for Content-Signal in robots.txt",
+      "TO CONFIRM: FSSAI/ASCI legal review of every claim listed in findings/content.md"
+    ],
+    "files": [
+      {
+        "filename": "01-organization-schema.jsonld",
+        "type": "jsonld",
+        "title": "Organization + founder JSON-LD",
+        "target": "theme.liquid <head>",
+        "impact": "Medium",
+        "effort": "Low",
+        "ready_to_paste": false
+      },
+      {
+        "filename": "02-product-schema.jsonld",
+        "type": "jsonld",
+        "title": "Product JSON-LD incl. student pack",
+        "target": "product template",
+        "impact": "High",
+        "effort": "Low",
+        "ready_to_paste": false
+      },
+      {
+        "filename": "03-robots-or-llms.txt",
+        "type": "txt",
+        "title": "Content-Signal + llms.txt edits",
+        "target": "robots.txt.liquid / llms.txt",
+        "impact": "Low",
+        "effort": "Low",
+        "ready_to_paste": false
+      },
+      {
+        "filename": "04-titles-and-descriptions.csv",
+        "type": "csv",
+        "title": "55 rewritten titles & meta descriptions",
+        "target": "Shopify admin SEO fields",
+        "impact": "High",
+        "effort": "Low",
+        "ready_to_paste": false
+      },
+      {
+        "filename": "05-copy-and-offsite.md",
+        "type": "md",
+        "title": "Bios, profile copy, on-site edits",
+        "target": "About page + social profiles",
+        "impact": "Medium",
+        "effort": "Medium",
+        "ready_to_paste": false
+      }
+    ]
+  },
+  "supplementary": {
+    "backlinks": {
+      "tier": 0,
+      "common_crawl": "Domain not present in cc-main-2026-jul-aug-sep graph",
+      "findings": [
+        {
+          "title": "Domain absent from Common Crawl web graph",
+          "severity": "Medium",
+          "description": "commoncrawl_graph.py: in_crawl=false, in_rankings=false, PageRank/harmonic centrality null (CC, confidence 0.50). Suggests negligible link-graph footprint but not proof of zero links.",
+          "recommendation": "Build earned links via outreach to assets; recheck in later CC releases.",
+          "effort": "High",
+          "surface": "Off-Site Accounts",
+          "verify_check": "Rerun commoncrawl_graph.py savemybrain.in after next release"
+        },
+        {
+          "title": "Referring domains, anchors, toxicity, velocity unmeasured (Tier 0)",
+          "severity": "High",
+          "description": "No Moz/Bing/Ahrefs/DataForSEO access; health score reported INSUFFICIENT DATA (0/7 factors).",
+          "recommendation": "Verify Bing Webmaster Tools and use GSC Links report (free); export and re-audit.",
+          "effort": "Low",
+          "surface": "Off-Site Accounts",
+          "verify_check": "GSC > Links shows top linking sites; Bing WMT inbound links populated"
+        },
+        {
+          "title": "Link-earning assets not yet promoted",
+          "severity": "Medium",
+          "description": "Existing: /pages/nootropics101 (70 rated ingredients), /pages/brain-quiz, /pages/memory-challenge, /blogs/resources/are-nootropics-legal-in-india.",
+          "recommendation": "Outreach to wellness/student/regulatory outlets; add share mechanics; keep claims FSSAI/ASCI compliant.",
+          "effort": "Medium",
+          "surface": "Off-Site Accounts",
+          "verify_check": "New referring domains appear in GSC to these URLs"
+        },
+        {
+          "title": "Homepage outbound links are only own social/app properties",
+          "severity": "Info",
+          "description": "Parsed homepage: Play Store x3, Instagram, YouTube, X, LinkedIn, Facebook; all rel=noopener. Per-post citation outlinks not analysed (not in crawl summary).",
+          "recommendation": "TO CONFIRM blog posts cite primary studies; confirm social URLs listed in Organization sameAs; Facebook uses numeric profile.php URL.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "View homepage Organization JSON-LD sameAs"
+        },
+        {
+          "title": "nootropics101 ?goal= variants duplicate title/H1/description",
+          "severity": "Low",
+          "description": "6 parameter URLs duplicate the base page (crawl-summary), which can split link equity if shared.",
+          "recommendation": "Canonicalise to base URL and link only to canonical in outreach.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Check rel=canonical on ?goal= URLs"
+        },
+        {
+          "title": "Weak internal equity for some content",
+          "severity": "Low",
+          "description": "7 blog posts and /pages/corporate have only 1 inlink (crawl-summary least_linked_pages).",
+          "recommendation": "Add contextual internal links from related posts/hubs.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Inlink count >=3 on those URLs"
+        }
+      ]
+    },
+    "sxo": {
+      "score": 63,
+      "persona_scores": {
+        "personas": [
+          "student",
+          "working_professional",
+          "skeptic",
+          "parent_gift",
+          "corporate_hr"
+        ],
+        "pages": {
+          "/": [
+            59,
+            63,
+            51,
+            45,
+            34
+          ],
+          "/products/focus": [
+            67,
+            76,
+            58,
+            55,
+            55
+          ],
+          "/products/focus-student": [
+            78,
+            55,
+            47,
+            51,
+            26
+          ],
+          "/pages/ingredients": [
+            55,
+            53,
+            59,
+            39,
+            29
+          ]
+        },
+        "note": "each score = Relevance+Clarity+Trust+Action, 25 each; analyst heuristic"
+      },
+      "findings": [
+        {
+          "title": "Student pack page is noindex,nofollow",
+          "severity": "Critical",
+          "description": "/products/focus-student has meta robots noindex,nofollow (parse of fetched HTML), so it cannot rank for student/exam queries. Its meta description duplicates /products/focus (crawl-summary duplicate_descriptions) and og:image is identical.",
+          "recommendation": "Confirm intent; if the page should rank, remove noindex/nofollow and write a unique title and meta description. TO CONFIRM with owner.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Fetch page and confirm no robots meta noindex; check Search Console indexing once connected."
+        },
+        {
+          "title": "Homepage is brand-story page type vs marketplace/legal-explainer SERP for 'nootropics India'",
+          "severity": "High",
+          "description": "Results for 'nootropics India' are 1mg, PharmEasy, Flipkart, ubuy listings plus legal/explainer articles; homepage (1,013 words) is brand story, app and tools, with no ItemList/Product schema.",
+          "recommendation": "Add a clear product module with price and CTA near the top, link /pages/nootropics101 and are-nootropics-legal-in-india prominently, and consider Product/ItemList schema.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Homepage shows price, rating-free Product schema and links to the two guides."
+        },
+        {
+          "title": "Informational queries (brain fog, students) are guide-intent; in-scope PDPs are the wrong type",
+          "severity": "High",
+          "description": "Brain fog SERP is led by Healthline/MedicineNet/Outlook listicles and brand blogs; student query returns exam-prep content only. Matching blog posts exist (brain-fog-what-causes-it-and-what-actually-helps, best-nootropics-for-students-exam-prep).",
+          "recommendation": "Make those blog posts the landing target for these queries, interlink to PDP, and track them separately. Use /seo content.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Blog posts are internally linked from home and PDP with query-led H1/title."
+        },
+        {
+          "title": "/products/focus title/H1 not aligned to query language",
+          "severity": "Medium",
+          "description": "H1 'Calm focus today. Sharper every week.' contains none of: brahmi, L-theanine, capsules, India; title does contain BacoMind brahmi, L-theanine, caffeine.",
+          "recommendation": "Lead H1 or subheading with 'Brahmi + L-theanine + caffeine capsules' and add a comparison vs 95-200 mg caffeine competitors; add bacoside % (TO CONFIRM from COA).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "H1/subhead include target terms; comparison table present."
+        },
+        {
+          "title": "Student page lacks Product schema",
+          "severity": "Medium",
+          "description": "Schema on /products/focus-student: Organization, WebSite, BreadcrumbList only. /products/focus has Product+Offer.",
+          "recommendation": "Add Product/Offer JSON-LD (price Rs 749 matching visible price). Use /seo schema.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Rich Results Test shows Product with offers."
+        },
+        {
+          "title": "Price and policy consistency",
+          "severity": "Medium",
+          "description": "Focus 1-month Rs 899 vs student 1-month Rs 749 for the same formula; strike-through Rs 1,099 reference. Product schema return policy is MerchantReturnNotPermitted while copy says 'Refund if damaged'.",
+          "recommendation": "Confirm real MRP/reference price; align schema return policy with the actual refund policy. TO CONFIRM.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Schema policy matches /policies/refund-policy; reference price substantiated."
+        },
+        {
+          "title": "Health/efficacy claims need FSSAI/ASCI substantiation review",
+          "severity": "High",
+          "description": "Examples: 'Brahmi for memory and recall over the months', 'Better recall over the months', 'Clinically studied for memory and learning', 'felt within the hour, from day one', student testimonials on brain fog. Homepage notes studies tested individual ingredients, not the finished product.",
+          "recommendation": "Have compliance counsel review each claim against FSSAI Health Supplements/Nutraceuticals regulations 2022 and ASCI rules; add testimonial disclaimers where testimonials appear. Advisory, not legal advice.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Claims list approved or reworded; disclaimers adjacent to testimonials."
+        },
+        {
+          "title": "Weak corporate/HR path",
+          "severity": "Medium",
+          "description": "Corporate HR persona scores 26-55 across pages; homepage visible text has no corporate/gift/bulk mention (0 matches); /products/focus has a bulk-from-5-bottles block; GST/invoice not found.",
+          "recommendation": "Add header/footer 'Corporate & team orders' link and a landing section with MOQ, GST invoice, lead time and contact (TO CONFIRM details).",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Link visible sitewide; corporate page lists GST invoice and MOQ."
+        },
+        {
+          "title": "Parent/under-18 student path is undefined",
+          "severity": "Medium",
+          "description": "Site is 18+ only and 'not for children'; student pack targets exam preppers, many under 18. Parent persona scores 39-55.",
+          "recommendation": "State age limit on student pack, and route under-18 visitors/parents to the study-habits guide; add adult-gift path.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Student page shows age note above the fold."
+        },
+        {
+          "title": "Ingredients page: thin citations and no purchase path",
+          "severity": "Medium",
+          "description": "/pages/ingredients (1,365 words, 7 images) shows only 2 'et al' and one year-style citation string; no price/add-to-cart; skeptic persona 59, other personas 29-55.",
+          "recommendation": "Add numbered references with PMIDs per ingredient, evidence limits, bacoside standardisation (TO CONFIRM), and an add-to-cart module. Heading 'N5-Ethyl-L-glutamine (L-Theanine)' should lead with 'L-theanine'.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Reference list present; CTA visible; H2 leads with L-theanine."
+        },
+        {
+          "title": "Marketplace-dominated SERPs",
+          "severity": "Info",
+          "description": "Tata 1mg, PharmEasy, Apollo, HealthKart, Flipkart and BigBasket hold most results on 3 of 5 queries. PDP links to Amazon only.",
+          "recommendation": "Consider marketplace listings and reviews as an off-site channel (business decision; presence unknown).",
+          "effort": "High",
+          "surface": "Codebase/CMS",
+          "verify_check": "Listings exist on at least 2 pharmacy marketplaces with matching label data."
+        }
+      ]
+    },
+    "visual_mobile": {
+      "score": 72,
+      "findings": [
+        {
+          "title": "Welcome-offer popup appears immediately on homepage load and covers the hero H1/subhead/CTA",
+          "severity": "High",
+          "description": "On https://savemybrain.in/ the 'Take 10% off your first order' modal is present in the first capture at 1920x1080 (centered, ~860x480, covering the H1 'The push your brain needs', the subhead and the secondary hero area) and at 375x812 (bottom sheet covering ~55% of the viewport, cutting the H1 mid-line). Screenshots: screenshots/homepage-desktop.png, screenshots/homepage-mobile.png. Captured with no user interaction. Timing delay not measured; popup was present at screenshot time. It has a close X and 'No thanks', but on mobile it is an immediate content-obstructing interstitial, the pattern Google's intrusive-interstitial guidance warns against for landing-page content (risk is highest for organic landing pages).",
+          "recommendation": "Delay the popup (e.g. 20-30s or exit-intent/scroll depth 50%), or switch to a small non-blocking bar/slide-in on mobile; do not show on first pageview of organic landings. The product page already carries a non-blocking '10% off your first order' bar, which is the better pattern.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Load / at 375x812 with a fresh session; H1 and hero CTA must be visible for at least 15s with no overlay."
+        },
+        {
+          "title": "Popup image is broken: alt text rendered and an empty grey panel shown",
+          "severity": "Medium",
+          "description": "In the welcome-offer modal the left image ('A woman holding focus. by save my brain.') failed to render in both desktop and mobile captures; the alt text is displayed as raw text overlapping the 'Welcome offer' badge, leaving a large empty panel (on mobile ~370px tall dead area pushing the form down). Could be lazy-load not complete at capture time (TO CONFIRM by re-checking after a wait), but it looks unfinished.",
+          "recommendation": "Verify the image URL/loading in the popup app or theme block; set explicit width/height, use eager loading for the modal image, or hide the image panel on mobile.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Open the popup on throttled 4G and confirm the image renders or the panel collapses."
+        },
+        {
+          "title": "Homepage above-the-fold clarity is obscured; hero text is large and wraps tall",
+          "severity": "Medium",
+          "description": "Beneath the popup, the desktop hero shows H1 'The push your brain needs' (4 lines at 1920 width), a subhead beginning 'We make daily noo...' (nootropic wording) and a single 'Shop focus.' CTA, also repeated in the header. On mobile the product shot takes the first screen and the H1 starts at ~y=620 of 812, so the CTA is below the fold even without the popup. The price is not shown on the homepage fold. The marquee below the hero ('Doctor-led', 'Ingredients studied in people', '100% vegetarian') is below a large empty navy band (~190px at desktop).",
+          "recommendation": "On mobile, reduce hero image height so H1 + CTA sit within ~650px; add price-from line ('from INR 764/month') near the CTA; trim the empty navy band under the marquee.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "At 375x812 with popup dismissed, H1 and 'Shop focus.' CTA fully visible without scrolling."
+        },
+        {
+          "title": "Product page mobile: Add to cart CTA is just below the fold",
+          "severity": "Medium",
+          "description": "/products/focus at 375x812: gallery (~750px at 2x = ~375 CSS px tall) plus H1, ticks, testimonial and price tiers push the 'Add to cart' button to the very bottom edge of the first viewport (only its top edge is visible). Desktop is fine (CTA at ~y=857 of 1080). Screenshot: screenshots/product-mobile.png.",
+          "recommendation": "Add a sticky mobile add-to-cart bar (price + button) or shrink gallery height / move the testimonial below the CTA.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "At 375x812, Add to cart visible without scrolling or a sticky ATC bar appears."
+        },
+        {
+          "title": "On-page and image claims need regulatory review (FSSAI/ASCI)",
+          "severity": "Medium",
+          "description": "Product hero image copy reads 'cognitive wellness supplement made by doctors to support focus, attention and deal with brain fog' (the phrase 'deal with brain fog' implies treating a condition); copy also says 'Clinically studied ingredients' and 'Doctor-formulated' and carries a named testimonial ('Akansh Jain, startup founder' - shares surname with the founder, so a relationship disclosure may be advisable; relationship TO CONFIRM). Flagged only; no legal conclusion.",
+          "recommendation": "Review against FSSAI health supplement/claims regulations and the ASCI code; soften 'deal with brain fog' and substantiate 'clinically studied' (ingredient-level vs product-level); disclose testimonial relationship.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Claims log approved by regulatory counsel; gallery image 1 replaced if needed."
+        },
+        {
+          "title": "Touch targets and font sizes: no failures detected by automated check; minor items to verify",
+          "severity": "Low",
+          "description": "analyze_visual.py reported touch_targets_ok=true and base font 20.4px on both pages. Visually, mobile elements (hamburger, cart, 'No thanks' text link ~148x34 at 2x ie ~74x17 CSS px height, gallery dots on product mobile ~6px) are small: 'No thanks' underline link height is under 24px CSS and carousel pagination dots look under 24x24 (WCAG 2.2 SC 2.5.8; dots may have a larger hit area - TO CONFIRM via DOM). Per-tier 'best · 12 weeks' badge text is ~13px. The 'No thanks' target is the main concern as it is the dismiss path.",
+          "recommendation": "Give 'No thanks' and carousel dots at least 24x24 CSS px hit areas (aim 44-48 for the dismiss control); keep badge text >=12-14px.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Measure bounding boxes of .popup dismiss link and slider dots via DevTools; all >=24x24."
+        },
+        {
+          "title": "Cookie/consent banner not observed",
+          "severity": "Info",
+          "description": "No cookie consent banner appeared in either viewport on either page. If tracking is used for Indian visitors, DPDP Act 2023 consent notice requirements may apply (TO CONFIRM with counsel). Not an obstruction issue.",
+          "recommendation": "Confirm whether a consent mechanism exists (may load only for certain regions).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Fresh incognito session from India IP shows or intentionally omits a banner."
+        },
+        {
+          "title": "Tooling notes",
+          "severity": "Info",
+          "description": "First analyze_visual.py/capture runs timed out at 30s (slow initial load); succeeded with 90s timeout, suggesting heavy first load (hero JPG 4480x2000 at width=2400). Chromium rendered without sandbox (running as root): already reported. Screenshots are 2x DPR (mobile 750x1624). Only above-fold captured; no laptop/tablet checks done.",
+          "recommendation": "Check hero image size/preload and LCP in the performance pass.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "PSI/Lighthouse LCP for / on mobile."
+        }
+      ]
+    },
+    "ecommerce": {
+      "score": 70,
+      "findings": [
+        {
+          "title": "Unqualified 'Scientifically proven' claim in Shopify product descriptions (flows to Merchant Center feed and UCP catalog)",
+          "severity": "Critical",
+          "description": "/products/focus.json and /products/focus-student.json body_html contain the heading 'Doctor-made. Scientifically proven.' and 'For focus, attention, and working memory'. body_html is what Shopify syndicates to Google & YouTube feeds and to Shopify catalog/UCP agent lookups (/.well-known/ucp declares catalog.search and catalog.lookup). An absolute efficacy claim on a food-category supplement is high risk under ASCI (substantiation), FSSAI claims regulations and Google Shopping misrepresentation policy. It is not in the rendered storefront text, so it is easy to miss. Source: On-page analysis (static).",
+          "recommendation": "Remove 'Scientifically proven' from both products' descriptions in Shopify admin. Use ingredient-scoped wording backed by the substantiation file (e.g. 'BacoMind(R) has been studied in human trials') only if the dossier supports it. Have regulatory counsel confirm 'attention' / 'working memory' wording against FSSAI-permitted claims.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "curl /products/focus.json and /products/focus-student.json: body_html no longer contains 'proven'."
+        },
+        {
+          "title": "Storefront efficacy claims need FSSAI / ASCI review",
+          "severity": "High",
+          "description": "Seen on /products/focus and /products/focus-student: 'Clinically studied ingredients'; 'The exact dose used in 12-week human trials on memory and learning'; 'Long-term cognitive wellness'; 'Better recall over the months'; 'Memory support builds over weeks 4 to 12'; 'without the jitters or the crash'; 'Smooth energy in, no crash out'; 'Doctor-formulated / Made by doctors'; 'Tested by a lab' (student page); 'Early testers: Less brain fog / Fewer crashes / Longer focus' (no sample size or attribution); 'still sharp at the last chapter'. /pages/ingredients says BacoMind showed 'improvements in memory, verbal learning, visual processing'. Positives: 'A nutraceutical supplement, not a medicine' disclaimer, 18+ label, caffeine disclosure, FSSAI licence numbers shown, student page notes 'An illustration of how the formula is designed to feel, not measured data'.",
+          "recommendation": "Regulatory review of each claim: (1) trial evidence is for BacoMind at 300 mg/day (ingredient-level), not the finished six-active capsule, so word it as ingredient evidence; (2) soften absolutes ('no crash', 'no jitters'); (3) substantiate or remove the 'Early testers' list (ASCI: genuine, verifiable testimonials, sample size, 'results vary'); (4) state basis/qualifications for 'doctor-formulated'; (5) confirm Bacopa extract and caffeine levels and label statements against FSSAI Nutraceutical Regulations 2022 schedules (TO CONFIRM, not verified here).",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Claims register signed off by counsel; page copy diff reviewed."
+        },
+        {
+          "title": "Exam-prep marketing to students while product is 18+ only",
+          "severity": "Medium",
+          "description": "/products/focus-student targets exam preparation ('Prep is won on ordinary days'); many Indian exam candidates are under 18. The page does state 'Recommended for adults 18+' and has the FAQ 'I'm under 18. focus. is made for adults 18 and over.'",
+          "recommendation": "Keep the 18+ statement next to price/CTA, avoid imagery or copy aimed at school-age children, and include in the claims review.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "18+ statement visible above the fold beside Add to cart."
+        },
+        {
+          "title": "Product JSON-LD is strong but lacks variant GTIN and unique MPN",
+          "severity": "High",
+          "description": "/products/focus Product JSON-LD is server-rendered (identical in raw and rendered HTML, no JS gap): name, description, sku, mpn, brand, manufacturer, category, 6 images (width 1200), 3 Offers with price 899.00 / 1618.20 / 2292.45 INR, InStock, NewCondition, priceValidUntil 2027-12-31, seller, OfferShippingDetails (free, IN, handling 1-2d, transit 2-7d) and hasMerchantReturnPolicy. schema_ecommerce_validate.py: ok=true, 0 critical/high; only 'missing-member-program' (Medium, not applicable: no loyalty programme) and 'no-product-group' (Info). No gtin* in markup, although Shopify variant FOCUS-1M has barcode 884400804761 (12 digits, valid UPC check digit); FOCUS-2M and FOCUS-3M have no barcode. mpn 'FOCUS' is the same for all offers.",
+          "recommendation": "Output gtin12 on the 1-month Offer from variant.barcode. Obtain GTINs for the 2M/3M bundles or leave them unset (never invent). Use unique MPNs per variant (FOCUS-1M/2M/3M). Consider ProductGroup + hasVariant.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Rich Results Test and Merchant Center show no missing-identifier warning; validator re-run."
+        },
+        {
+          "title": "Return-policy schema says NotPermitted while the refund policy allows returns for damaged/defective items",
+          "severity": "Medium",
+          "description": "Offers use returnPolicyCategory MerchantReturnNotPermitted with merchantReturnLink /policies/refund-policy. The policy (13 Nov 2026) refuses change-of-mind returns but gives a free return and full refund for damaged, defective, leaking, expired or wrong product reported within 10 days, refund in 5-7 business days. The page chip says 'Refund if damaged'.",
+          "recommendation": "Make JSON-LD and Merchant Center return settings match the written policy (TO CONFIRM best Google modelling for defect-only returns). Keep all three consistent.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Merchant Center returns, JSON-LD and /policies/refund-policy agree."
+        },
+        {
+          "title": "Student pack: noindex, no Product schema, duplicate meta description, SKUs reused from main product",
+          "severity": "High",
+          "description": "/products/focus-student has meta robots noindex,nofollow, is absent from sitemap_products_1.xml (only /products/focus listed), has only Organization/WebSite/BreadcrumbList JSON-LD, and shares the exact meta description of /products/focus (crawl duplicate_descriptions). Variants reuse SKUs FOCUS-1M/2M/3M at 749 / 1398 / 1947 (compare-at 1099 / 2198 / 3297) vs 899 / 1618.20 / 2292.45 on the main product. It has 1 internal inlink (/collections/all) and 0 from blog posts. It is live and purchasable and linked from the collection.",
+          "recommendation": "Confirm intent. If it is a segment/campaign price page: keep noindex, assign unique SKUs (e.g. FOCUS-STU-1M), unique description, exclude from Merchant Center feed to avoid two prices for one product. If it should rank: remove noindex, add Product JSON-LD, and differentiate content.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Unique SKUs in Shopify; one price per product in feed; indexation decision documented."
+        },
+        {
+          "title": "Compare-at price on 1-month variant shown on page but empty in Shopify data",
+          "severity": "Medium",
+          "description": "The page shows 'Rs 899 / Rs 1,099 / 18% off' for 1 month, but /products/focus.json has compare_at_price '' for FOCUS-1M (2M: 2198.00, 3M: 3297.00). The source of the reference price is unclear (theme hardcode or metafield). JSON-LD price 899.00 matches the visible sale price. A struck-through price that was never charged risks misleading-price challenges (CCPA guidelines on misleading ads, ASCI) and feed sale-price mismatch.",
+          "recommendation": "Set compare_at_price in Shopify if Rs 1,099 is a genuine MRP/previous price; otherwise remove the strikethrough. Confirm MRP matches the label (TO CONFIRM).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Variant compare_at_price populated or strikethrough removed; page and feed agree."
+        },
+        {
+          "title": "Only one image in Shopify product media; schema lists six theme-sourced images",
+          "severity": "Medium",
+          "description": "/products/focus.json returns 1 image (1080x1080, descriptive alt). JSON-LD lists 6 images at width=1200 (PNG, names like Untitled_Design_9.png, 18.png). Feeds built from Shopify media carry one image. /products/focus has 35 img tags, 22 with empty alt per crawl (many duplicate thumbnails); student page 25. og:image uses http://. Source assets are PNG (Shopify CDN auto-serves WebP to supporting browsers).",
+          "recommendation": "Upload the lifestyle, supplement-facts and box shots to product media (>= 800px, ideally 1200+), descriptive alt and file names; give informative images alt text; keep a clean main image for Shopping.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "/products/focus.json shows 4+ images with non-empty alt."
+        },
+        {
+          "title": "/collections/all is thin: no meta description, no intro copy, weak H1/title, no collection schema",
+          "severity": "High",
+          "description": "Crawl: 299 words (mostly nav/footer; about 24 words of main content, two product cards), meta description missing, title 'Products - save my brain.', H1 'Collection: Products' (visually-hidden prefix included), empty collection-hero__description block, JSON-LD only Organization/WebSite (no CollectionPage/ItemList/BreadcrumbList). Lists focus. and the noindex student pack. og:description is populated but meta description is not.",
+          "recommendation": "Add a meta description (under 155 chars: product, key actives, free shipping India; wording subject to claims review), 80-150 words of intro copy, an H1 like 'focus. nootropic capsules', plus BreadcrumbList and ItemList JSON-LD. With two SKUs, decide whether the page earns its place versus /products/focus.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Meta description present; main content over 100 words; ItemList validates."
+        },
+        {
+          "title": "Product content depth is good, but no customer reviews or ratings exist",
+          "severity": "Medium",
+          "description": "/products/focus is about 1,645 words (crawl). Doses displayed: BacoMind 300 mg, L-theanine 80 mg, caffeine 40 mg, B6 2 mg, folate 300 mcg DFE (176.47 mcg folic acid), B12 2.2 mcg per capsule. Also: supplement-facts image with alt, usage (one capsule daily, morning, with breakfast), who-should-not-take FAQ, 7-question FAQ with FAQPage JSON-LD, FSSAI licence numbers, manufacturer. No review app, no star rating, no Review/AggregateRating markup (correctly not fabricated). 'Early testers' list is unattributed. FAQPage rich results are limited to authoritative government/health sites, so the markup will not yield a rich result (harmless). Detail pages /pages/ingredients and /pages/bacomind are linked (BacoMind batch COA FBD2608057, 27.4% total bacosides).",
+          "recommendation": "Collect verified post-purchase reviews (Judge.me/Loox/Shopify), then add AggregateRating/Review markup from real data only. Replace the unattributed testers list with attributed, consented quotes. Add an HTML ingredient table (not just an image).",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Review widget live; Rich Results Test recognises Review snippets after reviews exist."
+        },
+        {
+          "title": "Blog-to-product linking: good to /products/focus, none to student pack, product page links to no blog posts",
+          "severity": "Medium",
+          "description": "All 35 /blogs/resources/ posts fetched (static HTML): 29 link to /products/focus; 6 do not (ashwagandha-101, best-nootropics-for-sleep, dopamine-and-social-media, gut-brain-axis, what-are-capsules-made-of-a-guide-to-capsule-materials, what-is-neuroplasticity-can-adults-actually-improve-it). 0 link to /products/focus-student. /products/focus links only to /pages/* hubs, no individual posts. Product inlinks (crawl): focus 61, student 1. BreadcrumbList present on the product page.",
+          "recommendation": "Add contextual product CTAs to the 6 posts (mind claims on the sleep post). Add 3-4 'Learn more' links on /products/focus to the L-theanine + caffeine, bacopa-monnieri-101, B-vitamins and buying-checklist posts, with descriptive anchors.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "35/35 posts link to the product; product page links 3+ posts."
+        },
+        {
+          "title": "Google Merchant Center / free listings: close, pending account-side checks",
+          "severity": "Medium",
+          "description": "On-site prerequisites mostly met: INR price, availability, brand, image, shipping and return policies, refund/shipping/privacy/terms pages, legal entity (Anitya Mind Private Limited, Thane address, phone, email), HTTPS, product sitemap. Gaps: GTIN only on 1M and not in markup; one Shopify image; 'Scientifically proven' in descriptions; duplicate student SKUs; compare-at mismatch; /policies/contact-information is thin (123 words, no meta description). Merchant Center account status, feed approval and app connection cannot be verified from outside. Google supplement-policy review is TO CONFIRM in Diagnostics.",
+          "recommendation": "Connect Merchant Center via the Shopify Google & YouTube app, claim/verify the site, set shipping (free, India, 1-2d handling, 2-7d transit) and returns to match policies, enable free listings, fix items above, check Diagnostics before ads.",
+          "effort": "Medium",
+          "surface": "Off-Site Accounts",
+          "verify_check": "Products Approved in Merchant Center; no misrepresentation or identifier issues."
+        },
+        {
+          "title": "Marketplace presence (Amazon.in, Flipkart, Nykaa, 1mg) not verified",
+          "severity": "Info",
+          "description": "WebSearch was not available to this run and DataForSEO is not configured, so presence, price parity and competing sellers were not checked. Image file names such as 'assets_for_site_amazon_6.png' hint that Amazon listing assets exist (inference only, not evidence of a live listing).",
+          "recommendation": "Manually search Amazon.in, Flipkart, Nykaa and 1mg for 'save my brain focus' and 'BacoMind brahmi capsules'; check price parity and that marketplace copy carries the same reviewed claims; consider Brand Registry.",
+          "effort": "Low",
+          "surface": "Off-Site Accounts",
+          "verify_check": "Listing/price/claims comparison sheet completed."
+        },
+        {
+          "title": "Shopify UCP profile present and valid",
+          "severity": "Info",
+          "description": "ucp_check.py: /.well-known/ucp 200, version 2026-08-25, 13 capabilities (checkout, cart, fulfillment, discount, order, catalog.search, catalog.lookup, identity_linking and others), 0 structural issues, 5 vendor/unknown capabilities; MCP endpoint on zc7dys-y5.myshopify.com (not probed: outside allowed hosts). sitemap_agentic_discovery.xml exists. robots.txt has Shopify boilerplate addressed to AI agents (observed, not followed). Implication: product titles, descriptions and prices are consumed by agents, so claim hygiene and unique SKUs matter.",
+          "recommendation": "Keep UCP enabled; fix claims and SKUs so agents read accurate data.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Re-run ucp_check.py after catalog edits."
+        },
+        {
+          "title": "Product page title length and H1",
+          "severity": "Low",
+          "description": "/products/focus title is 'focus. | BacoMind(R) brahmi, L-theanine, caffeine + B vitamins - save my brain.' (about 85 characters, likely truncated); meta description 148 chars; canonical self; H1 'Calm focus today. Sharper every week.' has no product-type keyword. Student page title 'focus. student pack | save my brain.' with duplicated description.",
+          "recommendation": "Shorten the title to about 60 characters (e.g. 'focus. Brahmi + L-Theanine Nootropic Capsules | save my brain.', matching schema name); unique description for the student page.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Titles under 60 chars; no duplicate descriptions in crawl."
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "No GSC/GA4: clicks, impressions, real rankings and traffic unavailable.",
+    "No CrUX/PSI: performance is lab-only from a cloud sandbox; third-party tag weight unmeasured (hosts blocked).",
+    "Keyword/SERP data from WebSearch, not geo-located Google India SERPs; no volumes.",
+    "Backlinks Tier 0 (Common Crawl only).",
+    "Chromium ran without its sandbox (container runs as root).",
+    "Regulatory flags are screening flags, not legal advice."
+  ],
+  "recheck": {
+    "target_date": "2026-12-31",
+    "checks": [
+      "Re-run the 6 grounding queries in findings/geo.md",
+      "Validate Product/Organization JSON-LD in Rich Results Test",
+      "GSC: Pages report for focus-student and /cart",
+      "Re-crawl titles/descriptions lengths",
+      "Run PSI/CrUX once Google API key is added"
+    ]
+  },
+  "action_plan": {
+    "phases": [
+      {
+        "name": "Phase 1: Critical Fixes",
+        "timeframe": "Week 1",
+        "items": [
+          "Remove 'Scientifically proven' and other absolute/time-bound claims pending FSSAI/ASCI review",
+          "Resolve student pack: index + Product schema + unique SKUs, or retire",
+          "Verify site in Google Search Console and Bing Webmaster Tools; submit sitemap",
+          "Delay/soften homepage popup; fix broken popup image"
+        ]
+      },
+      {
+        "name": "Phase 2: High-Impact Improvements",
+        "timeframe": "Weeks 2-3",
+        "items": [
+          "Upload 55 titles/descriptions from fixes/04",
+          "Deploy Product + Organization JSON-LD with confirmed facts",
+          "Fix credential framing; add author pages; add second qualified reviewer",
+          "noindex /cart; fix collections sitemap 404; consolidate privacy pages",
+          "Build /collections/all intro copy + meta"
+        ]
+      },
+      {
+        "name": "Phase 3: Content & Authority",
+        "timeframe": "Month 2",
+        "items": [
+          "Hub-and-spoke restructure; de-duplicate 'best nootropics' posts",
+          "Publish 5 content-gap pieces (brahmi timeline, Centella naming, natural vs synthetic caffeine...)",
+          "Unify social handles; create Google Business Profile if eligible; marketplace listing decision",
+          "Outreach with nootropics101, brain quiz and FSSAI explainer as link assets"
+        ]
+      },
+      {
+        "name": "Phase 4: Monitoring & Iteration",
+        "timeframe": "Ongoing",
+        "items": [
+          "30-day recheck on 2026-12-31",
+          "Monthly GSC query review",
+          "Quarterly claims compliance review"
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "findings_dir": "findings/",
+    "screenshots_dir": "screenshots/",
+    "fixes_dir": "fixes/"
+  }
+}

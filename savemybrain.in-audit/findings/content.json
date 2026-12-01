@@ -1,0 +1,318 @@
+{
+ "category": "Content Quality, E-E-A-T and On-Page Metadata",
+ "score": 74,
+ "score_breakdown": {
+  "eeat_composite": 66,
+  "experience": 52,
+  "expertise": 74,
+  "authoritativeness": 55,
+  "trustworthiness": 72,
+  "ai_citation_readiness": 80,
+  "metadata_hygiene": 45
+ },
+ "content_quality_py": {
+  "blogs_n": 35,
+  "blogs_mean_overall_quality": 86.8,
+  "blogs_min_overall_quality": 76,
+  "blogs_mean_information_density": 0.58,
+  "blogs_mean_repetition_score": 15.6,
+  "filler_score_max": 0,
+  "ai_pattern_score_max": 8,
+  "ai_pattern_note": "advisory heuristic, not an AI detector; only celebrities-who-do-digital-fasting scored above 0",
+  "commercial_pages_overall_quality_range": [
+   71,
+   90
+  ]
+ },
+ "metadata_template_py": {
+  "pages_checked": 62,
+  "site_risk": "low",
+  "templated_ratio": 0.0,
+  "shared_cta_phrases": {},
+  "flags": {
+   "missing-metadata": 7,
+   "brand-suffix-in-description": 1
+  }
+ },
+ "metadata_stats": {
+  "unique_urls": 56,
+  "titles_over_60": 41,
+  "titles_over_70": 28,
+  "max_title_len": 81,
+  "blog_titles_over_60": "34 of 35",
+  "pages_missing_description": 7,
+  "blog_descriptions_over_155": 15,
+  "blog_descriptions_under_140": 3
+ },
+ "readability": {
+  "blog_mean_flesch_reading_ease": 43,
+  "blog_mean_fk_grade": 11.9
+ },
+ "what_works": [
+  "Blog posts carry written-by, reviewed-by, last-reviewed, disclosure, medical disclaimer and linked references",
+  "Candid evidence grading and explicit statements of weak evidence (e.g. 'No supplement cures brain fog')",
+  "Full dose disclosure on /pages/ingredients and a batch certificate of analysis on /pages/bacomind",
+  "Registered entity, FSSAI licence numbers, named grievance officer and 'not a medicine' disclaimers site-wide",
+  "Unique hand-written metadata: metadata_template.py shows no templating",
+  "Clear FAQ and key-takeaway structure suitable for AI citation"
+ ],
+ "fact_contradictions": [
+  {
+   "fact": "Number/role of doctors",
+   "page_a": "/pages/about-us: 'a doctor, a formulation scientist ... a pharmacy-trained builder'",
+   "page_b": "/products/focus: 'Formulated by Dr. Annie Jain and Dr. Shuchi Arora'; / and /pages/corporate: 'Made by doctors'; 'led by our doctors'",
+   "severity": "High"
+  },
+  {
+   "fact": "Dr. Kruti role",
+   "page_a": "/: 'a digital wellbeing doctor'",
+   "page_b": "/pages/digital-wellbeing-consultation: 'independent digital wellbeing counsellor ... not medical treatment'",
+   "severity": "High"
+  },
+  {
+   "fact": "Swayam Loya job title",
+   "page_a": "Blog bylines and Person schema: Pharmacist",
+   "page_b": "/pages/about-us: Entrepreneur in Residence, Pharmacy BITS Pilani",
+   "severity": "Medium"
+  },
+  {
+   "fact": "Mihika Degwekar profile",
+   "page_a": "8 blog bylines, schema @id /pages/about-us#mihika-degwekar",
+   "page_b": "Not present on /pages/about-us",
+   "severity": "Medium"
+  },
+  {
+   "fact": "L-theanine + caffeine studied dose",
+   "page_a": "/products/focus: 'at studied doses'; /pages/ingredients: same 2:1 ratio as Owen et al. (2008)",
+   "page_b": "Blog l-theanine-benefits-dose-and-safety: trial used 100 mg + 50 mg; focus. is 80 mg + 40 mg",
+   "severity": "Medium"
+  },
+  {
+   "fact": "Clinical evidence scope",
+   "page_a": "/products/focus: 'Clinically studied ingredients'",
+   "page_b": "Blog calm-focus-combo: 'focus. itself has not been tested in a clinical trial'",
+   "severity": "Medium"
+  },
+  {
+   "fact": "Ratio notation",
+   "page_a": "/products/focus: 'Paired 1:2'",
+   "page_b": "/pages/ingredients and blogs: '2:1' (L-theanine:caffeine)",
+   "severity": "Low"
+  },
+  {
+   "fact": "Bacopa trial population vs target audience",
+   "page_a": "/pages/bacomind: 98 adults over 55, 300 mg, 12 weeks",
+   "page_b": "/products/focus-student targets students; /products/focus targets professionals and exam aspirants 18+",
+   "severity": "Medium"
+  },
+  {
+   "fact": "Price of the same capsule",
+   "page_a": "/products/focus: 1 month 899, 2 months 1618.20, 3 months 2292.45 INR",
+   "page_b": "/products/focus-student: 749 / 1398 / 1947 INR (list 1,099 on both); TO CONFIRM identical formula",
+   "severity": "Medium"
+  },
+  {
+   "fact": "Student pack duration",
+   "page_a": "/products/focus-student: 'for 12 weeks', 1,947 INR",
+   "page_b": "/products/focus: 3 months = 90 days; per-day figure of about 22 INR implies ~88-90 capsules",
+   "severity": "Low"
+  },
+  {
+   "fact": "Currency format",
+   "page_a": "Rupee symbol on product/policy pages",
+   "page_b": "'Rs.' on homepage CTA, /pages/corporate, /collections/all",
+   "severity": "Low"
+  },
+  {
+   "fact": "Support email",
+   "page_a": "supportsavemybrain@gmail.com",
+   "page_b": "teamsavemybrain@gmail.com on /pages/corporate",
+   "severity": "Low"
+  },
+  {
+   "fact": "B-vitamin doses disclosed",
+   "page_a": "/pages/ingredients: B6 2 mg, folic acid 176 mcg (300 mcg DFE), B12 2.2 mcg",
+   "page_b": "/products/focus text lists B6, B9, B12 with no amounts while claiming 'Disclosed doses'",
+   "severity": "Low"
+  },
+  {
+   "fact": "Last reviewed vs dateModified",
+   "page_a": "Visible 'Last reviewed: August 2026' / 'June 2026'",
+   "page_b": "Schema dateModified 2026-11-14/15",
+   "severity": "Low"
+  }
+ ],
+ "findings": [
+  {
+   "title": "Time-bound and guaranteed efficacy claims on product pages",
+   "severity": "High",
+   "description": "Quotes: /products/focus 'Felt within the hour, from day one.' and 'Smooth energy in, no crash out.'; homepage 'After 1 day: Calm, clear focus within the hour'; /products/focus-student 'Calm focus from day one. Memory support builds over weeks 4 to 12.'; /pages/bacomind 'Week 12: Better learning and recall' and 'A three-month course gives you the full benefit.' Evidence is ingredient-level; blog calm-focus-combo states 'focus. itself has not been tested in a clinical trial'. Headline BacoMind trial population is adults over 55, product is marketed to 18+ students/professionals. FSSAI claims substantiation and ASCI substantiation risk (counsel to confirm).",
+   "recommendation": "Reword to ingredient-scoped, hedged statements ('L-theanine with caffeine has been studied for attention in healthy adults'), remove onset guarantees and 'full benefit', state trial population next to the outcome, keep the 'illustration, not measured data' disclaimer next to each claim.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Re-fetch /products/focus, /, /products/focus-student, /pages/bacomind and grep for 'within the hour', 'from day one', 'full benefit'."
+  },
+  {
+   "title": "Mood and general-benefit claims in cart, homepage and product copy",
+   "severity": "High",
+   "description": "/cart: 'One capsule a day to help you think clearer, feel better and do more.' Homepage CTA: 'Think better, feel better, do better.' /products/focus: 'Think, feel and do better.' Homepage finder tiles 'Stress and worry: Feeling on edge', 'Mood: Feeling low or flat'. Mood and condition-adjacent wording for a nutraceutical sits close to FSSAI/ASCI and Drugs & Magic Remedies Act sensitivities (TO CONFIRM with counsel).",
+   "recommendation": "Replace with approved function-claim wording; keep finder tiles but route mood/low-mood answers to a see-a-professional message rather than ingredient suggestions.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Grep site for 'feel better' and the finder tile labels."
+  },
+  {
+   "title": "'Doctor-formulated / Made by doctors / led by our doctors' credential framing not matched by listed credentials",
+   "severity": "High",
+   "description": "Used on /, /products/focus, /products/focus-student, /pages/corporate, /pages/about-us. About page: 'a doctor, a formulation scientist ... and a pharmacy-trained builder'. Dr. Annie Jain listed as 'Homeopathic doctor' with no degree or registration; Dr. Shuchi Arora listed as 'Product formulation, 14 years in supplements' with no qualification for 'Dr.'. Homepage calls Dr. Kruti 'a digital wellbeing doctor' while her page says independent counsellor, not medical treatment.",
+   "recommendation": "State exact qualifications and registration (TO CONFIRM) and replace 'doctors' with accurate roles. Align homepage wording for the consultation with the counsellor description.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "About page shows degree + registration for each named expert; no 'doctors' plural unless two qualified doctors are listed."
+  },
+  {
+   "title": "Absolute safety / no-dependence statements",
+   "severity": "Medium",
+   "description": "/products/focus: 'It is not habit-forming' and answer to 'Is it safe every day?'. /products/focus-student: 'Is it habit-forming? No. ... you can stop whenever you like.' Product contains 40 mg caffeine.",
+   "recommendation": "Soften to 'not designed to be habit-forming'; qualify safety statement to healthy adults at label dose.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Re-read FAQ text on both product pages."
+  },
+  {
+   "title": "Unqualified 'clinically studied' and non-standard function wording; 'studied doses' overstated",
+   "severity": "Medium",
+   "description": "/products/focus badge 'Clinically studied ingredients'; /pages/ingredients subtitles 'Sharpens focus and alertness naturally', 'Essential for nerve function and mental clarity', 'Supports brain development' (folic acid, adult product), 'Research also links regular caffeine intake to antioxidant and neuroprotective effects'. /products/focus 'at studied doses' while focus. is 80 mg L-theanine + 40 mg caffeine vs 100 mg + 50 mg in the cited trial (same 2:1 ratio, lower dose).",
+   "recommendation": "Scope 'clinically studied' to named ingredients, align subtitles to approved function claims, say 'same 2:1 ratio as the studies, at a lower dose'.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Compare ingredient subtitles against FSSAI-approved claim list (TO CONFIRM)."
+  },
+  {
+   "title": "Disparaging comparison table (coffee/energy drinks, Ayurvedic blends)",
+   "severity": "Medium",
+   "description": "/products/focus comparison: caffeine-only 'Jitters, crash' / 'No quick lift'; herbal-only 'Rarely standardised', 'Often hidden blends'. Generalised negatives about other product categories need substantiation under ASCI.",
+   "recommendation": "Reword to neutral differences or add substantiation.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "View comparison block on /products/focus."
+  },
+  {
+   "title": "Unsourced trend chart and anonymous testimonials",
+   "severity": "Low",
+   "description": "Homepage chart 'Anxiety levels / Attention span / Tolerance for boredom 95 -5%' labelled 'An illustrative index'; /products/focus 'early testers' (Less brain fog / Fewer crashes / Longer focus) with no n or method; consultation page anonymous 'In their words'.",
+   "recommendation": "Add sources or remove the chart; disclose sample and collection method for testimonials.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Check for source note under chart and testimonials."
+  },
+  {
+   "title": "Reviewer and author credibility weak for health content",
+   "severity": "High",
+   "description": "All 35 posts: 'Reviewed by: Dr. Annie Jain' (founder, homeopathic doctor, grievance officer). Authors: Swayam Loya 'Pharmacist' (27 posts) and Mihika Degwekar 'Neuropsychologist' (8 posts). No linked author pages or bios. Mihika is absent from /pages/about-us although Person schema @id points to /pages/about-us#mihika-degwekar. Swayam is 'Entrepreneur in Residence / pharmacy-trained builder' on About but 'Pharmacist' in byline and schema.",
+   "recommendation": "Create author pages with credentials and registration (TO CONFIRM), link bylines, add Mihika to About, fix schema anchors, add an independent MD/PharmD/dietitian reviewer for claim-heavy posts, add commercial-interest disclosure to all product-linking posts.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Each post byline links to an author page; schema author url resolves."
+  },
+  {
+   "title": "Freshness signals inconsistent",
+   "severity": "Low",
+   "description": "Visible 'Last reviewed' vs dateModified: celebrities-who-do-digital-fasting, famous-people-who-take-nootropics, what-are-medhya-rasayana show August 2026 but dateModified 2026-11-14; 6 Mihika posts show June 2026 vs dateModified 14/15 Nov 2026. 6 posts share identical datePublished 2026-11-15T00:00:26+05:30.",
+   "recommendation": "Update visible review date only when content is actually reviewed and keep schema dates matching.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Compare visible 'Last reviewed' with schema dateModified."
+  },
+  {
+   "title": "Reference quality uneven",
+   "severity": "Low",
+   "description": "Most posts cite PubMed/DOI sources, but famous-people-who-take-nootropics cites hubermanlab.com, blueprint.bryanjohnson.com and foundmyfitness.com; celebrities post cites news pieces; link text often lacks author/year.",
+   "recommendation": "Use consistent author-year citation format and primary sources; label promoter sites as 'self-reported'.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Review reference lists of the two posts."
+  },
+  {
+   "title": "41 of 56 page titles exceed 60 characters (suffix truncation)",
+   "severity": "Medium",
+   "description": "34 of 35 blog titles over 60, 28 pages over 70, longest 81 (/pages/ingredients). ' - save my brain.' suffix takes 17 chars and is truncated while keywords sit before it. Mixed pipe/dash and case styles.",
+   "recommendation": "Apply fixes/04-titles-and-descriptions.csv (55 rows, all titles <=60).",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Crawl and confirm title_len <=60."
+  },
+  {
+   "title": "7 pages lack meta descriptions; others out of length range",
+   "severity": "Medium",
+   "description": "Missing: /cart, /collections/all, /policies/contact-information, privacy-policy, refund-policy, shipping-policy, terms-of-service. 15 of 35 blog descriptions >155 chars (max 206), 3 <140.",
+   "recommendation": "Apply proposed descriptions in the CSV (140-155 chars, claim-free).",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Crawl and confirm desc_len 140-155 on all pages."
+  },
+  {
+   "title": "Duplicate metadata: product pages and nootropics101 variants",
+   "severity": "Medium",
+   "description": "/products/focus and /products/focus-student share one description; 7 nootropics101 URLs (base + 6 ?goal=) share title, description and H1. metadata_template.py: site_risk low, templated_ratio 0.0, no shared CTA phrases, so this is duplication, not bulk templating.",
+   "recommendation": "Differentiate product descriptions (done in CSV); canonicalise ?goal= URLs to the base page.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Duplicate lists in crawl summary empty."
+  },
+  {
+   "title": "Thin or low-utility indexable pages",
+   "severity": "Medium",
+   "description": "/cart (55 words), /collections/all (299 words crawl, 24 extracted, one product card), /pages/brain-quiz (234 crawl, 62 extracted; source questionnaire unnamed), /policies/contact-information (123), refund (228), shipping (190). Two privacy policies exist (/pages/privacy-policy 1,700 words; /policies/privacy-policy 2,290).",
+   "recommendation": "noindex cart; add 100-150 words and description to /collections/all; expand quiz page with questionnaire source, scoring, disclaimer; consolidate privacy policy with a 301.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Word counts and noindex on re-crawl; one privacy URL."
+  },
+  {
+   "title": "Cross-page contradictions",
+   "severity": "Medium",
+   "description": "See fact_contradictions: doctor count (About singular vs 'doctors'), Dr. Kruti 'doctor' vs counsellor, Swayam title, 'studied doses' vs 80/40 mg, 'Paired 1:2' vs '2:1', student pack '12 weeks' vs ~90 days implied, same capsule priced 899/1,618.20/2,292.45 on focus vs 749/1,398/1,947 on student pack, 'Rs.' vs rupee symbol, two support emails.",
+   "recommendation": "Resolve each item (TO CONFIRM pricing/pack size with client) and standardise wording.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Re-compare after copy edits."
+  },
+  {
+   "title": "Contact and trust details thin",
+   "severity": "Medium",
+   "description": "Support via Gmail addresses (supportsavemybrain@gmail.com; teamsavemybrain@gmail.com on /pages/corporate); contact page has no phone/hours (phone +91 98238 32205 only in Terms section 12). Positive: registered entity, FSSAI licences, grievance officer named.",
+   "recommendation": "Use a branded-domain email, put phone/hours on the contact page, unify addresses.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Contact page shows phone and branded email."
+  },
+  {
+   "title": "Readability above target on long evidence posts",
+   "severity": "Low",
+   "description": "Blog mean Flesch Reading Ease 43, FK grade 11.9. Hardest: what-are-medhya-rasayana (FRE 16), famous-people (23), ashwagandha-101 (27), celebrities (30, 34 words per sentence), /pages/ingredients (grade 13.8).",
+   "recommendation": "Shorten sentences in the five worst posts; add TL;DR bullets; keep technical terms but explain once.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "FRE >=50 on edited posts."
+  },
+  {
+   "title": "Seasonal copy hard-coded",
+   "severity": "Info",
+   "description": "/pages/corporate 'Skip the sweets this Christmas and New Year'; /products/focus 'for teams: this festive season'; homepage discount code 'focus2026' visible in markup.",
+   "recommendation": "Make evergreen or schedule removal.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "No dated seasonal copy after season ends."
+  }
+ ],
+ "fixes": [
+  "fixes/04-titles-and-descriptions.csv (55 rows)"
+ ],
+ "limitations": [
+  "No GSC/GA4 data; no traffic or ranking inference",
+  "Regulatory flags are screening flags, not legal conclusions; counsel to confirm against the brand's claim dossier",
+  "Credentials, registrations, student-pack size and price differences marked TO CONFIRM",
+  "render_page.py run with --mode never; no Chromium render, so no sandbox warning applies"
+ ]
+}
