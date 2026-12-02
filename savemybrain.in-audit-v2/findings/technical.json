@@ -1,0 +1,153 @@
+{
+ "category": "Technical SEO",
+ "score": 90,
+ "what_works": [
+  "Valid sitemap index; 66 crawled pages all 200, 0 chains, 0 broken links",
+  "Self-canonical everywhere; duplicate collection-product paths 301",
+  "Title rule: 0/39 posts over 60 chars; descriptions all <=160",
+  "Cart and duplicate privacy noindexed; policies/collections have descriptions",
+  "Product, FAQ, Blog schema with GTIN, return/shipping data; raw HTML equals rendered",
+  "New /pages/authors and 4 new articles clean and in sitemap (articles)"
+ ],
+ "previous_findings_status": [
+  {
+   "id": 1,
+   "status": "Partly fixed",
+   "evidence": "noindex is owner decision; nofollow still present"
+  },
+  {
+   "id": 2,
+   "status": "Not verifiable",
+   "evidence": "sandbox blocks http://; www 301 verified"
+  },
+  {
+   "id": 3,
+   "status": "Fixed",
+   "evidence": "descriptions on all policies and /collections/all; only noindexed /cart lacks one"
+  },
+  {
+   "id": 4,
+   "status": "Fixed",
+   "evidence": "/cart noindex, follow"
+  },
+  {
+   "id": 5,
+   "status": "Not fixed",
+   "evidence": "6 ?goal= links still output; canonical correct"
+  },
+  {
+   "id": 6,
+   "status": "Fixed",
+   "evidence": "0/39 posts title>60 or desc>160"
+  },
+  {
+   "id": 7,
+   "status": "Not fixed",
+   "evidence": "identical descriptions; page noindex so low impact"
+  },
+  {
+   "id": 8,
+   "status": "Partly fixed",
+   "evidence": "focus 22 and student 25 empty alts; corporate 5 missing (was 7)"
+  },
+  {
+   "id": 9,
+   "status": "Not fixed",
+   "evidence": "first-image-lazy-loaded on /pages/ingredients"
+  },
+  {
+   "id": 10,
+   "status": "Not fixed",
+   "evidence": "HSTS short, no Referrer/Permissions-Policy; platform-managed"
+  },
+  {
+   "id": 11,
+   "status": "Fixed",
+   "evidence": "og:image https"
+  },
+  {
+   "id": 12,
+   "status": "Partly fixed",
+   "evidence": "1-inlink posts resolved; /blogs/resources, /pages/events, /agents.md still orphans"
+  },
+  {
+   "id": 13,
+   "status": "Unchanged",
+   "evidence": "observation only"
+  }
+ ],
+ "findings": [
+  {
+   "title": "Empty/missing alt on product and corporate images",
+   "severity": "Low",
+   "description": "/products/focus 22 of 35 images alt=''; focus-student 25; /pages/corporate 5 missing.",
+   "recommendation": "Add meaningful alt to product/label images.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "crawl images_missing_alt=0; product empty alt reduced"
+  },
+  {
+   "title": "First image lazy-loaded on /pages/ingredients",
+   "severity": "Medium",
+   "description": "page_checks first-image-lazy-loaded still fires (L-theanine image).",
+   "recommendation": "loading=eager + fetchpriority=high for first image.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "no loading=lazy on first image"
+  },
+  {
+   "title": "?goal= variants still linked",
+   "severity": "Low",
+   "description": "6 crawlable ?goal= URLs with 1 inlink each; canonical to base is correct.",
+   "recommendation": "Use hash/JS state instead of href query links.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "crawl shows no ?goal= URLs"
+  },
+  {
+   "title": "Orphans: /blogs/resources, /pages/events, /agents.md",
+   "severity": "Low",
+   "description": "In sitemap, not reached by links.",
+   "recommendation": "Link from nav/footer or confirm intent.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "crawl orphan_urls empty"
+  },
+  {
+   "title": "/pages/authors absent from sitemap_pages",
+   "severity": "Low",
+   "description": "Page 200/indexable, 39 inlinks, not in live sitemap pages list (12 URLs).",
+   "recommendation": "Recheck after 24-48h; verify page visibility.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "authors in sitemap_pages_1.xml"
+  },
+  {
+   "title": "focus-student noindex,nofollow",
+   "severity": "Low",
+   "description": "noindex is intentional; nofollow stops link flow and duplicates product description.",
+   "recommendation": "Use noindex,follow.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "robots meta = noindex,follow"
+  },
+  {
+   "title": "Security headers (HSTS 91 days, no Referrer/Permissions-Policy, CSP lacks script-src)",
+   "severity": "Low",
+   "description": "transport_check unchanged; http redirect unverifiable from sandbox.",
+   "recommendation": "Cloudflare HSTS 1 year + transform rules for Referrer-Policy/Permissions-Policy.",
+   "effort": "Low",
+   "surface": "Hosting/DNS",
+   "verify_check": "transport_check re-run"
+  },
+  {
+   "title": "robots.txt Shopify AI-agent boilerplate",
+   "severity": "Info",
+   "description": "Observation only, not followed; no AI crawler policy expressed.",
+   "recommendation": "Decide AI crawler policy deliberately (robots.txt.liquid).",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "n/a"
+  }
+ ]
+}

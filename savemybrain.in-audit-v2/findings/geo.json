@@ -1,0 +1,145 @@
+{
+ "category": "GEO",
+ "score": 74,
+ "dimension_scores": {
+  "citability": 80,
+  "structural_readability": 84,
+  "multi_modal_content": 50,
+  "authority_brand_signals": 62,
+  "technical_accessibility": 88
+ },
+ "previous_score": 71,
+ "what_works": [
+  "All AI crawlers allowed; no bot-specific blocks",
+  "llms.txt 122 lines, updated with new posts, authors page, manufacturer",
+  "/pages/authors ProfilePage with Person nodes linked from article schema",
+  "Answer-first articles, FAQ, tables, references, Keep reading topic hubs",
+  "SSR content and JSON-LD in raw HTML"
+ ],
+ "assistant_visibility": {
+  "source": "WebSearch proxy (not Live Assistant Visibility Snapshot)",
+  "date": "2026-12-02",
+  "recheck_date": "2027-01-01",
+  "queries_run": 6,
+  "appeared": 0,
+  "domain_cited": 0,
+  "note": "One day after changes; no movement expected"
+ },
+ "offsite_entity": {
+  "sameAs": [
+   "instagram.com/savingmybrain",
+   "youtube.com/@DoctorSaveMyBrain",
+   "x.com/SaveMyBrain4you",
+   "linkedin.com/company/savemybrain"
+  ],
+  "verifiable": false,
+  "handle_variants": 4,
+  "person_sameAs": false
+ },
+ "previous_findings_status": [
+  {
+   "finding": "Normalize social handles/bios across profiles",
+   "status": "Not fixed"
+  },
+  {
+   "finding": "Person profiles + sameAs, explicit credentials",
+   "status": "Partly fixed",
+   "evidence": "/pages/authors ProfilePage and Person urls added; no sameAs; credentials hidden by owner decision"
+  },
+  {
+   "finding": "Third-party corroboration / brand mentions",
+   "status": "Not fixed",
+   "evidence": "0/6 grounding queries; too early"
+  },
+  {
+   "finding": "Visible last-reviewed date, FAQPage JSON-LD",
+   "status": "Partly fixed",
+   "evidence": "byline/review dates per authors page; FAQPage absent"
+  },
+  {
+   "finding": "Cloudflare bot confirmation / Bing IndexNow",
+   "status": "Not fixed",
+   "evidence": "unverifiable; spoofed UAs 200"
+  },
+  {
+   "finding": "llms.txt sync",
+   "status": "Fixed",
+   "evidence": "122 lines incl. 4 new posts, authors page, manufacturer"
+  },
+  {
+   "finding": "Low-inlink posts",
+   "status": "Fixed",
+   "evidence": "Keep reading hubs on sampled articles"
+  },
+  {
+   "finding": "Multi-modal content",
+   "status": "Not fixed"
+  },
+  {
+   "finding": "UCP myshopify host leak",
+   "status": "Not fixed",
+   "evidence": "Shopify-managed"
+  },
+  {
+   "finding": "reviewedBy detail",
+   "status": "Partly fixed",
+   "evidence": "reviewedBy now has url; date not in schema"
+  }
+ ],
+ "findings": [
+  {
+   "title": "New article lacks reviewer marker and has thin sourcing",
+   "severity": "Medium",
+   "description": "natural-vs-synthetic-caffeine: no reviewedBy, 3 references, key stat on one source (Yanay et al., '2027'); authors page says reviewer of 35 articles.",
+   "recommendation": "Confirm review; add reviewedBy + date; add sources; verify citation year.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Article JSON-LD contains reviewedBy; >=6 references"
+  },
+  {
+   "title": "Person schema has no sameAs",
+   "severity": "Medium",
+   "description": "/pages/authors Person nodes lack sameAs; off-site profiles unverifiable.",
+   "recommendation": "Add LinkedIn etc. sameAs; unify @id/url.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Rich results test shows sameAs on Person"
+  },
+  {
+   "title": "Social handle variants",
+   "severity": "Medium",
+   "description": "savingmybrain / savemybrain / DoctorSaveMyBrain / SaveMyBrain4you.",
+   "recommendation": "Unify display names and bios linking to savemybrain.in.",
+   "effort": "Low",
+   "surface": "Off-Site Accounts",
+   "verify_check": "All four profiles show same name and link"
+  },
+  {
+   "title": "No off-site entity footprint",
+   "severity": "High",
+   "description": "0/6 queries surfaced brand; expected one day post-change.",
+   "recommendation": "Amazon parity, YouTube, Reddit, press; recheck 2027-01-01.",
+   "effort": "High",
+   "surface": "Off-Site Accounts",
+   "verify_check": "Brand query returns savemybrain.in"
+  },
+  {
+   "title": "Cloudflare AI bot handling unverified",
+   "severity": "Low",
+   "description": "Spoofed UAs get 200 from sandbox; verified-bot rules unknown.",
+   "recommendation": "Check Security > Bots; submit sitemap to Bing/IndexNow.",
+   "effort": "Low",
+   "surface": "Hosting/DNS",
+   "verify_check": "Bot settings screenshot"
+  },
+  {
+   "title": "No FAQPage JSON-LD; single image per article",
+   "severity": "Low",
+   "description": "Visible FAQs without markup; multimodal weak.",
+   "recommendation": "Add FAQPage and diagrams/video.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "FAQPage in schema"
+  }
+ ]
+}

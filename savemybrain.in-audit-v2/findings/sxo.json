@@ -1,0 +1,142 @@
+{
+ "category": "SXO",
+ "score": 65,
+ "previous_score": 63,
+ "page_scores": {
+  "home": 63,
+  "products/focus": 79,
+  "products/focus-student": 58,
+  "pages/ingredients": 59
+ },
+ "what_works": [
+  "PDP type-aligned with marketplace-dominated SERP; unique 40:80 mg caffeine:theanine ratio",
+  "Product schema with GTIN, shipping, defect-return fee, 0 invalid JSON-LD blocks",
+  "New /pages/authors and author-linked BlogPosting schema",
+  "4 new articles and Keep reading topic hubs",
+  "Ingredient-led PDP title/meta description"
+ ],
+ "previous_findings_status": [
+  {
+   "finding": "Student page noindex",
+   "status": "Closed (intentional, owner decision)"
+  },
+  {
+   "finding": "Student page duplicate meta description",
+   "status": "Not fixed (no impact while noindex)"
+  },
+  {
+   "finding": "Student page lacks Product schema",
+   "status": "Not fixed (accepted, ads-only noindex)"
+  },
+  {
+   "finding": "Price/MRP consistency Rs 899 / 749 / strike 1,099",
+   "status": "Not fixed (TO CONFIRM MRP)"
+  },
+  {
+   "finding": "Retitle PDP toward query language",
+   "status": "Partly fixed (title/meta done; H1 and comparison table out of scope)"
+  },
+  {
+   "finding": "Route informational queries to guides",
+   "status": "Partly fixed (hubs and 4 new articles; no homepage/PDP links to brain-fog/legality posts)"
+  },
+  {
+   "finding": "Ingredients page references, bacoside %, CTA",
+   "status": "Not fixed"
+  },
+  {
+   "finding": "Marketplace presence",
+   "status": "Not fixed (off-site, unknown)"
+  },
+  {
+   "finding": "Schema MerchantReturnNotPermitted vs refund copy",
+   "status": "Fixed (itemDefectReturnFees FreeReturn + refund link)"
+  },
+  {
+   "finding": "HR buyer path",
+   "status": "Partly fixed (PDP -> /pages/corporate; no homepage link; GST/MOQ TO CONFIRM)"
+  },
+  {
+   "finding": "Under-18 / parent note",
+   "status": "Partly fixed (adults 18+ shown; no guide pointer)"
+  },
+  {
+   "finding": "Doctor-formulated substantiation",
+   "status": "Closed (owner decision)"
+  }
+ ],
+ "findings": [
+  {
+   "title": "Marketplace PDP SERP vs brand pages",
+   "severity": "Medium",
+   "description": "Re-observed: brahmi and L-theanine+caffeine queries return ~33 of 35 marketplace PDPs (1mg, PharmEasy, Apollo, HealthKart, BigBasket, Flipkart). savemybrain.in absent from brand-query results (not a rank measure).",
+   "recommendation": "Keep PDP ingredient-led; consider marketplace listings; differentiate on 40:80 mg ratio.",
+   "effort": "High",
+   "surface": "Off-Site Accounts",
+   "verify_check": "Re-run queries; check GSC when available"
+  },
+  {
+   "title": "Price/MRP consistency",
+   "severity": "Medium",
+   "description": "PDP Rs 899 vs Rs 1,099 strike (18% off); student Rs 749 vs Rs 1,099 (32% off).",
+   "recommendation": "Confirm Rs 1,099 is a genuine MRP; ASCI price-claim risk.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Compare price and strike values to label MRP"
+  },
+  {
+   "title": "Ingredients page lacks references and bacoside standardisation",
+   "severity": "Medium",
+   "description": "/pages/ingredients: 1,364 words, 2 'et al' strings, no PMIDs/reference list, no bacoside %, no Keep reading hub.",
+   "recommendation": "Add numbered references, COA bacoside figure (TO CONFIRM), evidence-limits line, hub links.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Page contains reference list and PMIDs"
+  },
+  {
+   "title": "Informational guides not linked from homepage/PDP",
+   "severity": "Low",
+   "description": "Hubs exist on articles; homepage/PDP link only to nootropics101, brain-quiz, ingredients.",
+   "recommendation": "Link brain-fog, legality and brahmi-timing posts from hidden/non-copy blocks or footer.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Internal links to guides from / and /products/focus"
+  },
+  {
+   "title": "HR buyer path incomplete",
+   "severity": "Low",
+   "description": "/pages/corporate linked from PDP only; none in rendered homepage; GST/MOQ not shown.",
+   "recommendation": "Add footer/header link; GST invoice, MOQ, lead time (TO CONFIRM).",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Homepage HTML contains /pages/corporate"
+  },
+  {
+   "title": "Efficacy and testimonial claims (advisory)",
+   "severity": "Medium",
+   "description": "Carried over: recall/clinically studied phrasing, 'brain fog reduced' testimonials, no 'Individual results vary' on PDP/student page. Copy out of scope.",
+   "recommendation": "Review against FSSAI/ASCI with counsel (TO CONFIRM).",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Compliance sign-off"
+  },
+  {
+   "title": "Student page schema/meta duplicate",
+   "severity": "Info",
+   "description": "noindex ads-only page: no Product schema, meta description duplicates PDP. Owner decision.",
+   "recommendation": "No action unless indexing is ever enabled.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "meta robots remains noindex"
+  },
+  {
+   "title": "Return-policy schema mismatch resolved",
+   "severity": "Info",
+   "description": "Fixed: FreeReturn for defects + refund link, consistent with owner policy.",
+   "recommendation": "None.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "JSON-LD hasMerchantReturnPolicy"
+  }
+ ]
+}
