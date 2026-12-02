@@ -1,0 +1,1851 @@
+<!doctype html>
+<html class="js" lang="en-IN">
+  <head><script data-source-attribution="shopify.exit_interstitial">(()=>{var i=Function.prototype.bind.bind(Function.prototype.call),nn=(y,d)=>{for(let m=y;m;m=Object.getPrototypeOf(m)){let T=Object.getOwnPropertyDescriptor(m,d);if(T)return T}throw new TypeError(`${d} is not defined`)},a=(y,d)=>i(nn(y,d).get),J=(y,d)=>i(nn(y,d).set);var rn=i(String.prototype.endsWith),xr=i(String.prototype.slice),I=i(RegExp.prototype.exec),Or=/^_(self|top|parent)$/i,kr=/(^|\s)noreferrer(\s|$)/i,sn=/^(no-referrer(-when-downgrade)?|same-origin|(strict-)?origin(-when-cross-origin)?|unsafe-url)$/i,Cr=/^(never|default|always|origin-when-crossorigin)$/i,cn=/^(no-referrer|same-origin|never)$/i,Ir=/\s(musical_ly|trill)_|\sBytedanceWebview\//,on=y=>rn(y,".")?xr(y,0,-1):y,ln=y=>{let d=on(y),m=`.${d}`;return T=>{let N=on(T);return N===d||rn(N,m)}},an=(y,d,m)=>y!==void 0&&(y.protocol==="https:"||y.protocol==="http:")&&y.origin!==d&&!m(y.hostname),Bt=(y,d,m)=>y!==null&&I(kr,y)!==null?!0:d!==null&&I(sn,d)!==null?I(cn,d)!==null:m,pn=(y,d)=>I(sn,y)!==null||I(Cr,y)!==null?I(cn,y)!==null:d,Q=(y,{metaKey:d,ctrlKey:m,shiftKey:T,button:N})=>y&&I(Or,y)===null?y:d||m||T||N===1?"_blank":"",un=y=>I(Ir,y)!==null;var fn="http://www.w3.org/1999/xhtml",Mr="http://www.w3.org/2000/svg",Dr="http://www.w3.org/1999/xlink",zt=["rel","referrerpolicy","download","ping","hreflang","type"],it=Object.freeze({__proto__:null,metaKey:!1,ctrlKey:!1,shiftKey:!1,button:0}),Lr=Object.freeze({__proto__:null,composed:!0}),vr=/(?:^|[\s,])noreferrer(?=[\s,=]|$)\s*(?:=[\s=]*([^\s,=]*))?(?![\s\S]*[\s,]noreferrer(?:[\s,=]|$))/i,Ar=/^(|yes|true|[+-]?0*[1-9].*)$/i,qt=/<(?:(!--)|([!?]|\/(?![a-z]))|(\/?)([a-z][^\t\n\f\r />]*))/gi,Yt=/--!?>/g,Gt=/>/g,P=/([\t\n\f\r /]*)(?:(>)|([^\t\n\f\r />][^\t\n\f\r />=]*)[\t\n\f\r ]*(?:=[\t\n\f\r ]*(?:"([^"]*)"?|'([^']*)'?|([^\t\n\f\r >]*)))?)/y,Xt=/<\/([a-z]+)[\t\n\f\r />]/gi,at=/<(\/?)script[\t\n\f\r />]|<!--|-->/gi,pt=/&#(?:x([0-9a-f]+)|([0-9]+));?/gi,Z=/<template[\t\n\f\r />]/gi,ut=/[=][\t\n\f\r ]*["']?/g,dn={__proto__:null,iframe:!0,noembed:!0,noframes:!0,plaintext:!0,script:!0,style:!0,textarea:!0,title:!0,xmp:!0},Pr={__proto__:null,math:!0,select:!0,svg:!0},Fr="shopify-exit-interstitial";function yn(y){let d=window;if(d.top!==d)return;let m=document,T=d.navigation,N=location.origin,b=URL,ft=a(b.prototype,"href"),hn=a(b.prototype,"origin"),mn=a(b.prototype,"protocol"),gn=a(b.prototype,"hostname"),En=J(b.prototype,"search"),Vt=FormData,Jt=i(FormData.prototype.forEach),_n=URLSearchParams,F=typeof DataTransfer=="function"?DataTransfer:void 0,wn=F&&a(DataTransfer.prototype,"items"),Tn=F&&a(DataTransfer.prototype,"files"),Rn=F&&i(DataTransferItemList.prototype.add),Sn=F&&J(HTMLInputElement.prototype,"files"),Nn=i(URLSearchParams.prototype.toString),bn=i(URLSearchParams.prototype.append),Qt=i(Event.prototype.preventDefault),Zt=i(Event.prototype.stopImmediatePropagation),dt=i(Event.prototype.composedPath),te=a(Event.prototype,"type"),ee=a(Event.prototype,"target"),ne=typeof SubmitEvent=="function"?a(SubmitEvent.prototype,"submitter"):void 0,xn=typeof File=="function"?a(File.prototype,"name"):void 0,oe=a(HTMLButtonElement.prototype,"form"),re=a(HTMLInputElement.prototype,"form"),On=a(Event.prototype,"cancelable"),yt=a(Event.prototype,"defaultPrevented"),kn=a(Event.prototype,"cancelBubble"),Cn=a(MouseEvent.prototype,"button"),In=a(MouseEvent.prototype,"metaKey"),Mn=a(MouseEvent.prototype,"ctrlKey"),Dn=a(MouseEvent.prototype,"shiftKey"),Ln=T&&a(NavigateEvent.prototype,"destination"),vn=T&&a(NavigationDestination.prototype,"url"),se=T&&a(NavigateEvent.prototype,"navigationType"),An=T&&a(NavigateEvent.prototype,"formData"),ce=T&&"sourceElement"in NavigateEvent.prototype?a(NavigateEvent.prototype,"sourceElement"):void 0,w=i(Element.prototype.getAttribute),Pn=i(Element.prototype.getAttributeNS),x=i(Element.prototype.setAttribute),Fn=i(Element.prototype.remove),ht=i(Node.prototype.appendChild),mt=a(Element.prototype,"localName"),K=a(Element.prototype,"namespaceURI"),Hn=i(Document.prototype.querySelector),Un=i(Document.prototype.querySelectorAll),Wn=a(NodeList.prototype,"length"),$n=i(NodeList.prototype.item),tt=a(Node.prototype,"baseURI"),Kn=a(Document.prototype,"URL"),jn=a(Document.prototype,"documentElement"),et=a(Node.prototype,"isConnected"),le=a(Node.prototype,"ownerDocument"),M=a(Node.prototype,"parentNode"),ie=i(Node.prototype.getRootNode),Bn=a(ShadowRoot.prototype,"host"),zn=a(Element.prototype,"assignedSlot"),qn=a(Text.prototype,"assignedSlot"),Yn=a(HTMLInputElement.prototype,"type"),Gn=a(HTMLButtonElement.prototype,"type"),Xn=i(Element.prototype.querySelector),Vn=i(Element.prototype.matches),Jn=a(Event.prototype,"bubbles"),Qn=a(Event.prototype,"composed"),Zn=i(EventTarget.prototype.dispatchEvent),j=i(Document.prototype.createElement),ae=i(HTMLElement.prototype.click),pe=i(HTMLFormElement.prototype.submit),to=J(HTMLTextAreaElement.prototype,"value"),eo=i(Element.prototype.closest),ue=typeof HTMLDialogElement=="function"&&typeof HTMLDialogElement.prototype.close=="function"?i(HTMLDialogElement.prototype.close):void 0,fe=i(d.open),no=i(location.assign),oo=i(location.replace),ro=encodeURIComponent,so=i(String.prototype.startsWith),_=i(RegExp.prototype.exec),de=i(String.prototype.charCodeAt),H=i(String.prototype.slice),D=i(String.prototype.toLowerCase),co=String.fromCharCode,ye=Number.parseInt,he=i(d.setTimeout),U=i(EventTarget.prototype.addEventListener),gt=i(EventTarget.prototype.removeEventListener),nt=i(d.addEventListener),lo=Object.defineProperties,me=Reflect.defineProperty,O=Reflect.apply,Et=(t,e)=>me(t,t.length,{__proto__:null,value:e,writable:!0,enumerable:!0,configurable:!0}),_t=t=>{let e=[],n=[HTMLElement.prototype,SVGElement.prototype,Document.prototype,d];for(let o=0;o<n.length;o+=1)try{e[e.length]={get:a(n[o],t),set:J(n[o],t)}}catch{}return e},io={click:_t("onclick"),auxclick:_t("onauxclick"),submit:_t("onsubmit")},B=WeakMap,wt=WeakSet,z=i(WeakMap.prototype.get),Tt=i(WeakMap.prototype.set),ge=i(WeakMap.prototype.delete),Rt=i(WeakSet.prototype.add),ot=i(WeakSet.prototype.has),ao=ln(y.site),St=un(navigator.userAgent),Ee=ft(new b(y.exitPath,N)),po=`${Ee}?`,L=(t,e)=>{try{let n=new b(t,e);return{href:ft(n),origin:hn(n),protocol:mn(n),hostname:gn(n)}}catch{return}},uo=(t,e,n)=>{let o=n?"&noreferrer=1":"";return`${Ee}?q=${ro(t.href)}&trigger=${e}${o}`},rt=()=>{let t=Un(m,'meta[name="referrer" i][content]'),e=!1;for(let n=0;n<Wn(t);n+=1)e=pn(w($n(t,n),"content"),e);return e},q=(t,e,{target:n,noReferrer:o,replaces:r})=>{let s=uo(t,e,o);if(n){fe(d,s,n,"noopener");return}(r?oo:no)(location,s)},k=t=>an(t,N,ao),st=0,Nt,bt=!1,xt=t=>{if(st>0){Nt=t;return}t()},fo=t=>{if(st-=1,t&&(bt=!0),st>0)return;let e=bt?void 0:Nt;Nt=void 0,bt=!1,e&&e()},yo=t=>t!==void 0&&so(t.href,po),R=t=>{try{return mt(t)}catch{return}},_e=t=>Bt(w(t,"rel"),w(t,"referrerpolicy"),rt()),ho=t=>{let e=ce?ce(t):null,n=e===null?void 0:R(e);return n==="a"||n==="area"?_e(e):rt()},mo=t=>{let e=L(vn(Ln(t)));if(yo(e)){Zt(t);return}if(!On(t)||se(t)==="traverse"||!k(e)||An(t)!==null)return;Qt(t);let n={target:"",noReferrer:ho(t),replaces:se(t)==="replace"};xt(()=>q(e,"navigate",n))},we=t=>{let e=w(t,"href");return e===null&&K(t)===Mr?Pn(t,Dr,"href"):e},go=t=>{let e=dt(t);for(let n=0;n<e.length;n+=1){let o=e[n],r=R(o);if(r==="a"||r==="area"){let s=we(o);if(s!==null)return{node:o,href:s}}}},Te=()=>{let t=Hn(m,"base[target]");return t?w(t,"target"):""},Re=t=>w(t,"target")??Te(),Se=t=>{try{return{metaKey:In(t),ctrlKey:Mn(t),shiftKey:Dn(t),button:Cn(t)}}catch{return}},Ne=new wt,Eo=t=>{let e=!1,n=()=>{e=!0},o=()=>e||ot(Ne,t);return lo(t,{__proto__:null,preventDefault:{__proto__:null,configurable:!0,value:n},defaultPrevented:{__proto__:null,configurable:!0,get:o},returnValue:{__proto__:null,configurable:!0,get:()=>!o(),set:r=>{r||n()}}}),o},_o={click:new B,auxclick:new B,submit:new B},wo=(t,e)=>{let n=io[t],o=_o[t],r=[],s=c=>{for(let p=0;p<r.length;p+=1)if(r[p]===c)return!0;return!1},l=(c,p,h)=>{let g=i(h);function A(E){let S=g(this,E);return S===!1&&typeof E=="object"&&E!==null&&Rt(Ne,E),S}return{target:c,accessor:p,handler:h,wrapper:A,inFlight:0}},u=()=>{for(let c=0;c<e.length;c+=1)for(let p=0;p<n.length;p+=1){let h;try{h=n[p].get(e[c])}catch{continue}if(typeof h=="function"){let g=z(o,e[c]);(!g||g.wrapper!==h)&&(g=l(e[c],n[p],h),n[p].set(e[c],g.wrapper),Tt(o,e[c],g)),s(g)||(g.inFlight+=1,Et(r,g))}break}};return u(),{wrap:u,unwrap:()=>{for(let c=0;c<r.length;c+=1){let p=r[c];p.inFlight-=1,!(p.inFlight>0)&&(z(o,p.target)===p&&ge(o,p.target),p.accessor.get(p.target)===p.wrapper&&p.accessor.set(p.target,p.handler))}}}},Y={__proto__:null,go:()=>!1},To=(t,e)=>w(t,"download")!==null&&(e.origin===N||e.protocol==="blob:"||e.protocol==="data:"),Ro=(t,e,n)=>{let o=Q(Re(t),n),r=[];for(let l=0;l<zt.length;l+=1){let u=w(t,zt[l]);u!==null&&Et(r,[zt[l],u])}let s=To(t,e);return{__proto__:null,go:()=>{let l=j(m,"a");x(l,"href",e.href),x(l,"target",o||"_self");for(let u=0;u<r.length;u+=1)x(l,r[u][0],r[u][1]);return ae(l),o===""&&!s}}},be=t=>{let e=we(t);return e===null?void 0:L(e,tt(m))},xe=(t,e,n)=>{let o=be(t);if(!o)return Y;if(!k(o))return Ro(t,o,n);let r={target:St?"":Q(Re(t),n),noReferrer:_e(t),replaces:!1};return{__proto__:null,here:r.target==="",go:()=>(q(o,e,r),r.target==="")}},So=(t,e,n)=>({__proto__:null,plan:()=>xe(t,e,n)}),Oe=(t,e,n,o)=>{st+=1;let r=dt(t),s=r.length-1,l=wo(e,r),u,f,c=h=>{h===t&&u&&!u()&&(f=n.plan())};o&&(o.plan=()=>{f||c(t)});let p=h=>{h===t&&(l.wrap(),kn(t)&&c(h))};for(let h=0;h<s;h+=1)U(r[h],e,p,!0),U(r[h],e,p,!1);yt(t)||(Qt(t),u=Eo(t)),U(r[s],e,c,!1),he(d,()=>{let h=!1;try{l.unwrap();for(let g=0;g<s;g+=1)gt(r[g],e,p,!0),gt(r[g],e,p,!1);gt(r[s],e,c,!1),u&&!u()&&(f||(f=n.plan()),h=f.go())}finally{fo(h)}},0)},Ot=new B,No=(t,e)=>{let n=dt(t);for(let o=0;o<n.length;o+=1){let r=n[o],s=R(r);if(s==="button"||s==="input"){let l={__proto__:null,details:e,plan:void 0};Tt(Ot,r,l),he(d,()=>{ge(Ot,r),l.plan?.()},0);return}}},kt=(t,e)=>{if(e&&yt(t))return;let n=te(t),o=Se(t);if(!o||n==="auxclick"&&o.button!==1)return;!e&&n==="click"&&No(t,o);let r=go(t);!r||!k(L(r.href,tt(m)))||Oe(t,n,So(r.node,n,o))},G=(t,e,n,o)=>(e?w(e,n):null)??w(t,o),ke=(t,e)=>D(G(t,e,"formmethod","method")??""),bo=(t,e,n)=>Q(G(t,e,"formtarget","target")??Te(),n),Ce=(t,e)=>{let n=G(t,e,"formaction","action");return n?L(n,tt(m)):L(Kn(m))},Ct=(t,e)=>{let n=ke(t,e);if(n==="post"||n==="dialog")return;let o=Ce(t,e);return o&&(o.protocol==="https:"||o.protocol==="http:")?o:void 0},Ie=(t,e)=>{if((e&&(R(e)==="button"?oe:re)(e))===t)try{return new Vt(t,e)}catch{}return new Vt(t)},It=t=>{let e="",n=0;for(let o=0;o<t.length;o+=1){let r=de(t,o);(r===13||r===10)&&(e+=`${H(t,n,o)}\r
+`,r===13&&de(t,o+1)===10&&(o+=1),n=o+1)}return n===0?t:e+H(t,n)},xo=t=>{try{return It(xn(t))}catch{return""}},Oo=(t,e,n)=>{let o;try{o=Ie(t,e)}catch{return}try{let r=new b(n.href),s=new _n;return Jt(o,(l,u)=>{bn(s,It(u),typeof l=="string"?It(l):xo(l))}),En(r,`?${Nn(s)}`),L(ft(r))??n}catch{return n}},ko=(t,e)=>{let n=[],o=!0;try{Jt(Ie(t,e),(r,s)=>{typeof r!="string"&&!F&&(o=!1),Et(n,[s,r])})}catch{return}return o?n:void 0},Co=(t,e)=>{let n;if(typeof e!="string"){n=j(m,"input");let o=new F;Rn(wn(o),e),x(n,"type","file"),Sn(n,Tn(o))}else e!=="UTF-8"&&D(t)==="_charset_"?(n=j(m,"textarea"),to(n,e)):(n=j(m,"input"),x(n,"type","hidden"),x(n,"value",e));return x(n,"name",t),n},Mt=null,Io=(t,e)=>{let n=j(m,"form");for(let o=0;o<t.length;o+=2)t[o+1]!==null&&x(n,t[o],t[o+1]);for(let o=0;o<e.length;o+=1)ht(n,Co(e[o][0],e[o][1]));Mt=n;try{ht(jn(m),n),pe(n)}finally{Mt=null,Fn(n)}},Mo=t=>{if(!(!t||R(t)==="input"&&D(w(t,"type")??"")==="image"))return w(t,"value")??void 0},Do=t=>{ee(t)===Mt&&Zt(t)},Me=(t,e,n)=>{if(!et(t))return Y;if(ke(t,e)==="dialog"){let c=ue&&eo(t,"dialog"),p=Mo(e);return{__proto__:null,go:()=>(c&&ue(c,p),!1)}}let r=Ct(t,e),s=bo(t,e,n);if(k(r)){let c={target:St?"":s,noReferrer:Bt(w(t,"rel"),null,rt()),replaces:!1},p=Oo(t,e,r);return p&&et(t)?{__proto__:null,here:c.target==="",go:()=>(q(p,"submit",c),c.target==="")}:Y}let l=Ce(t,e);if(!l)return Y;let u=["action",l.href,"method",G(t,e,"formmethod","method"),"enctype",G(t,e,"formenctype","enctype"),"target",s||"_self","accept-charset",w(t,"accept-charset"),"rel",w(t,"rel")],f=ko(t,e);return f&&et(t)?{__proto__:null,go:()=>(Io(u,f),s==="")}:Y},Lo=(t,e,n)=>({__proto__:null,plan:()=>Me(t,e,n)}),vo=t=>{if(!t.isTrusted)return;let e=ee(t);if(R(e)!=="form")return;let n=ne?ne(t):null;if(!k(Ct(e,n)))return;let o=n?z(Ot,n):void 0;Oe(t,"submit",Lo(e,n,o?.details??it),o)},Dt=t=>{try{return Bn(t)}catch{return null}},Ao=t=>{try{return zn(t)}catch{try{return qn(t)}catch{return null}}},Po=(t,e,n)=>{let o=Ao(t);if(o)return o;let r=M(t);return r===null&&(n||t!==e)?Dt(t):r},Lt=t=>{try{return R(t)!=="fieldset"&&Vn(t,":disabled")}catch{return!1}},Fo=t=>{try{let e=R(t);if(e==="summary"){let o=M(t);return R(o)==="details"&&Xn(o,":scope > summary")===t}if(e==="button"){let o=Gn(t);return(o==="submit"||o==="reset")&&oe(t)!==null&&!Lt(t)}let n=e==="input"?Yn(t):"";return n==="submit"||n==="image"||n==="reset"?re(t)!==null&&!Lt(t):n==="checkbox"||n==="radio"||n==="file"||n==="color"}catch{return!1}},Ho=(t,e,n)=>{let o,r;try{o=le(t),r=ie(t)}catch{return}if(!(o!==m||(n?ie(t,Lr):r)===m))for(let s=t;s!==null;){let l=R(s);if(l==="a"||l==="area")return l==="a"||et(s)?s:void 0;if(!e||Fo(s))return;s=Po(s,r,n)}},De=t=>{t.here?xt(t.go):t.go()},Le=(t,e,n,o)=>{let r=Ho(t,e,n);return!r||!k(be(r))?!1:(De(xe(r,"click",o)),!0)},Uo=t=>{try{return te(t)}catch{return}};HTMLElement.prototype.click={click(){(Lt(this)||!Le(this,!0,!0,it))&&ae(this)}}.click,EventTarget.prototype.dispatchEvent={dispatchEvent(t){if(Uo(t)==="click"&&!yt(t)){let e=Se(t);if(e&&Le(this,Jn(t),Qn(t),e))return!0}return Zn(this,t)}}.dispatchEvent,HTMLFormElement.prototype.submit={submit(){let t=R(this)==="form"&&le(this)===m&&k(Ct(this,null))?Me(this,null,it):void 0;if(t){De(t);return}pe(this)}}.submit;let Wo=t=>{let e=_(vr,t);return e!==null&&_(Ar,e[1]??"")!==null};y.windowOpen==="enforce"&&(d.open={open(t,e,n){let o=t===void 0?"":`${t}`,r=e===void 0?"_blank":`${e}`,s=n===void 0?"":`${n}`,l=L(o,tt(m));if(!k(l))return fe(d,o,r,s);let u={target:St?"":Q(r||"_blank",it),noReferrer:Wo(s)||rt(),replaces:!1};return u.target===""?xt(()=>q(l,"navigate",u)):q(l,"navigate",u),null}}.open);let $o=i(Element.prototype.attachShadow),Ko=a(ShadowRoot.prototype,"mode"),X=(t,e)=>{let n=Object.getOwnPropertyDescriptor(t,e);return n?.get?i(n.get):void 0},vt=X(ShadowRoot.prototype,"clonable"),ve=X(ShadowRoot.prototype,"delegatesFocus"),Ae=X(ShadowRoot.prototype,"serializable"),Pe=X(ShadowRoot.prototype,"slotAssignment"),Fe=X(ShadowRoot.prototype,"customElementRegistry"),jo=d.customElements,Bo=Boolean,He=t=>kt(t,!0),zo=Node.prototype.cloneNode,qo=Document.prototype.importNode,Ue=HTMLElement.prototype.attachInternals,W=a(Node.prototype,"firstChild"),Yo=a(Node.prototype,"lastChild"),ct=a(Node.prototype,"nextSibling"),Go=i(Node.prototype.contains),We=a(Node.prototype,"nodeName"),Xo=a(Element.prototype,"shadowRoot"),$e=a(HTMLTemplateElement.prototype,"content"),Vo=i(Element.prototype.matches),At=t=>{try{return Xo(t)}catch{return null}},Ke=t=>R(t)==="template"&&K(t)===fn,Jo=t=>{try{return!Vo(t,":defined")}catch{return!1}},Qo=t=>{let e={__proto__:null,mode:"closed",clonable:!0};if(ve&&(e.delegatesFocus=ve(t)),Ae&&(e.serializable=Ae(t)),Pe&&(e.slotAssignment=Pe(t)),Fe){let n=Fe(t);n!==jo&&(e.customElementRegistry=n)}return e},Pt=new B,je=new wt,Ft=!1,v,Ht=new wt,Be=(t,e)=>{let n=e,o=!1;if(vt&&e!==null&&(typeof e=="object"||typeof e=="function")){let s=`${e.mode}`,l=Bo(e.clonable);o=l&&s==="closed",n={__proto__:e,mode:s,clonable:l&&!o}}let r=$o(t,n);return Ko(r)==="closed"&&(U(r,"click",He,!0),U(r,"auxclick",He,!0)),o&&(Tt(Pt,t,r),Rt(je,r),Ft=!0),r},ze=(t,e,n)=>{let o;try{o=Be(e,Qo(t))}catch{return}for(let r=W(t);r;r=ct(r))ht(o,n(r))},qe=(t,e,n,o=W(t))=>{for(let r=o,s=W(e);r&&s;)n(r,s),r=ct(r),s=ct(s)},Zo=(t,e,n)=>{let o={__proto__:null},r=0;for(let l=t,u=M(l)||Dt(l);u;l=u,u=M(l)||Dt(l))o[r]=l,r+=1;let s=e;for(;s&&r>0;){r-=1;let l=o[r],u=M(l),f=null;u?n(s,u,(c,p)=>{p===l&&(f=c)}):f=At(s),s=f}return s},Ye=t=>{if(!v||!Jo(t)||ot(Ht,t))return;let e=Zo(t,v.source,v.pairs),n=e&&z(Pt,e);n&&R(t)===mt(e)&&K(t)===K(e)&&(Rt(Ht,t),ze(n,t,v.cloneChild))},tr={attachShadow(t){return Ye(this),Be(this,t)}}.attachShadow;if(Element.prototype.attachShadow=tr,Ue&&(HTMLElement.prototype.attachInternals={attachInternals(...t){return Ye(this),O(Ue,this,t)}}.attachInternals),vt){let{configurable:t,enumerable:e}=Object.getOwnPropertyDescriptor(ShadowRoot.prototype,"clonable");me(ShadowRoot.prototype,"clonable",{__proto__:null,configurable:t,enumerable:e,get:Object.getOwnPropertyDescriptor({get clonable(){return ot(je,this)||vt(this)}},"clonable").get})}let er=(t,e,n,o,r)=>{let s={__proto__:null},l=0,u=(f,c)=>{s[l]=f,s[l+1]=c,l+=2};for(r?u(t,e):o(t,e,u);l>0;){l-=2;let f=s[l],c=s[l+1];if(We(f)===We(c)){let p=z(Pt,f);p&&!ot(Ht,c)&&ze(p,c,n),o(f,c,u),Ke(f)&&Ke(c)&&u($e(f),$e(c));let h=At(f),g=At(c);h&&g&&u(h,g)}}},Ut=(t,e,n,o,r,s=qe,l=!0)=>{if(!Ft)return O(t,e,n);let u=v;v={__proto__:null,source:o,cloneChild:r,pairs:s};let f;try{f=O(t,e,n)}finally{v=u}return er(o,f,r,s,l),f},Wt={cloneNode(...t){return Ut(zo,this,t,this,e=>O(Wt,e,[!0]))}}.cloneNode;Node.prototype.cloneNode=Wt;let Ge={importNode(...t){return Ut(qo,this,t,t[0],e=>O(Ge,this,[e,!0]))}}.importNode;Document.prototype.importNode=Ge;let nr=a(Range.prototype,"startContainer"),or=a(Range.prototype,"startOffset"),rr=a(Range.prototype,"endContainer"),sr=a(Range.prototype,"commonAncestorContainer"),cr=Range.prototype.cloneContents,lr=Range.prototype.extractContents,Xe=(t,e)=>{if(t===e||!Go(t,e))return null;let n=e;for(;M(n)!==t;)n=M(n);return n},ir=(t,e)=>{let n=W(t);for(let o=e;n&&o>0;o-=1)n=ct(n);return n},Ve=(t,e,n,o)=>{if(!Ft)return O(t,e,n);let r=nr(e),s=or(e),l=rr(e),u=(f,c,p)=>{let h=Xe(f,r),g=Xe(f,l);if(o&&(h||g||f===r||f===l)){let A=W(c),E=Yo(c);h&&A&&p(h,A),g&&E&&p(g,E);return}qe(f,c,p,f===r?ir(f,s):h??W(f))};return Ut(t,e,n,sr(e),f=>O(Wt,f,[!0]),u,!1)};Range.prototype.cloneContents={cloneContents(...t){return Ve(cr,this,t,!1)}}.cloneContents,Range.prototype.extractContents={extractContents(...t){return Ve(lr,this,t,!0)}}.extractContents;let ar=typeof TrustedHTML=="function"?i(TrustedHTML.prototype.toString):void 0,pr=d.trustedTypes,ur=typeof TrustedTypePolicyFactory=="function"?i(TrustedTypePolicyFactory.prototype.createPolicy):void 0,fr=typeof TrustedTypePolicy=="function"?i(TrustedTypePolicy.prototype.createHTML):void 0,V,$t,dr=t=>{if(V===void 0)try{V=ur(pr,Fr,{__proto__:null,createHTML:e=>{if(e!==$t)throw new TypeError("The exit interstitial policy makes only the markup that the guard opened.");return e}})}catch{V=null}if(V){$t=t;try{return fr(V,t)}catch{return}finally{$t=void 0}}},Je=(t,e)=>Pr[t]===!0||e&&t==="noscript",yr=t=>{let e="",n=0;pt.lastIndex=0;for(let o=_(pt,t);o;o=_(pt,t)){let r=o[1]?ye(o[1],16):ye(o[2],10);e+=`${H(t,n,o.index)}${r<128?co(r):"\uFFFD"}`,n=pt.lastIndex}return D(e+H(t,n))==="closed"},hr=(t,e,n)=>{if(n==="script"){let o=0;at.lastIndex=e;for(let r=_(at,t);r;r=_(at,t))if(r[1]==="/"){if(o<2)return r.index;o=1}else r[1]===""?o=o===1?2:o:r[0]==="-->"?o=0:(o=o||1,at.lastIndex=r.index+2)}else if(n!=="plaintext"){Xt.lastIndex=e;for(let o=_(Xt,t);o;o=_(Xt,t))if(D(o[1])===n)return o.index}return-1},mr=(t,e,n)=>{let o=!0,r;try{r=ar(t)}catch{o=!1,r=`${t}`}let s={__proto__:null},l=!1,u=(E,S)=>{let $=!S;P.lastIndex=E;for(let C=_(P,r);C;C=_(P,r)){if(C[2])return P.lastIndex;if(!$&&D(C[3])==="shadowrootmode"){$=!0;let jt=C[4]??C[5]??C[6];if(jt!==void 0&&yr(jt)){let tn=r[P.lastIndex-1],en=C[6]===void 0&&(tn==='"'||tn==="'")?P.lastIndex-1:P.lastIndex;s[en-jt.length]=en,l=!0}}}return-1},f=Je(e,n)?0:-1,c=f===0||dn[e]?-1:0,p;for(;c>=0;){p&&(c=hr(r,c,p),p=void 0),qt.lastIndex=c;let E=c<0?null:_(qt,r);if(!E)break;if(c=qt.lastIndex,E[1])r[c]===">"?c+=1:r[c]==="-"&&r[c+1]===">"?c+=2:(Yt.lastIndex=c,c=_(Yt,r)?Yt.lastIndex:-1);else if(E[2])Gt.lastIndex=c,c=_(Gt,r)?Gt.lastIndex:-1;else{let S=D(E[4]),$=E[3]==="";if(c=u(c,$&&S==="template"),$&&Je(S,n)){f=c;break}p=$&&dn[S]?S:void 0}}if(f>=0){Z.lastIndex=f;for(let E=_(Z,r);E;E=_(Z,r))u(Z.lastIndex-1,!0),Z.lastIndex=E.index+1}if(!l)return o?t:r;let h="",g=0;for(ut.lastIndex=0;_(ut,r);){let E=s[ut.lastIndex];E!==void 0&&(h+=`${H(r,g,ut.lastIndex)}open`,g=E)}let A=h+H(r,g);return o?dr(A)??t:A},gr=t=>{try{return K(t)===fn?mt(t):"svg"}catch{return}},Er=[[Element.prototype,"setHTMLUnsafe",!0],[ShadowRoot.prototype,"setHTMLUnsafe",!0],[Document,"parseHTMLUnsafe",!1],[Element.prototype,"setHTML",!0],[ShadowRoot.prototype,"setHTML",!0],[Document,"parseHTML",!1]];for(let[t,e,n]of Er){let o=t[e];typeof o=="function"&&(t[e]={[e](...r){return r.length>0&&(r[0]=mr(r[0],gr(this),n)),O(o,this,r)}}[e])}let Kt=()=>{T&&U(T,"navigate",mo,!0),nt(d,"click",kt,!0),nt(d,"auxclick",kt,!0),nt(d,"submit",vo,!0),nt(d,"formdata",Do,!0)};Kt();let lt=Reflect.apply,_r=Document.prototype.open,Qe=Document.prototype.write,wr=Document.prototype.writeln,Tr=d.trustedTypes?.emptyHTML??"",Rr=m.implementation.createDocument(null,null,null),Sr=a(DOMException.prototype,"name"),Nr=t=>{try{return Sr(t)==="InvalidStateError"}catch{return!1}},Ze=(t,e,n)=>{try{lt(e,Rr,n)}catch(o){if(!Nr(o))throw o}try{lt(Qe,t,[Tr])}finally{Kt()}return lt(e,t,n)},br={open(...t){try{return lt(_r,this,t)}finally{Kt()}},write(...t){return Ze(this,Qe,t)},writeln(...t){return Ze(this,wr,t)}};for(let t of["open","write","writeln"])Object.defineProperty(Document.prototype,t,{...Object.getOwnPropertyDescriptor(Document.prototype,t),value:br[t]})}yn({"site":"savemybrain.in","exitPath":"\/url"});})();
+//# sourceURL=exit-interstitial.js
+</script>
+
+    <meta name="google-site-verification" content="gwn1E4ohyQH86JChwehpPEa6t-wpWOYTjtgtMOnSG-g" />
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"></noscript><link rel="canonical" href="https://savemybrain.in/products/focus-student">
+<link rel="icon" type="image/png" href="//savemybrain.in/cdn/shop/files/Updated_New_Logo_File_Save_My_Brain-removebg-preview_1.png?crop=center&height=32&v=1779819065&width=32"><link rel="preconnect" href="https://fonts.shopifycdn.com" crossorigin><title>
+      focus. student pack | save my brain.
+</title>
+
+    
+      <meta name="description" content="BacoMind® brahmi 300 mg, L-theanine 80 mg + natural caffeine 40 mg and B vitamins (B6, B9, B12): calm, clear focus in one daily capsule. 100% veg.">
+    
+
+    
+
+<meta property="og:site_name" content="save my brain.">
+<meta property="og:url" content="https://savemybrain.in/products/focus-student">
+<meta property="og:title" content="focus. student pack | save my brain.">
+<meta property="og:type" content="product">
+<meta property="og:description" content="BacoMind® brahmi 300 mg, L-theanine 80 mg + natural caffeine 40 mg and B vitamins (B6, B9, B12): calm, clear focus in one daily capsule. 100% veg."><meta property="og:image" content="https://savemybrain.in/cdn/shop/files/UntitledDesign_9.png?v=1794487136">
+  <meta property="og:image:secure_url" content="https://savemybrain.in/cdn/shop/files/UntitledDesign_9.png?v=1794487136">
+  <meta property="og:image:width" content="1080">
+  <meta property="og:image:height" content="1080"><meta property="og:price:amount" content="749.00">
+  <meta property="og:price:currency" content="INR"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="focus. student pack | save my brain.">
+<meta name="twitter:description" content="BacoMind® brahmi 300 mg, L-theanine 80 mg + natural caffeine 40 mg and B vitamins (B6, B9, B12): calm, clear focus in one daily capsule. 100% veg.">
+
+    
+
+    <script src="//savemybrain.in/cdn/shop/t/21/assets/constants.js?v=132983761750457495441796155640" defer="defer"></script>
+    <script src="//savemybrain.in/cdn/shop/t/21/assets/pubsub.js?v=25310214064522200911796155640" defer="defer"></script>
+    <script src="//savemybrain.in/cdn/shop/t/21/assets/global.js?v=7301445359237545521796155640" defer="defer"></script>
+    <script src="//savemybrain.in/cdn/shop/t/21/assets/details-disclosure.js?v=13653116266235556501796155640" defer="defer"></script>
+    <script src="//savemybrain.in/cdn/shop/t/21/assets/details-modal.js?v=25581673532751508451796155640" defer="defer"></script>
+    <script src="//savemybrain.in/cdn/shop/t/21/assets/search-form.js?v=133129549252120666541796155640" defer="defer"></script><script src="//savemybrain.in/cdn/shop/t/21/assets/animations.js?v=88693664871331136111796155640" defer="defer"></script><script>window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.start');</script><meta name="robots" content="noindex,nofollow">
+<meta name="google-site-verification" content="gwn1E4ohyQH86JChwehpPEa6t-wpWOYTjtgtMOnSG-g">
+<meta id="shopify-digital-wallet" name="shopify-digital-wallet" content="/81530421465/digital_wallets/dialog">
+<link rel="ucp" href="/.well-known/ucp" version="2026-08-25"><link rel="buy" href="/buy/51871958008025:1?ucp/version=2026-08-25&amp;context/language=en&amp;context/address_country=IN" payment=""><link rel="alternate" type="application/json+oembed" href="https://savemybrain.in/products/focus-student.oembed">
+<script async="async" src="/checkouts/internal/preloads.js?locale=en-IN"></script>
+<script id="shopify-features" type="application/json">{"accessToken":"6943c2d4e0a754035b29520cd818e75a","betas":["rich-media-storefront-analytics"],"domain":"savemybrain.in","predictiveSearch":true,"shopId":81530421465,"locale":"en"}</script>
+<script>var Shopify = Shopify || {};
+Shopify.shop = "zc7dys-y5.myshopify.com";
+Shopify.locale = "en";
+Shopify.currency = {"active":"INR","rate":"1.0"};
+Shopify.country = "IN";
+Shopify.theme = {"name":"SEO update 3 (publish this)","id":169634005209,"schema_name":"Craft","schema_version":"15.4.1","theme_store_id":1368,"role":"main"};
+Shopify.theme.handle = "null";
+Shopify.theme.style = {"id":null,"handle":null};
+Shopify.cdnHost = "savemybrain.in/cdn";
+Shopify.routes = Shopify.routes || {};
+Shopify.routes.root = "/";
+Shopify.shopJsCdnBaseUrl = "https://cdn.shopify.com/shopifycloud/shop-js";
+Shopify.SignInWithShop = Shopify.SignInWithShop || {};
+Shopify.SignInWithShop.User = Shopify.SignInWithShop.User || {};
+Shopify.SignInWithShop.User.recognized = false;</script>
+<script type="module">!function(o){(o.Shopify=o.Shopify||{}).modules=!0}(window);</script>
+<script>!function(o){function n(){var o=[];function n(){o.push(Array.prototype.slice.apply(arguments))}return n.q=o,n}var t=o.Shopify=o.Shopify||{};t.loadFeatures=n(),t.autoloadFeatures=n()}(window);</script>
+<script>
+  window.Shopify = window.Shopify || {};
+  window.Shopify.SignInWithShop = window.Shopify.SignInWithShop || {};
+  window.Shopify.SignInWithShop.assetMetrics = { sampleRate: 0.25 };
+  window.Shopify.SignInWithShop.eligible = true;
+</script>
+<script id="shop-js-analytics" type="application/json">{"pageType":"product"}</script>
+<script defer="defer" async type="module" src="https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js"></script>
+<script type="module">
+  await import("https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js");
+
+  window.Shopify.SignInWithShop?.initShopCartSync?.({"fedCMEnabled":true,"windoidEnabled":true,"backendHost":"c2F2ZW15YnJhaW4uaW4="});
+
+</script>
+<script>
+  window.Shopify = window.Shopify || {};
+  if (!window.Shopify.featureAssets) window.Shopify.featureAssets = {};
+  window.Shopify.featureAssets['shop-js'] = {"avatar":["modules/v2/loader.avatar.en.esm.js"],"checkout-modal":["modules/v2/loader.checkout-modal.en.esm.js"],"init-customer-accounts-sign-up":["modules/v2/loader.init-customer-accounts-sign-up.en.esm.js"],"init-customer-accounts":["modules/v2/loader.init-customer-accounts.en.esm.js"],"init-fed-cm":["modules/v2/loader.init-fed-cm.en.esm.js"],"init-shop-cart-sync":["modules/v2/loader.init-shop-cart-sync.en.esm.js"],"init-shop-email-lookup-coordinator":["modules/v2/loader.init-shop-email-lookup-coordinator.en.esm.js"],"init-shop-user-recognition":["modules/v2/loader.init-shop-user-recognition.en.esm.js"],"init-windoid":["modules/v2/loader.init-windoid.en.esm.js"],"lead-capture":["modules/v2/loader.lead-capture.en.esm.js"],"listener":["modules/v2/loader.listener.en.esm.js"],"pay-button":["modules/v2/loader.pay-button.en.esm.js"],"payment-terms":["modules/v2/loader.payment-terms.en.esm.js"],"shop-button":["modules/v2/loader.shop-button.en.esm.js"],"shop-cart-sync":["modules/v2/loader.shop-cart-sync.en.esm.js"],"shop-cash-offers":["modules/v2/loader.shop-cash-offers.en.esm.js"],"shop-follow-button":["modules/v2/loader.shop-follow-button.en.esm.js"],"shop-login-button":["modules/v2/loader.shop-login-button.en.esm.js"],"shop-login":["modules/v2/loader.shop-login.en.esm.js"],"shop-toast-manager":["modules/v2/loader.shop-toast-manager.en.esm.js"],"shop-user-recognition":["modules/v2/loader.shop-user-recognition.en.esm.js"]};
+</script>
+<script id="__st">var __st={"a":81530421465,"offset":19800,"reqid":"953dd458-191d-4489-8c8a-8f051ec7d483-1796183805","pageurl":"savemybrain.in\/products\/focus-student","u":"cfe282a10be0","p":"product","rtyp":"product","rid":10458669711577};</script>
+<script>window.ShopifyPaypalV4VisibilityTracking = true;</script>
+<script id="captcha-bootstrap">!function(){'use strict';const t='contact',e='account',n='new_comment',o=[[t,t],['blogs',n],['comments',n],[t,'customer']],c=[[e,'customer_login'],[e,'guest_login'],[e,'recover_customer_password'],[e,'create_customer']],r=t=>t.map((([t,e])=>`form[action*='/${t}']:not([data-nocaptcha='true']) input[name='form_type'][value='${e}']`)).join(','),a=t=>()=>t?[...document.querySelectorAll(t)].map((t=>t.form)):[];function s(){const t=[...o],e=r(t);return a(e)}const i='password',u='form_key',d=['recaptcha-v3-token','g-recaptcha-response','h-captcha-response',i],f=()=>{try{return window.sessionStorage}catch{return}},m='__shopify_v',_=t=>t.elements[u];function p(t,e,n=!1){try{const o=window.sessionStorage,c=JSON.parse(o.getItem(e)),{data:r}=function(t){const{data:e,action:n}=t;return t[m]||n?{data:e,action:n}:{data:t,action:n}}(c);for(const[e,n]of Object.entries(r))t.elements[e]&&(t.elements[e].value=n);n&&o.removeItem(e)}catch(o){console.error('form repopulation failed',{error:o})}}const l='form_type',E='cptcha';function T(t){t.dataset[E]=!0}const w=window,h=w.document,L='Shopify',v='ce_forms',y='captcha';let A=!1;((t,e)=>{const n=(g='f06e6c50-85a8-45c8-87d0-21a2b65856fe',I='https://cdn.shopify.com/shopifycloud/storefront-forms-hcaptcha/ce_storefront_forms_captcha_hcaptcha.v1.5.3.iife.js',D={infoText:'Protected by hCaptcha',privacyText:'Privacy',termsText:'Terms'},(t,e,n)=>{const o=w[L][v],c=o.bindForm;if(c)return c(t,g,e,D).then(n);var r;o.q.push([[t,g,e,D],n]),r=I,A||(h.body.append(Object.assign(h.createElement('script'),{id:'captcha-provider',async:!0,src:r})),A=!0)});var g,I,D;w[L]=w[L]||{},w[L][v]=w[L][v]||{},w[L][v].q=[],w[L][y]=w[L][y]||{},w[L][y].protect=function(t,e){n(t,void 0,e),T(t)},Object.freeze(w[L][y]),function(t,e,n,w,h,L){const[v,y,A,g]=function(t,e,n){const i=e?o:[],u=t?c:[],d=[...i,...u],f=r(d),m=r(i),_=r(d.filter((([t,e])=>n.includes(e))));return[a(f),a(m),a(_),s()]}(w,h,L),I=t=>{const e=t.target;return e instanceof HTMLFormElement?e:e&&e.form},D=t=>v().includes(t);t.addEventListener('submit',(t=>{const e=I(t);if(!e)return;const n=D(e)&&!e.dataset.hcaptchaBound&&!e.dataset.recaptchaBound,o=_(e),c=g().includes(e)&&(!o||!o.value);(n||c)&&t.preventDefault(),c&&!n&&(function(t){try{if(!f())return;!function(t){const e=f();if(!e)return;const n=_(t);if(!n)return;const o=n.value;o&&e.removeItem(o)}(t);const e=Array.from(Array(32),(()=>Math.random().toString(36)[2])).join('');!function(t,e){_(t)||t.append(Object.assign(document.createElement('input'),{type:'hidden',name:u})),t.elements[u].value=e}(t,e),function(t,e){const n=f();if(!n)return;const o=[...t.querySelectorAll(`input[type='${i}']`)].map((({name:t})=>t)),c=[...d,...o],r={};for(const[a,s]of new FormData(t).entries())c.includes(a)||(r[a]=s);n.setItem(e,JSON.stringify({[m]:1,action:t.action,data:r}))}(t,e)}catch(e){console.error('failed to persist form',e)}}(e),e.submit())}));const S=(t,e)=>{t&&!t.dataset[E]&&(n(t,e.some((e=>e===t))),T(t))};for(const o of['focusin','change'])t.addEventListener(o,(t=>{const e=I(t);D(e)&&S(e,y())}));const B=e.get('form_key'),M=e.get(l),P=B&&M;t.addEventListener('DOMContentLoaded',(()=>{const t=y();if(P)for(const e of t)e.elements[l].value===M&&p(e,B);[...new Set([...A(),...v().filter((t=>'true'===t.dataset.shopifyCaptcha))])].forEach((e=>S(e,t)))}))}(h,new URLSearchParams(w.location.search),n,t,e,['guest_login'])})(!0,!1)}();</script>
+<script integrity="sha256-FYHzja/5XSmzkjz6zHj7s4rACJGFuVoYZdumgoO2Ecs=" data-source-attribution="shopify.loadfeatures" defer="defer" src="//savemybrain.in/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js" crossorigin="anonymous"></script>
+<script>(function () {var userAgent = navigator.userAgent;var platform = navigator.platform;var maxTouchPoints = navigator.maxTouchPoints || 0;var isIOS = /iPad|iPhone|iPod/.test(platform) || (platform === 'MacIntel' && maxTouchPoints > 1);var isMacSafari = platform.indexOf('Mac') === 0 && /Safari/.test(userAgent) && !/Chrome|Chromium|CriOS|FxiOS|Edg|OPR|Android/.test(userAgent);var isAppleSafari = isIOS || isMacSafari;if (isAppleSafari) {fetch('/sf_private_access_tokens' + location.search).catch(function () {});}function browserMajorVersion(pattern) {var match = userAgent.match(pattern);return match ? parseInt(match[1], 10) : null;}function shouldLoadAutosizesPolyfill() {if (!window.PerformanceObserver?.supportedEntryTypes?.includes('paint')) {return false;}var chromeVersion = browserMajorVersion(/Chrome\/(\d+)/);if (chromeVersion !== null) {return chromeVersion < 126;}var firefoxVersion = browserMajorVersion(/Firefox\/(\d+)/);if (firefoxVersion !== null) {return firefoxVersion < 150;}var safariVersion = isAppleSafari ? browserMajorVersion(/Version\/(\d+).*Safari\//) : null;if (safariVersion !== null) {return safariVersion < 27;}return true;}if (shouldLoadAutosizesPolyfill()) {var autosizesScript = document.createElement('script');autosizesScript.async = true;autosizesScript.crossOrigin = 'anonymous';autosizesScript.src = "//savemybrain.in/cdn/shopifycloud/storefront/assets/storefront/autosizes-84416378.js";(document.head || document.documentElement).appendChild(autosizesScript);}window.ShopifyAnalytics = window.ShopifyAnalytics || {};window.ShopifyAnalytics.performance = window.ShopifyAnalytics.performance || {};(function () {var LONG_FRAME_THRESHOLD = 50;var longAnimationFrames = [];var activeRafId = null;function collectLongFrames() {var previousTime = null;function rafMonitor(now) {if (activeRafId === null) {return;}var delta = now - previousTime;if (delta > LONG_FRAME_THRESHOLD) {longAnimationFrames.push({startTime: previousTime,endTime: now,});}previousTime = now;activeRafId = requestAnimationFrame(rafMonitor);}previousTime = performance.now();activeRafId = requestAnimationFrame(rafMonitor);}if (!window.PerformanceObserver?.supportedEntryTypes?.includes('long-animation-frame')) {collectLongFrames();var timeoutId = setTimeout(function () {cancelAnimationFrame(activeRafId);}, 10000);window.ShopifyAnalytics.performance.getLongAnimationFrames = function (stopCollection) {if (stopCollection === undefined) {stopCollection = false;}if (stopCollection) {clearTimeout(timeoutId);cancelAnimationFrame(activeRafId);}return longAnimationFrames;};}})();})();</script><script id="shopify-origin-trials" async="async" integrity="sha256-hfGAxKJ6MFnGQCYgUfqgtJBsk7WSUo2LPuoHgEkokSg=" src="//cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js" crossorigin="anonymous" onload="window.__shopifyOriginTrialsDone = true" onerror="window.__shopifyOriginTrialsDone = true"></script>
+<script>window.Shopify=window.Shopify||{};window.Shopify.webmcp={pageVariant:true};</script>
+<script>(()=>{var d="shopify:webmcp_adapter_loaded",n=Symbol.for("shopify.webmcp_adapter_loading");function s(c,a,{win:r=window,doc:o=document}={}){function p(){try{return r.localStorage.getItem(d)==="true"}catch{return!1}}function l(){try{r.localStorage.setItem(d,"true")}catch{}}function u(){return typeof(o.modelContext||r.navigator?.modelContext)?.registerTool=="function"}function f(){if(r[n]||!u())return;let t=o.head||o.getElementsByTagName("head")[0];if(!t)return;let e=o.createElement("script");e.type="module",e.crossOrigin="anonymous",a&&(e.integrity=a),e.src=c,e.addEventListener("load",l,{once:!0}),e.addEventListener("error",()=>{r[n]=!1},{once:!0}),t.appendChild(e),r[n]=!0}function _(t){let e=o.getElementById("shopify-origin-trials");if(!e||r.__shopifyOriginTrialsDone){t();return}e.addEventListener("load",t,{once:!0}),e.addEventListener("error",t,{once:!0})}function i(){_(()=>r.setTimeout(f,0))}function m(){o.addEventListener("DOMContentLoaded",i,{once:!0})}p()?i():m()}s("\/\/savemybrain.in\/cdn\/shopifycloud\/storefront\/assets\/storefront\/webmcp-f2c7e115.js","sha256-yxTnz8MXPs9PsqZUgco5NBrdINJtbRzOHPFz1IUHz+w=");})();
+</script>
+<script data-source-attribution="shopify.dynamic_checkout.dynamic.init">var Shopify=Shopify||{};Shopify.PaymentButton=Shopify.PaymentButton||{isStorefrontPortableWallets:!0,init:function(){window.Shopify.PaymentButton.init=function(){};var t=document.createElement("script");t.src="https://savemybrain.in/cdn/shopifycloud/portable-wallets/latest/portable-wallets.en.js",t.type="module",document.head.appendChild(t)}};
+</script>
+<script data-source-attribution="shopify.dynamic_checkout.buyer_consent">
+  function portableWalletsFindBuyerConsent(e){if(!e)return[document.getElementById("shopify-buyer-consent"),document.getElementById("shopify-subscription-policy-button")];let t=e.parentNode?.firstElementChild;for(;t&&"shopify-buyer-consent"!==t.id;)t=t.nextElementSibling;return[t,t?.querySelector("#shopify-subscription-policy-button")]}function portableWalletsOpenPolicy(e){let t=(e.target.closest?.("#shopify-subscription-policy-button")?.closest("#shopify-buyer-consent:not(.hidden)"))?.parentNode?.firstElementChild;for(;t&&!t.portableWalletsPolicyCallback;)t=t.nextElementSibling;t?.portableWalletsPolicyCallback(e)}function portableWalletsSetPolicyCallback(e,t){t?.isConnected&&e&&(t.portableWalletsPolicyCallback=e,(e=t.getRootNode()).removeEventListener("click",e.portableWalletsPolicyListener,!0),e.portableWalletsPolicyListener=portableWalletsOpenPolicy,e.addEventListener("click",portableWalletsOpenPolicy,!0))}function portableWalletsHideBuyerConsent(e,t){var[l,o]=portableWalletsFindBuyerConsent(t);portableWalletsSetPolicyCallback(e,t),l&&o&&(l.classList.add("hidden"),l.setAttribute("aria-hidden","true"),o.removeEventListener("click",e))}function portableWalletsShowBuyerConsent(e,t){var[l,o]=portableWalletsFindBuyerConsent(t);portableWalletsSetPolicyCallback(e,t),l&&o&&(l.classList.remove("hidden"),l.removeAttribute("aria-hidden"),t||o.addEventListener("click",e))}window.Shopify?.PaymentButton&&(window.Shopify.PaymentButton.hideBuyerConsent=portableWalletsHideBuyerConsent,window.Shopify.PaymentButton.showBuyerConsent=portableWalletsShowBuyerConsent);
+</script>
+<script data-source-attribution="shopify.dynamic_checkout.cart.bootstrap">document.addEventListener("DOMContentLoaded",(function(){function t(){return document.querySelector("shopify-accelerated-checkout-cart, shopify-accelerated-checkout")}if(t())Shopify.PaymentButton.init();else{new MutationObserver((function(e,n){t()&&(Shopify.PaymentButton.init(),n.disconnect())})).observe(document.body,{childList:!0,subtree:!0})}}));
+</script>
+
+<script id="shopify-cfh-end">window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.end');</script>
+
+
+    <style data-shopify>
+      @font-face {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("//savemybrain.in/cdn/fonts/inter/inter_n4.b2a3f24c19b4de56e8871f609e73ca7f6d2e2bb9.woff2") format("woff2"),
+       url("//savemybrain.in/cdn/fonts/inter/inter_n4.af8052d517e0c9ffac7b814872cecc27ae1fa132.woff") format("woff");
+}
+
+      @font-face {
+  font-family: Inter;
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("//savemybrain.in/cdn/fonts/inter/inter_n7.02711e6b374660cfc7915d1afc1c204e633421e4.woff2") format("woff2"),
+       url("//savemybrain.in/cdn/fonts/inter/inter_n7.6dab87426f6b8813070abd79972ceaf2f8d3b012.woff") format("woff");
+}
+
+      @font-face {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src: url("//savemybrain.in/cdn/fonts/inter/inter_i4.feae1981dda792ab80d117249d9c7e0f1017e5b3.woff2") format("woff2"),
+       url("//savemybrain.in/cdn/fonts/inter/inter_i4.62773b7113d5e5f02c71486623cf828884c85c6e.woff") format("woff");
+}
+
+      @font-face {
+  font-family: Inter;
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+  src: url("//savemybrain.in/cdn/fonts/inter/inter_i7.b377bcd4cc0f160622a22d638ae7e2cd9b86ea4c.woff2") format("woff2"),
+       url("//savemybrain.in/cdn/fonts/inter/inter_i7.7c69a6a34e3bb44fcf6f975857e13b9a9b25beb4.woff") format("woff");
+}
+
+      @font-face {
+  font-family: "IBM Plex Serif";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("//savemybrain.in/cdn/fonts/ibm_plex_serif/ibmplexserif_n4.996b4d6a93d158e4d0e49b9b7b0bc88c0f8138db.woff2") format("woff2"),
+       url("//savemybrain.in/cdn/fonts/ibm_plex_serif/ibmplexserif_n4.aa659bf4985389fa762140592e791d06f8f1258c.woff") format("woff");
+}
+
+
+      
+        :root,
+        .color-scheme-1 {
+          --color-background: 240,238,233;
+        
+          --gradient-background: #f0eee9;
+        
+
+        
+
+        --color-foreground: 51,51,51;
+        --color-background-contrast: 188,179,157;
+        --color-shadow: 37,37,37;
+        --color-button: 3,45,33;
+        --color-button-text: 240,238,233;
+        --color-secondary-button: 240,238,233;
+        --color-secondary-button-text: 3,45,33;
+        --color-link: 3,45,33;
+        --color-badge-foreground: 51,51,51;
+        --color-badge-background: 240,238,233;
+        --color-badge-border: 51,51,51;
+        --payment-terms-background-color: rgb(240 238 233);
+      }
+      
+        
+        .color-scheme-2 {
+          --color-background: 37,30,76;
+        
+          --gradient-background: #251e4c;
+        
+
+        
+
+        --color-foreground: 253,248,246;
+        --color-background-contrast: 46,37,94;
+        --color-shadow: 37,37,37;
+        --color-button: 202,222,254;
+        --color-button-text: 37,30,76;
+        --color-secondary-button: 37,30,76;
+        --color-secondary-button-text: 202,222,254;
+        --color-link: 202,222,254;
+        --color-badge-foreground: 253,248,246;
+        --color-badge-background: 37,30,76;
+        --color-badge-border: 253,248,246;
+        --payment-terms-background-color: rgb(37 30 76);
+      }
+      
+        
+        .color-scheme-3 {
+          --color-background: 202,222,254;
+        
+          --gradient-background: #cadefe;
+        
+
+        
+
+        --color-foreground: 37,30,76;
+        --color-background-contrast: 77,144,252;
+        --color-shadow: 37,37,37;
+        --color-button: 37,30,76;
+        --color-button-text: 253,248,246;
+        --color-secondary-button: 202,222,254;
+        --color-secondary-button-text: 37,30,76;
+        --color-link: 37,30,76;
+        --color-badge-foreground: 37,30,76;
+        --color-badge-background: 202,222,254;
+        --color-badge-border: 37,30,76;
+        --payment-terms-background-color: rgb(202 222 254);
+      }
+      
+        
+        .color-scheme-82efa57f-2bab-42b8-b408-6d200a3b718a {
+          --color-background: 240,238,233;
+        
+          --gradient-background: linear-gradient(46deg, rgba(52, 133, 236, 1) 13%, rgba(170, 248, 219, 1) 86%);
+        
+
+        
+
+        --color-foreground: 51,51,51;
+        --color-background-contrast: 188,179,157;
+        --color-shadow: 202,222,254;
+        --color-button: 37,30,76;
+        --color-button-text: 240,238,233;
+        --color-secondary-button: 240,238,233;
+        --color-secondary-button-text: 37,30,76;
+        --color-link: 37,30,76;
+        --color-badge-foreground: 51,51,51;
+        --color-badge-background: 240,238,233;
+        --color-badge-border: 51,51,51;
+        --payment-terms-background-color: rgb(240 238 233);
+      }
+      
+
+      body, .color-scheme-1, .color-scheme-2, .color-scheme-3, .color-scheme-82efa57f-2bab-42b8-b408-6d200a3b718a {
+        color: rgba(var(--color-foreground), 0.75);
+        background-color: rgb(var(--color-background));
+      }
+
+      :root {
+        /* ---- Save My Brain palette 2.0 (Bramhi / Focus SKU) ---- */
+        /* Universal source of truth: change these four values on a future SKU */
+        /* drop and every custom section/liquid block that references them updates at once. */
+        --smb-color-base: #F0EEE9;      /* Cloud Dance — dominant neutral, base everywhere */
+        --smb-color-brand: #032D21;     /* Focus SKU green — this drop's accent hue */
+        --smb-color-accent: #E4FE56;    /* Neon — on-site attention accent only, use sparingly */
+        --smb-color-text: #333333;      /* Charcoal — all text, site-wide */
+        --smb-font-serif: 'IBM Plex Serif', Georgia, serif;
+        --smb-font-sans: 'Public Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+        --font-body-family: Inter, sans-serif;
+        --font-body-style: normal;
+        --font-body-weight: 400;
+        --font-body-weight-bold: 700;
+
+        --font-heading-family: "IBM Plex Serif", serif;
+        --font-heading-style: normal;
+        --font-heading-weight: 400;
+
+        --font-body-scale: 1.2;
+        --font-heading-scale: 1.0833333333333333;
+
+        --media-padding: px;
+        --media-border-opacity: 0.1;
+        --media-border-width: 0px;
+        --media-radius: 6px;
+        --media-shadow-opacity: 0.0;
+        --media-shadow-horizontal-offset: 0px;
+        --media-shadow-vertical-offset: 4px;
+        --media-shadow-blur-radius: 5px;
+        --media-shadow-visible: 0;
+
+        --page-width: 120rem;
+        --page-width-margin: 0rem;
+
+        --product-card-image-padding: 0.0rem;
+        --product-card-corner-radius: 0.6rem;
+        --product-card-text-alignment: left;
+        --product-card-border-width: 0.1rem;
+        --product-card-border-opacity: 0.1;
+        --product-card-shadow-opacity: 0.0;
+        --product-card-shadow-visible: 0;
+        --product-card-shadow-horizontal-offset: 0.0rem;
+        --product-card-shadow-vertical-offset: 0.4rem;
+        --product-card-shadow-blur-radius: 0.5rem;
+
+        --collection-card-image-padding: 0.0rem;
+        --collection-card-corner-radius: 0.6rem;
+        --collection-card-text-alignment: left;
+        --collection-card-border-width: 0.1rem;
+        --collection-card-border-opacity: 0.1;
+        --collection-card-shadow-opacity: 0.0;
+        --collection-card-shadow-visible: 0;
+        --collection-card-shadow-horizontal-offset: 0.0rem;
+        --collection-card-shadow-vertical-offset: 0.4rem;
+        --collection-card-shadow-blur-radius: 0.5rem;
+
+        --blog-card-image-padding: 0.0rem;
+        --blog-card-corner-radius: 0.6rem;
+        --blog-card-text-alignment: left;
+        --blog-card-border-width: 0.1rem;
+        --blog-card-border-opacity: 0.1;
+        --blog-card-shadow-opacity: 0.0;
+        --blog-card-shadow-visible: 0;
+        --blog-card-shadow-horizontal-offset: 0.0rem;
+        --blog-card-shadow-vertical-offset: 0.4rem;
+        --blog-card-shadow-blur-radius: 0.5rem;
+
+        --badge-corner-radius: 0.6rem;
+
+        --popup-border-width: 1px;
+        --popup-border-opacity: 0.5;
+        --popup-corner-radius: 6px;
+        --popup-shadow-opacity: 0.0;
+        --popup-shadow-horizontal-offset: 0px;
+        --popup-shadow-vertical-offset: 4px;
+        --popup-shadow-blur-radius: 5px;
+
+        --drawer-border-width: 1px;
+        --drawer-border-opacity: 0.1;
+        --drawer-shadow-opacity: 0.0;
+        --drawer-shadow-horizontal-offset: 0px;
+        --drawer-shadow-vertical-offset: 4px;
+        --drawer-shadow-blur-radius: 5px;
+
+        --spacing-sections-desktop: 0px;
+        --spacing-sections-mobile: 0px;
+
+        --grid-desktop-vertical-spacing: 20px;
+        --grid-desktop-horizontal-spacing: 20px;
+        --grid-mobile-vertical-spacing: 10px;
+        --grid-mobile-horizontal-spacing: 10px;
+
+        --text-boxes-border-opacity: 0.1;
+        --text-boxes-border-width: 0px;
+        --text-boxes-radius: 6px;
+        --text-boxes-shadow-opacity: 0.0;
+        --text-boxes-shadow-visible: 0;
+        --text-boxes-shadow-horizontal-offset: 0px;
+        --text-boxes-shadow-vertical-offset: 4px;
+        --text-boxes-shadow-blur-radius: 5px;
+
+        --buttons-radius: 6px;
+        --buttons-radius-outset: 7px;
+        --buttons-border-width: 1px;
+        --buttons-border-opacity: 1.0;
+        --buttons-shadow-opacity: 0.0;
+        --buttons-shadow-visible: 0;
+        --buttons-shadow-horizontal-offset: 0px;
+        --buttons-shadow-vertical-offset: 4px;
+        --buttons-shadow-blur-radius: 5px;
+        --buttons-border-offset: 0.3px;
+
+        --inputs-radius: 6px;
+        --inputs-border-width: 1px;
+        --inputs-border-opacity: 0.55;
+        --inputs-shadow-opacity: 0.0;
+        --inputs-shadow-horizontal-offset: 0px;
+        --inputs-margin-offset: 0px;
+        --inputs-shadow-vertical-offset: 4px;
+        --inputs-shadow-blur-radius: 5px;
+        --inputs-radius-outset: 7px;
+
+        --variant-pills-radius: 40px;
+        --variant-pills-border-width: 1px;
+        --variant-pills-border-opacity: 0.55;
+        --variant-pills-shadow-opacity: 0.0;
+        --variant-pills-shadow-horizontal-offset: 0px;
+        --variant-pills-shadow-vertical-offset: 4px;
+        --variant-pills-shadow-blur-radius: 5px;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: inherit;
+      }
+
+      html {
+        box-sizing: border-box;
+        font-size: calc(var(--font-body-scale) * 62.5%);
+        height: 100%;
+      }
+
+      body {
+        display: grid;
+        grid-template-rows: auto auto 1fr auto;
+        grid-template-columns: 100%;
+        min-height: 100%;
+        margin: 0;
+        font-size: 1.7rem;
+        letter-spacing: 0.06rem;
+        line-height: calc(1 + 0.9 / var(--font-body-scale));
+        font-family: var(--font-body-family);
+        font-style: var(--font-body-style);
+        font-weight: var(--font-body-weight);
+      }
+
+      @media screen and (min-width: 750px) {
+        body {
+          font-size: 1.8rem;
+        }
+      }
+
+      /* ---- Save My Brain typography: apply the brand webfonts loaded above ---- */
+      body {
+        font-family: var(--smb-font-sans), var(--font-body-family);
+      }
+
+      h1, h2, h3, h4, h5, h6,
+      .h0, .h1, .h2, .h3, .h4, .h5, .h6 {
+        font-family: var(--smb-font-serif), var(--font-heading-family);
+      }
+    </style>
+
+    <link href="//savemybrain.in/cdn/shop/t/21/assets/base.css?v=126066821638858500481796155640" rel="stylesheet" type="text/css" media="all" />
+    <link rel="stylesheet" href="//savemybrain.in/cdn/shop/t/21/assets/component-cart-items.css?v=13033300910818915211796155640" media="print" onload="this.media='all'">
+      <link rel="preload" as="font" href="//savemybrain.in/cdn/fonts/ibm_plex_serif/ibmplexserif_n4.996b4d6a93d158e4d0e49b9b7b0bc88c0f8138db.woff2" type="font/woff2" crossorigin>
+      
+<link
+        rel="stylesheet"
+        href="//savemybrain.in/cdn/shop/t/21/assets/component-predictive-search.css?v=118923337488134913561796155640"
+        media="print"
+        onload="this.media='all'"
+      ><script>
+      if (Shopify.designMode) {
+        document.documentElement.classList.add('shopify-design-mode');
+      }
+    </script>
+
+    <style>
+  /* Global mobile padding fix */
+  @media (max-width: 767px) {
+        #smb-rotating {
+          font-size: clamp(1.3rem, 5vw, 1.8rem) !important;
+          white-space: normal !important;
+          text-align: center !important;
+        }
+      }
+
+      /* Make glow blobs visible — boost opacity and reduce blur globally */
+      /* NOTE: these attribute selectors only tune opacity/blur on elements that already carry
+         the hex values below in an inline style="radial-gradient(...)" attribute. The colors
+         themselves are set inline wherever the blob elements live (a hero/decorative section,
+         not this file) — that section's inline styles must be updated to these same green
+         tones for the color swap to actually take effect. Share that section and I'll update it. */
+      [style*="radial-gradient(circle,#CFEBD9"] {
+        opacity: 0.75 !important;
+        filter: blur(20px) !important;
+      }
+      [style*="radial-gradient(circle,#A9D9B8"] {
+        opacity: 0.6 !important;
+        filter: blur(20px) !important;
+      }
+      [style*="radial-gradient(circle, rgba(207,235,217"] {
+        opacity: 0.9 !important;
+        filter: blur(30px) !important;
+      }
+      [style*="radial-gradient(circle, rgba(169,217,184"] {
+        opacity: 0.6 !important;
+        filter: blur(30px) !important;
+      }
+
+      /* Smooth scrolling */
+      html { scroll-behavior: smooth; }
+
+    </style><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://savemybrain.in/#organization",
+      "name": "save my brain.",
+      "alternateName": ["Save My Brain", "savemybrain"],
+      "legalName": "Anitya Mind Private Limited",
+      "url": "https://savemybrain.in",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://savemybrain.in/cdn/shop/files/save_my_brain.png",
+        "width": 1134,
+        "height": 1134
+      },
+      "description": "An Indian brain-health brand making doctor-led daily nootropics and tools for focus, clarity and calm energy.",
+      "foundingDate": "2026",
+      "founder": { "@type": "Person", "@id": "https://savemybrain.in/pages/about-us#annie-jain", "name": "Dr. Annie Jain" },
+      "areaServed": "IN",
+      "taxID": "27ABFCA3583P1Z2",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "WeWork Zenia, 4th Floor, Hiranandani Circle, Hiranandani Business Park",
+        "addressLocality": "Thane",
+        "addressRegion": "Maharashtra",
+        "postalCode": "400607",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+91-98238-32205",
+        "email": "supportsavemybrain@gmail.com",
+        "areaServed": "IN",
+        "availableLanguage": "en"
+      },
+      "sameAs": [
+        "https://www.instagram.com/savingmybrain/",
+        "https://www.youtube.com/@DoctorSaveMyBrain",
+        "https://x.com/SaveMyBrain4you",
+        "https://www.linkedin.com/company/savemybrain/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://savemybrain.in/#website",
+      "name": "save my brain.",
+      "alternateName": "Save My Brain",
+      "url": "https://savemybrain.in",
+      "inLanguage": "en-IN",
+      "publisher": { "@id": "https://savemybrain.in/#organization" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https:\/\/savemybrain.in\/products\/focus-student#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://savemybrain.in/" },{ "@type": "ListItem", "position": 2, "name": "focus. student pack", "item": "https:\/\/savemybrain.in\/products\/focus-student" }]
+    }]
+}
+</script>
+
+<style>.smb-lzon .smbf.smbf-lz{background-image:none!important}</style>
+    <script>
+      document.documentElement.classList.add('smb-lzon');
+      document.addEventListener('DOMContentLoaded', function () {
+        var els = document.querySelectorAll('.smbf-lz');
+        if (!els.length) return;
+        function show(el) { el.classList.remove('smbf-lz'); }
+        if (!('IntersectionObserver' in window)) { els.forEach(show); return; }
+        var io = new IntersectionObserver(function (es) {
+          es.forEach(function (e) { if (e.isIntersecting) { show(e.target); io.unobserve(e.target); } });
+        }, { rootMargin: '1200px 0px' });
+        els.forEach(function (el) { io.observe(el); });
+      });
+    </script>
+    <!-- HubSpot tracking -->
+<script type="text/javascript" id="hs-script-loader" async defer src="https://js-na2.hs-scripts.com/245955588.js"></script>
+  <!-- BEGIN app block: shopify://apps/microsoft-clarity/blocks/clarity_js/31c3d126-8116-4b4a-8ba1-baeda7c4aeea -->
+<script type="text/javascript">
+  (function (c, l, a, r, i, t, y) {
+    c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+    t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i + "?ref=shopify";
+    y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+
+    c.Shopify.loadFeatures([{ name: "consent-tracking-api", version: "0.1" }], error => {
+      if (error) {
+        console.error("Error loading Shopify features:", error);
+        return;
+      }
+
+      c[a]('consentv2', {
+        ad_Storage: c.Shopify.customerPrivacy.marketingAllowed() ? "granted" : "denied",
+        analytics_Storage: c.Shopify.customerPrivacy.analyticsProcessingAllowed() ? "granted" : "denied",
+        source: 101,
+      });
+    });
+
+    l.addEventListener("visitorConsentCollected", function (e) {
+      c[a]('consentv2', {
+        ad_Storage: e.detail.marketingAllowed ? "granted" : "denied",
+        analytics_Storage: e.detail.analyticsAllowed ? "granted" : "denied",
+        source: 101,
+      });
+    });
+  })(window, document, "clarity", "script", "y9zjugiwni");
+</script>
+
+
+
+<!-- END app block --><script src="https://cdn.shopify.com/extensions/01a22c22-a943-7189-8718-304119a07dc8/appointo-114/assets/appointo_bundle.js" type="text/javascript" defer="defer"></script>
+<link href="https://monorail-edge.shopifysvc.com" rel="dns-prefetch">
+<script>
+  window.__TREKKIE_SHIM_QUEUE = window.__TREKKIE_SHIM_QUEUE || [];
+</script>
+<script>(function(){var wpmLoader=function(){"use strict";var e=/Googlebot|Storebot-Google|bingbot|Baiduspider|YandexBot|DuckDuckBot|Slurp|facebookexternalhit|Twitterbot|LinkedInBot|Applebot|AdsBot-Google|Mediapartners-Google|APIs-Google|PetalBot|SemrushBot|AhrefsBot|MJ12bot|DotBot|Acunetix|PerplexityBot|Perplexity-User/i,t=/bytedance/i;function i(){try{var e=document.cookie;if(!e||"string"!=typeof e)return;for(var t=0,i=e.split(";");t<i.length;t++){var n=i[t],r=n.indexOf("=");if(-1!==r){var o=n.slice(0,r).trim();if(o){var a=void 0;try{a=decodeURIComponent(o)}catch(e){a=o}if("_shopify_s"===a){var d=n.slice(r+1).trim();try{return decodeURIComponent(d)}catch(e){return d}}}}}return}catch(e){return}}function n(e){try{"undefined"!=typeof console&&"function"==typeof console.warn&&console.warn(e)}catch(e){}}function r(e,t){return"string"==typeof e&&e.length>0&&e.length<=t?e:void 0}function o(e){var t;switch(null==(t=null==e?void 0:e.navigation)?void 0:t.type){case 0:return"navigate";case 1:return"reload";case 2:return"back_forward";default:return}}function a(){var e,t,i;try{var n=null==(i=null==(t=null==(e=self.ShopifyAnalytics)?void 0:e.lib)?void 0:t.trekkie)?void 0:i.state;return"awaiting-consent"===n||"initialized"===n?n:void 0}catch(e){return}}return function(d,s,u,l){var c=arguments.length>4&&void 0!==arguments[4]?arguments[4]:{};try{var p=c.trekkieShim;!0!==p&&"true"!==p||null!=window.__TREKKIE_SHIM_QUEUE||(window.__TREKKIE_SHIM_QUEUE=[])}catch(e){}var f,v,h,y,g=(v=(f={modern:/Edge?\/(1{2}[4-9]|1[2-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Firefox\/(1{2}[4-9]|1[2-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Chrom(ium|e)\/(9{2}|\d{3,})\.\d+(\.\d+|)|(Maci|X1{2}).+ Version\/(15\.\d+|(1[6-9]|[2-9]\d|\d{3,})\.\d+)([,.]\d+|)( \(\w+\)|)( Mobile\/\w+|) Safari\/|Chrome.+OPR\/(9{2}|\d{3,})\.\d+\.\d+|(CPU[ +]OS|iPhone[ +]OS|CPU[ +]iPhone|CPU IPhone OS|CPU iPad OS)[ +]+(15[._]\d+|(1[6-9]|[2-9]\d|\d{3,})[._]\d+)([._]\d+|)|Android:?[ /-](14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})(\.\d+|)(\.\d+|)|Android.+Firefox\/(15\d|1[6-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+Chrom(ium|e)\/(14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|SamsungBrowser\/([2-9]\d|\d{3,})\.\d+/,legacy:/Edge?\/(1[6-9]|[2-9]\d|\d{3,})\.\d+(\.\d+|)|Firefox\/(5[4-9]|[6-9]\d|\d{3,})\.\d+(\.\d+|)|Chrom(ium|e)\/(5[1-9]|[6-9]\d|\d{3,})\.\d+(\.\d+|)([\d.]+$|.*Safari\/(?![\d.]+ Edge\/[\d.]+$))|(Maci|X1{2}).+ Version\/(10\.\d+|(1[1-9]|[2-9]\d|\d{3,})\.\d+)([,.]\d+|)( \(\w+\)|)( Mobile\/\w+|) Safari\/|Chrome.+OPR\/(3[89]|[4-9]\d|\d{3,})\.\d+\.\d+|(CPU[ +]OS|iPhone[ +]OS|CPU[ +]iPhone|CPU IPhone OS|CPU iPad OS)[ +]+(10[._]\d+|(1[1-9]|[2-9]\d|\d{3,})[._]\d+)([._]\d+|)|Android:?[ /-](14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})(\.\d+|)(\.\d+|)|Mobile Safari.+OPR\/([89]\d|\d{3,})\.\d+\.\d+|Android.+Firefox\/(15\d|1[6-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+Chrom(ium|e)\/(14[89]|1[5-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+(UC? ?Browser|UCWEB|U3)[ /]?(15\.([5-9]|\d{2,})|(1[6-9]|[2-9]\d|\d{3,})\.\d+)\.\d+|SamsungBrowser\/(5\.\d+|([6-9]|\d{2,})\.\d+)|Android.+MQ{2}Browser\/(14(\.(9|\d{2,})|)|(1[5-9]|[2-9]\d|\d{3,})(\.\d+|))(\.\d+|)|K[Aa][Ii]OS\/(3\.\d+|([4-9]|\d{2,})\.\d+)(\.\d+|)/}).modern,h=f.legacy,(y=navigator.userAgent).match(e)?"bot":y.match(v)?"modern":y.match(h)?"legacy":y.match(t)?"bot":"unknown"),m=function(e){var t,i,n=r(e,128);try{var a=window.performance,d=null==(t=null==a?void 0:a.getEntriesByType)?void 0:t.call(a,"navigation")[0];if(!d)return{requestId:n,navigationType:o(a)};var s="type"in d?r(d.type,64):void 0,u="serverTiming"in d&&Array.isArray(d.serverTiming)?d.serverTiming:[];return{requestId:null!=n?n:r(null==(i=u.find(function(e){return"requestID"===e.name}))?void 0:i.description,128),navigationType:s}}catch(e){return{requestId:n}}}(c.requestId),w=function(e){var t=e.version,r=e.browserTarget,o=e.surface,a=e.shopId,d=e.monorailEndpoint,s=window.location.href;return{emit:function(e){var u=e.status,l=e.errorMsg,c=e.failureReason,p=e.useKeepaliveFallback,f=void 0!==p&&p,v=e.navigationType,h=e.pagehidePersisted,y=e.requestId,g=e.trekkieState;if(d){var m,w;try{var b=(new Date).getTime();m=JSON.stringify({metadata:{event_sent_at_ms:b},events:[{schema_id:"web_pixels_manager_load/3.3",payload:{version:t,bundle_target:r,page_url:s,status:u,surface:o,error_msg:l,failure_reason:c,navigation_type:v,pagehide_persisted:h,request_id:y,trekkie_state:g,shop_id:a,visit_token:i()},metadata:{event_created_at_ms:b}}]})}catch(e){return}try{if("function"==typeof window.navigator.sendBeacon&&-1===(w=window.navigator.userAgent).indexOf("iPhone; CPU iPhone OS 12_")&&-1===w.indexOf("iPad; CPU OS 12_")&&-1===w.indexOf("iPod touch; CPU iPhone OS 12_")&&window.navigator.sendBeacon.bind(window.navigator)(d,m))return}catch(e){}if(f)try{"function"==typeof window.fetch&&window.fetch(d,{method:"POST",headers:{"Content-Type":"text/plain"},body:m,keepalive:!0}).catch(function(){})}catch(e){}else try{var _=new XMLHttpRequest;_.open("POST",d,!0),_.setRequestHeader("Content-Type","text/plain"),_.send(m)}catch(e){n("[Web Pixels Manager] Got an unhandled error while logging to Monorail.")}}else n("[Web Pixels Manager] No Monorail endpoint provided, skipping logging.")}}}({version:u,browserTarget:g,surface:d.surface,shopId:d.shopId,monorailEndpoint:d.monorailEndpoint});if(Boolean(null==(_=null==(b=window.Shopify)?void 0:b.analytics)?void 0:_.replayQueue))w.emit({status:"setup-skipped",errorMsg:"replay queue already initialized."});else{var b,_;w.emit({status:"setup-started"}),window.Shopify=window.Shopify||{};var S=window.Shopify;S.analytics=S.analytics||{};var P=S.analytics;P.replayQueue=[],P.publish=function(e,t,i){return P.replayQueue.push([e,t,i]),!0};try{self.performance.mark("wpm:start")}catch(e){}var k,C="modern"===g?"modern":"legacy",E=(null!=l?l:{modern:"",legacy:""})[C],I=[(k={baseUrl:s,hashVersion:u,buildTarget:C}).baseUrl,"/wpm","/b",k.hashVersion,"modern"===k.buildTarget?"m":"l",".js"].join(""),O=!1,T=!1;try{c.browserTarget=g,function(){O=!0;try{window.addEventListener("pagehide",M)}catch(e){O=!1}}(),R(function(){try{R(x)}catch(e){D(e)}}),w.emit({status:"loading",requestId:m.requestId,navigationType:m.navigationType,trekkieState:a()})}catch(e){D(e)}}function U(){var e;if(q(),!function(){var e,t;return Boolean(null==(t=null==(e=window.Shopify)?void 0:e.analytics)?void 0:t.initialized)}()){var t,i,n;try{if("function"!=typeof(null==(e=window.webPixelsManager)?void 0:e.init))return void A();if(!(null!==(n=i=t=window.webPixelsManager.init(d))&&"function"!=typeof n&&Object(n)===n&&"publish"in i&&"function"==typeof i.publish&&"publishCustomEvent"in i&&"function"==typeof i.publishCustomEvent&&"visitor"in i&&"function"==typeof i.visitor))return void A()}catch(e){return void A(e)}var r=window.Shopify.analytics;r.replayQueue.forEach(function(e){var i=e[0],n=e[1],r=e[2];t.publishCustomEvent(i,n,r)}),r.replayQueue=[],r.publish=t.publishCustomEvent,r.visitor=t.visitor,r.initialized=!0}}function A(e){B("manager_api_unavailable",void 0===e?void 0:Q(e))}function x(){B("script_load_failed","".concat(I," has failed to load"))}function B(e,t){T||(T=!0,q(),w.emit({status:"failed",errorMsg:t,failureReason:e,requestId:m.requestId,navigationType:m.navigationType,trekkieState:a()}))}function M(e){O&&(q(),w.emit({status:"pagehide-while-loading",useKeepaliveFallback:!0,pagehidePersisted:e.persisted,requestId:m.requestId,navigationType:m.navigationType,trekkieState:a()}))}function q(){O=!1;try{window.removeEventListener("pagehide",M)}catch(e){}}function R(e){var t;!function(e){var t=e.src,i=e.async,n=void 0===i||i,r=e.onload,o=e.onerror,a=e.sri,d=e.scriptDataAttributes,s=void 0===d?{}:d,u=document.createElement("script"),l=document.querySelector("head"),c=document.querySelector("body");if(u.async=n,u.src=t,a&&(u.integrity=a,u.crossOrigin="anonymous"),s)for(var p in s)if(Object.prototype.hasOwnProperty.call(s,p))try{u.dataset[p]=String(s[p])}catch(e){}if(r&&u.addEventListener("load",r),o&&u.addEventListener("error",o),l)l.appendChild(u);else{if(!c)throw new Error("Did not find a head or body element to append the script");c.appendChild(u)}}({src:I,async:!0,onload:U,onerror:e,sri:(t=E,"string"==typeof t&&/^sha384-[A-Za-z0-9+/=]+$/.test(t)?E:""),scriptDataAttributes:c})}function D(e){B("script_append_failed",Q(e))}function Q(e){return e instanceof Error?e.message:"Unknown error"}}}();wpmLoader({shopId: 81530421465,storefrontBaseUrl: "https://savemybrain.in",extensionsBaseUrl: "https://extensions.shopifycdn.com/cdn/shopifycloud/web-pixels-manager",monorailEndpoint: "https://savemybrain.in/.well-known/shopify/monorail/unstable/produce_batch",surface: "storefront-renderer",enabledBetaFlags: ["7b21cf0b","b13923a8","4c64608a","08197dfb","84489765"],webPixelsConfigList: [{"id":"2789441753","configuration":"{\"webPixelName\":\"Judge.me\"}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"8acc938b1a30dc7624e304493ca567d7","type":"APP","apiClientId":683015,"privacyPurposes":["ANALYTICS"],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_email","read_customer_name","read_customer_personal_data","read_customer_phone"],"dataSharingControls":["share_all_events"]},"dataSharingState":"unrestricted"},{"id":"2477392089","configuration":"{\"projectId\":\"y9zjugiwni\"}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"563e0053ed5256caadf8f5b3d1a9fcec","type":"APP","apiClientId":240074326017,"privacyPurposes":[],"capabilities":["advanced_dom_events"],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_personal_data"],"dataSharingControls":["share_all_events"]},"dataSharingState":"unrestricted"},{"id":"2475720921","configuration":"{\"config\":\"{\\\"google_tag_ids\\\":[\\\"G-8EDDS39D1S\\\",\\\"AW-18604087598\\\",\\\"GT-PJNQ8CVP\\\"],\\\"target_country\\\":\\\"ZZ\\\",\\\"gtag_events\\\":[{\\\"type\\\":\\\"search\\\",\\\"action_label\\\":[\\\"G-8EDDS39D1S\\\",\\\"AW-18604087598\\\/aD5BCMyPpcIdEK6yj6dF\\\"]},{\\\"type\\\":\\\"begin_checkout\\\",\\\"action_label\\\":[\\\"G-8EDDS39D1S\\\",\\\"AW-18604087598\\\/9_t1COamoMIdEK6yj6dF\\\"]},{\\\"type\\\":\\\"remove_from_cart\\\",\\\"action_label\\\":\\\"G-8EDDS39D1S\\\"},{\\\"type\\\":\\\"view_item\\\",\\\"action_label\\\":[\\\"G-8EDDS39D1S\\\",\\\"AW-18604087598\\\/sBeHCMmPpcIdEK6yj6dF\\\",\\\"MC-12ZPNW51S8\\\"]},{\\\"type\\\":\\\"purchase\\\",\\\"action_label\\\":[\\\"G-8EDDS39D1S\\\",\\\"AW-18604087598\\\/X6frCOOmoMIdEK6yj6dF\\\",\\\"MC-12ZPNW51S8\\\"]},{\\\"type\\\":\\\"add_shipping_info\\\",\\\"action_label\\\":\\\"G-8EDDS39D1S\\\"},{\\\"type\\\":\\\"page_view\\\",\\\"action_label\\\":[\\\"G-8EDDS39D1S\\\",\\\"AW-18604087598\\\/Pe1RCMaPpcIdEK6yj6dF\\\",\\\"MC-12ZPNW51S8\\\"]},{\\\"type\\\":\\\"view_item_list\\\",\\\"action_label\\\":\\\"G-8EDDS39D1S\\\"},{\\\"type\\\":\\\"add_payment_info\\\",\\\"action_label\\\":[\\\"G-8EDDS39D1S\\\",\\\"AW-18604087598\\\/ICw5CM-PpcIdEK6yj6dF\\\"]},{\\\"type\\\":\\\"add_to_cart\\\",\\\"action_label\\\":[\\\"G-8EDDS39D1S\\\",\\\"AW-18604087598\\\/lDhbCOmmoMIdEK6yj6dF\\\"]},{\\\"type\\\":\\\"view_cart\\\",\\\"action_label\\\":\\\"G-8EDDS39D1S\\\"}],\\\"enable_monitoring_mode\\\":false}\"}","eventPayloadVersion":"v1","runtimeContext":"OPEN","scriptVersion":"a3321ca85cf5aaf6b57585fcd8d67b3a","type":"APP","apiClientId":1780363,"privacyPurposes":[],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_address","read_customer_email","read_customer_name","read_customer_personal_data","read_customer_phone"],"dataSharingControls":["share_all_events"]},"dataSharingState":"optimized","enabledFlags":["9a3ed68a"]},{"id":"2434171097","configuration":"{\"pixel_id\":\"2198607840873033\",\"pixel_type\":\"facebook_pixel\"}","eventPayloadVersion":"v1","runtimeContext":"OPEN","scriptVersion":"40c1ba743dab9e5db86afcf6ffa06155","type":"APP","apiClientId":2329312,"privacyPurposes":["ANALYTICS","MARKETING","SALE_OF_DATA"],"dataSharingAdjustments":{"protectedCustomerApprovalScopes":["read_customer_address","read_customer_email","read_customer_name","read_customer_personal_data","read_customer_phone"],"dataSharingControls":["share_all_events"]},"dataSharingState":"optimized","enabledFlags":["9a3ed68a"]},{"id":"157057241","eventPayloadVersion":"1","runtimeContext":"LAX","scriptVersion":"2","type":"CUSTOM","privacyPurposes":["MARKETING","SALE_OF_DATA"],"name":"Save My Brain Waitlist Lead"},{"id":"shopify-app-pixel","configuration":"{}","eventPayloadVersion":"v1","runtimeContext":"STRICT","scriptVersion":"0540","apiClientId":"shopify-pixel","type":"APP","privacyPurposes":["ANALYTICS","MARKETING"]},{"id":"shopify-custom-pixel","eventPayloadVersion":"v1","runtimeContext":"LAX","scriptVersion":"0540","apiClientId":"shopify-pixel","type":"CUSTOM","privacyPurposes":["ANALYTICS","MARKETING"]}],isMerchantRequest: false,initData: {"shop":{"name":"save my brain.","paymentSettings":{"currencyCode":"INR"},"myshopifyDomain":"zc7dys-y5.myshopify.com","countryCode":"IN","storefrontUrl":"https:\/\/savemybrain.in"},"customer":null,"cart":null,"checkout":null,"productVariants":[{"price":{"amount":749.0,"currencyCode":"INR"},"product":{"title":"focus. student pack","vendor":"save my brain.","id":"10458669711577","untranslatedTitle":"focus. student pack","url":"\/products\/focus-student","type":""},"id":"51871958008025","image":{"src":"\/\/savemybrain.in\/cdn\/shop\/files\/UntitledDesign_9.png?v=1794487136"},"sku":"FOCUS-1M","title":"1 month","untranslatedTitle":"1 month"},{"price":{"amount":1398.0,"currencyCode":"INR"},"product":{"title":"focus. student pack","vendor":"save my brain.","id":"10458669711577","untranslatedTitle":"focus. student pack","url":"\/products\/focus-student","type":""},"id":"51871958040793","image":{"src":"\/\/savemybrain.in\/cdn\/shop\/files\/UntitledDesign_9.png?v=1794487136"},"sku":"FOCUS-2M","title":"2 months","untranslatedTitle":"2 months"},{"price":{"amount":1947.0,"currencyCode":"INR"},"product":{"title":"focus. student pack","vendor":"save my brain.","id":"10458669711577","untranslatedTitle":"focus. student pack","url":"\/products\/focus-student","type":""},"id":"51871958073561","image":{"src":"\/\/savemybrain.in\/cdn\/shop\/files\/UntitledDesign_9.png?v=1794487136"},"sku":"FOCUS-3M","title":"3 months","untranslatedTitle":"3 months"}],"products":[{"id":"10458669711577","handle":"focus-student","isCollective":null,"title":"focus. student pack","type":null,"untranslatedTitle":"focus. student pack","url":"\/products\/focus-student","vendor":"save my brain.","remoteShopId":null,"variants":[{"id":"51871958008025","image":{"src":"\/\/savemybrain.in\/cdn\/shop\/files\/UntitledDesign_9.png?v=1794487136"},"price":{"amount":749.0,"currencyCode":"INR"},"sku":"FOCUS-1M","title":"1 month","untranslatedTitle":"1 month"},{"id":"51871958040793","image":{"src":"\/\/savemybrain.in\/cdn\/shop\/files\/UntitledDesign_9.png?v=1794487136"},"price":{"amount":1398.0,"currencyCode":"INR"},"sku":"FOCUS-2M","title":"2 months","untranslatedTitle":"2 months"},{"id":"51871958073561","image":{"src":"\/\/savemybrain.in\/cdn\/shop\/files\/UntitledDesign_9.png?v=1794487136"},"price":{"amount":1947.0,"currencyCode":"INR"},"sku":"FOCUS-3M","title":"3 months","untranslatedTitle":"3 months"}]}],"purchasingCompany":null},},"https://savemybrain.in/cdn","35cd4f5bw0d2661aepb51891f7m2aaa4eaf",{"modern":"","legacy":""},{"trekkieShim":true,"agentContext":true,"apiClientId":"580111","facebookCapiEnabled":"true","themeId":"169634005209","themeStoreId":"1368","themePublished":"true","eventMetadataId":"ea77c9f8-72ae-415e-85fa-aff3369ad832","pageType":"product","resourceId":"10458669711577","shopId":"81530421465","storefrontBaseUrl":"https:\/\/savemybrain.in","extensionBaseUrl":"https:\/\/extensions.shopifycdn.com\/cdn\/shopifycloud\/web-pixels-manager","surface":"storefront-renderer","enabledBetaFlags":"[\"7b21cf0b\", \"b13923a8\", \"4c64608a\", \"08197dfb\", \"84489765\"]","isMerchantRequest":"false","hashVersion":"35cd4f5bw0d2661aepb51891f7m2aaa4eaf","publish":"custom","events":"[[\"page_viewed\",{}],[\"product_viewed\",{\"productVariant\":{\"price\":{\"amount\":749.0,\"currencyCode\":\"INR\"},\"product\":{\"title\":\"focus. student pack\",\"vendor\":\"save my brain.\",\"id\":\"10458669711577\",\"untranslatedTitle\":\"focus. student pack\",\"url\":\"\/products\/focus-student\",\"type\":\"\"},\"id\":\"51871958008025\",\"image\":{\"src\":\"\/\/savemybrain.in\/cdn\/shop\/files\/UntitledDesign_9.png?v=1794487136\"},\"sku\":\"FOCUS-1M\",\"title\":\"1 month\",\"untranslatedTitle\":\"1 month\"}}]]"});})();</script><script>
+  window.ShopifyAnalytics = window.ShopifyAnalytics || {};
+  window.ShopifyAnalytics.meta = window.ShopifyAnalytics.meta || {};
+  window.ShopifyAnalytics.meta.currency = 'INR';
+  var meta = {"product":{"id":10458669711577,"gid":"gid:\/\/shopify\/Product\/10458669711577","vendor":"save my brain.","type":"","handle":"focus-student","variants":[{"id":51871958008025,"price":74900,"name":"focus. student pack - 1 month","public_title":"1 month","sku":"FOCUS-1M"},{"id":51871958040793,"price":139800,"name":"focus. student pack - 2 months","public_title":"2 months","sku":"FOCUS-2M"},{"id":51871958073561,"price":194700,"name":"focus. student pack - 3 months","public_title":"3 months","sku":"FOCUS-3M"}],"remote":false},"page":{"pageType":"product","resourceType":"product","resourceId":10458669711577,"requestId":"953dd458-191d-4489-8c8a-8f051ec7d483-1796183805"}};
+  for (var attr in meta) {
+    window.ShopifyAnalytics.meta[attr] = meta[attr];
+  }
+</script>
+<script class="analytics">
+  (function () {
+    var customDocumentWrite = function(content) {
+      var jquery = null;
+
+      if (window.jQuery) {
+        jquery = window.jQuery;
+      } else if (window.Checkout && window.Checkout.$) {
+        jquery = window.Checkout.$;
+      }
+
+      if (jquery) {
+        jquery('body').append(content);
+      }
+    };
+
+    var hasLoggedConversion = function(token) {
+      if (token) {
+        return document.cookie.indexOf('loggedConversion=' + token) !== -1;
+      }
+      return false;
+    }
+
+    var setCookieIfConversion = function(token) {
+      if (token) {
+        var twoMonthsFromNow = new Date(Date.now());
+        twoMonthsFromNow.setMonth(twoMonthsFromNow.getMonth() + 2);
+
+        document.cookie = 'loggedConversion=' + token + '; expires=' + twoMonthsFromNow;
+      }
+    }
+
+    var trekkie = window.ShopifyAnalytics.lib = window.trekkie = window.trekkie || [];
+    window.ShopifyAnalytics.lib.trekkie = window.trekkie;
+    if (trekkie.integrations) {
+      return;
+    }
+    trekkie.methods = [
+      'identify',
+      'page',
+      'ready',
+      'track',
+      'trackForm',
+      'trackLink'
+    ];
+    trekkie.factory = function(method) {
+      return function() {
+        var args = Array.prototype.slice.call(arguments);
+        args.unshift(method);
+        trekkie.push(args);
+        if (method == 'track' || method == 'page') {
+          var pageUrl;
+          try {
+            pageUrl = window.location.href;
+          } catch (e) {}
+          var pageReferrer;
+          try {
+            pageReferrer = document.referrer;
+          } catch (e) {}
+          try {
+            if (window.__TREKKIE_SHIM_QUEUE == null) {
+              window.__TREKKIE_SHIM_QUEUE = [];
+            }
+            window.__TREKKIE_SHIM_QUEUE.push({
+              from: 'trekkie-stub',
+              method: method,
+              args: args.slice(1),
+              pageContext: {
+                url: pageUrl,
+                referrer: pageReferrer
+              }
+            });
+          } catch (e) {
+            // no-op
+          }
+        }
+        return trekkie;
+      };
+    };
+    for (var i = 0; i < trekkie.methods.length; i++) {
+      var key = trekkie.methods[i];
+      trekkie[key] = trekkie.factory(key);
+    }
+    trekkie.load = function(config) {
+      trekkie.config = config || {};
+      trekkie.config.initialDocumentCookie = document.cookie;
+      
+    };
+    trekkie.load(
+      {"Trekkie":{"appName":"storefront","development":false,"defaultAttributes":{"shopId":81530421465,"isMerchantRequest":null,"themeId":169634005209,"themeCityHash":"8812972516956914417","contentLanguage":"en","currency":"INR","eventMetadataId":"ea77c9f8-72ae-415e-85fa-aff3369ad832"},"isServerSideCookieWritingEnabled":true,"monorailRegion":"shop_domain","enabledBetaFlags":["7b21cf0b","b13923a8","4c64608a"]},"Session Attribution":{},"S2S":{"facebookCapiEnabled":true,"source":"trekkie-storefront-renderer","apiClientId":580111}}
+    );
+
+    var loaded = false;
+    trekkie.ready(function() {
+      if (loaded) return;
+      loaded = true;
+
+      window.ShopifyAnalytics.lib = window.trekkie;
+
+      var originalDocumentWrite = document.write;
+      document.write = customDocumentWrite;
+      try { window.ShopifyAnalytics.merchantGoogleAnalytics.call(this); } catch(error) {};
+      document.write = originalDocumentWrite;
+
+      var match = window.location.pathname.match(/checkouts\/(.+)\/(thank_you|post_purchase)/)
+      var token = match? match[1]: undefined;
+      if (!hasLoggedConversion(token)) {
+        setCookieIfConversion(token);
+        window.ShopifyAnalytics.lib.track("Viewed Product",{"currency":"INR","variantId":51871958008025,"productId":10458669711577,"productGid":"gid:\/\/shopify\/Product\/10458669711577","name":"focus. student pack - 1 month","price":"749.00","sku":"FOCUS-1M","brand":"save my brain.","variant":"1 month","category":"","nonInteraction":true,"remote":false,"available":true},undefined,undefined,{"shopifyEmitted":true});
+      }
+    });
+
+    window.ShopifyAnalytics.lib.page(null,{"pageType":"product","resourceType":"product","resourceId":10458669711577,"requestId":"953dd458-191d-4489-8c8a-8f051ec7d483-1796183805","shopifyEmitted":true});
+
+    var eventsListenerScript = document.createElement('script');
+    eventsListenerScript.async = true;
+    eventsListenerScript.src = "//savemybrain.in/cdn/shopifycloud/storefront/assets/shop_events_listener-819172a8.js";
+    document.getElementsByTagName('head')[0].appendChild(eventsListenerScript);
+})();</script>
+<script
+  defer
+  src="https://savemybrain.in/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.1.min.js"
+  data-application="storefront-renderer"
+  data-shop-id="81530421465"
+  data-render-region="gcp-us-east1"
+  data-page-type="product"
+  data-theme-instance-id="169634005209"
+  data-theme-name="Craft"
+  data-theme-version="15.4.1"
+  data-monorail-region="shop_domain"
+  data-resource-timing-sampling-rate="10"
+  data-shs="true"
+  data-shs-beacon="true"
+  data-shs-export-with-fetch="true"
+  data-shs-logs-sample-rate="1"
+  data-shs-beacon-endpoint="https://savemybrain.in/api/collect"
+></script>
+<meta name="shopify-y" content="cda00631-2c68-497e-8f9d-fa49b872723a" data-expiration="1827741405000"><meta name="shopify-s" content="c770b227-be87-4d6e-be04-bf421900aefc" data-expiration="1796185605000"><meta name="request-id" content="953dd458-191d-4489-8c8a-8f051ec7d483-1796183805"        >
+</head>
+
+  <body class="gradient">
+    <a class="skip-to-content-link button visually-hidden" href="#MainContent">
+      Skip to content
+    </a><!-- BEGIN sections: header-group -->
+<div id="shopify-section-sections--24769472856281__announcement-bar" class="shopify-section shopify-section-group-header-group announcement-bar-section">
+
+<div
+  class="utility-bar color-scheme-2 gradient"
+>
+  <div class="page-width utility-bar__grid"><div class="localization-wrapper">
+</div>
+  </div>
+</div>
+
+
+</div><div id="shopify-section-sections--24769472856281__header" class="shopify-section shopify-section-group-header-group section-header"><link rel="stylesheet" href="//savemybrain.in/cdn/shop/t/21/assets/component-list-menu.css?v=151968516119678728991796155640" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="//savemybrain.in/cdn/shop/t/21/assets/component-search.css?v=165164710990765432851796155640" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="//savemybrain.in/cdn/shop/t/21/assets/component-menu-drawer.css?v=147478906057189667651796155640" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="//savemybrain.in/cdn/shop/t/21/assets/component-cart-notification.css?v=54116361853792938221796155640" media="print" onload="this.media='all'"><link rel="stylesheet" href="//savemybrain.in/cdn/shop/t/21/assets/component-price.css?v=47596247576480123001796155640" media="print" onload="this.media='all'"><style>
+  .smb-hd{position:fixed;top:0;left:0;width:100%;z-index:999;box-sizing:border-box;font-family:'Public Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+  .smb-hd *{box-sizing:border-box}
+  .smb-hd__bar{background:#251E4C;color:#F0EEE9;text-align:center;font-size:15px;line-height:1.4;padding:8px 16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  a.smb-hd__bar{display:block;text-decoration:none;color:#F0EEE9}
+  a.smb-hd__bar:hover{text-decoration:underline;text-underline-offset:4px}
+  .smb-hd__ghost{display:none;width:40px;height:40px}
+  @media (max-width:980px){.smb-hd__ghost{display:block}}
+  .smb-hd__main{background:rgba(240,238,233,.94);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid rgba(37,30,76,.12);transition:box-shadow .25s ease}
+  .smb-hd.is-scrolled .smb-hd__main{box-shadow:0 8px 24px -18px rgba(37,30,76,.35)}
+  .smb-hd__inner{position:relative;display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px;width:min(1200px,calc(100% - 64px));margin:0 auto}
+  .smb-hd__links{display:flex;align-items:center;gap:28px;list-style:none;margin:0;padding:0}
+  .smb-hd__links a,.smb-hd__util a{font-size:15px;font-weight:500;color:rgba(37,30,76,.78);text-decoration:none;white-space:nowrap;transition:color .2s}
+  .smb-hd__links a:hover,.smb-hd__util a:hover{color:#251E4C}
+  .smb-hd__links a[aria-current="page"]{color:#251E4C;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+  .smb-hd__logo{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);text-decoration:none;font-family:'IBM Plex Serif',Georgia,serif;font-weight:500;font-size:25px;letter-spacing:-.01em;color:#251E4C;white-space:nowrap}
+  .smb-hd__util{display:flex;align-items:center;gap:20px}
+  .smb-hd__cart{position:relative;display:grid;place-items:center;width:40px;height:40px;color:#251E4C}
+  .smb-hd__cart svg{width:22px;height:22px}
+  .smb-hd__count{position:absolute;right:2px;top:3px;min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:#251E4C;color:#F0EEE9;font-size:11px;font-weight:700;line-height:17px;text-align:center}
+  .smb-hd__cta{display:inline-flex;align-items:center;min-height:42px;padding:0 20px;border-radius:8px;background:#251E4C;color:#FDF8F6!important;font-size:14.5px;font-weight:600;text-decoration:none;white-space:nowrap;transition:opacity .2s}
+  .smb-hd__cta:hover{opacity:.9}
+  .smb-hd__burger{display:none;width:40px;height:40px;margin-left:-8px;background:none;border:0;cursor:pointer;color:#251E4C;place-items:center}
+  .smb-hd__burger svg{width:22px;height:22px}
+  .smb-hd__mobile{display:none;background:#F0EEE9;border-bottom:1px solid rgba(37,30,76,.12);padding:8px 20px 20px}
+  .smb-hd__mobile.is-open{display:block}
+  .smb-hd__mobile a{display:block;padding:14px 0;border-bottom:1px solid rgba(37,30,76,.08);font-family:'IBM Plex Serif',Georgia,serif;font-size:21px;color:#251E4C;text-decoration:none}
+  .smb-hd__mobile .smb-hd__cta{display:flex;justify-content:center;margin-top:18px;min-height:52px;font-family:'Public Sans',sans-serif;font-size:16px;border-bottom:0}
+  .smb-hd-spacer{display:block;height:68px}
+  .smb-hd-spacer.has-bar{height:104px}
+  @media (max-width:980px){
+    .smb-hd__links,.smb-hd__util .smb-hd__quiz{display:none}
+    .smb-hd__burger{display:grid}
+    .smb-hd__inner{width:calc(100% - 40px);height:60px}
+    .smb-hd__logo{font-size:21px}
+    .smb-hd-spacer{height:60px}
+    .smb-hd-spacer.has-bar{height:96px}
+  }
+  @media (max-width:480px){
+    .smb-hd__util .smb-hd__cta{display:none}
+    .smb-hd__util{gap:4px}
+  }
+</style>
+
+<header class="smb-hd" id="smb-hd"><div class="smb-hd__main">
+    <div class="smb-hd__inner">
+      <button class="smb-hd__burger" id="smb-hd-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="smb-hd-mobile">
+        <svg id="smb-hd-i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg id="smb-hd-i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" style="display:none"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+
+      <ul class="smb-hd__links">
+        <li><a href="/products/focus" >Shop</a></li>
+        <li><a href="/pages/ingredients" >Ingredients</a></li>
+        <li><a href="/pages/about-us" >About</a></li>
+        <li><a href="/pages/resources" >Resources</a></li>
+      </ul>
+
+      <a href="/" class="smb-hd__logo" aria-label="save my brain. home">save my brain.</a>
+
+      <div class="smb-hd__util">
+                <a class="smb-hd__quiz" href="/pages/impact" >Impact</a>
+        <a class="smb-hd__quiz" href="/pages/brain-quiz">Brain quiz</a>
+        <a class="smb-hd__cart" id="cart-icon-bubble" href="/cart" aria-label="Cart, 0 items">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></a>
+        <a class="smb-hd__cta" href="/products/focus">Shop focus.</a>
+      </div>
+    </div>
+  </div>
+  <nav class="smb-hd__mobile" id="smb-hd-mobile" aria-label="Menu">
+    <a href="/products/focus">Shop</a>
+    <a href="/pages/ingredients">Ingredients</a>
+    <a href="/pages/about-us">About</a>
+    <a href="/pages/resources">Resources</a>
+        <a href="/pages/impact">Our impact</a>
+    <a href="/pages/brain-quiz">Take the brain quiz</a>
+    <a href="https://play.google.com/store/apps/details?id=com.savemybrain.app" target="_blank" rel="noopener">Get the save my focus. app</a>
+    <a class="smb-hd__cta" href="/products/focus">Shop focus.</a>
+  </nav>
+</header>
+<span class="smb-hd-spacer" aria-hidden="true"></span>
+
+<script>
+(function(){
+  var hd=document.getElementById('smb-hd'),btn=document.getElementById('smb-hd-burger'),menu=document.getElementById('smb-hd-mobile');
+  if(!hd||!btn||!menu)return;
+  var io=document.getElementById('smb-hd-i-open'),ic=document.getElementById('smb-hd-i-close');
+  function set(open){menu.classList.toggle('is-open',open);btn.setAttribute('aria-expanded',String(open));btn.setAttribute('aria-label',open?'Close menu':'Open menu');io.style.display=open?'none':'block';ic.style.display=open?'block':'none'}
+  btn.addEventListener('click',function(){set(!menu.classList.contains('is-open'))});
+  menu.addEventListener('click',function(e){if(e.target.tagName==='A')set(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});
+  var onScroll=function(){hd.classList.toggle('is-scrolled',window.scrollY>8)};
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+})();
+</script>
+
+</div>
+<!-- END sections: header-group -->
+
+    <main id="MainContent" class="content-for-layout focus-none" role="main" tabindex="-1"><section id="shopify-section-template--24769477083353__main" class="shopify-section fs-section"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,500;1,500&family=Public+Sans:wght@700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><link rel="preload" as="image" href="//savemybrain.in/cdn/shop/files/student-hero-sharpened.jpg?v=1795715116&width=800" imagesrcset="//savemybrain.in/cdn/shop/files/student-hero-sharpened.jpg?v=1795715116&width=600 600w, //savemybrain.in/cdn/shop/files/student-hero-sharpened.jpg?v=1795715116&width=800 800w, //savemybrain.in/cdn/shop/files/student-hero-sharpened.jpg?v=1795715116&width=1100 1100w" imagesizes="(min-width: 900px) 50vw, 100vw" fetchpriority="high"><style>#fs{--bg:#F3F0EA;--card:#FDFBF7;--ink:#032D21;--ink2:#3E574D;--ink3:#6B7F76;--line:rgba(3,45,33,.12);--blue:#CADEFE;--blue2:#E4EDFD;--deep:#032D21;--glow:#0F5A40;--mint:#7CD9A6;--bone:#F3F0EA;--note:#FFE58A;
+--serif:'IBM Plex Serif',Georgia,serif;--sans:'Public Sans',-apple-system,sans-serif}
+#fs,#fs *{box-sizing:border-box;margin:0;padding:0}
+#fs{background:var(--bg);color:var(--ink);font:400 15px/1.5 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+#fs img{display:block;max-width:100%}
+#fs a{color:inherit;text-decoration:none}
+#fs .w{max-width:1180px;margin:0 auto;padding:0 18px}
+#fs .sec{padding:48px 0}
+#fs .dk{background:var(--deep);color:var(--bone)}
+#fs h1,#fs h2,#fs h3{font-family:var(--serif);font-weight:500;letter-spacing:-.02em}
+#fs h2{font-size:30px;line-height:1.1}
+#fs /* highlighter mark,#fs like on study notes */
+.hl{background:linear-gradient(100deg,transparent 2%,var(--blue) 3%,var(--blue) 96%,transparent 97%);background-size:100% 42%;background-repeat:no-repeat;background-position:0 88%;padding:0 2px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+#fs .dk .hl{background-image:linear-gradient(100deg,transparent 2%,rgba(124,217,166,.35) 3%,rgba(124,217,166,.35) 96%,transparent 97%)}
+#fs .lbl{display:block;font:600 15px/1.2 var(--sans);color:var(--glow);margin-bottom:10px}
+#fs .dk .lbl{color:var(--mint)}
+#fs .ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+#fs .btn{display:flex;align-items:center;justify-content:center;gap:10px;height:56px;border-radius:14px;background:var(--ink);color:var(--bone);font:700 16.5px/1 var(--sans);width:100%;border:0;cursor:pointer}
+#fs .btn i{width:1px;height:20px;background:rgba(243,240,234,.25)}
+#fs .rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:22px -18px 0;padding:0 18px 4px;scroll-padding-left:18px;scrollbar-width:none}
+#fs .rail::-webkit-scrollbar{display:none}
+#fs .rail>*{scroll-snap-align:start}
+#fs .swipe{display:flex;justify-content:space-between;align-items:center;margin-top:14px}
+#fs .prog{flex:1;height:3px;background:var(--line);border-radius:3px;max-width:180px;position:relative;overflow:hidden}
+#fs .prog:after{content:'';position:absolute;left:0;top:0;bottom:0;width:34%;background:var(--ink);border-radius:3px}
+#fs .dk .prog{background:rgba(243,240,234,.15)}
+#fs .dk .prog:after{background:var(--bone)}
+#fs .swipe span{font:600 12.5px/1 var(--sans);color:var(--ink3)}
+#fs .dk .swipe span{color:rgba(243,240,234,.5)}
+#fs .note{position:absolute;z-index:3;background:var(--note);color:#3b3000;font:italic 500 15px/1.25 var(--serif);padding:12px 14px 14px;width:150px;box-shadow:0 10px 18px rgba(0,0,0,.18);transform:rotate(-4deg)}
+#fs .note:before{content:'';position:absolute;top:-8px;left:50%;width:46px;height:16px;margin-left:-23px;background:rgba(255,255,255,.55);transform:rotate(3deg)}
+#fs /* ── HERO ── */
+.bar{background:var(--ink);color:var(--bone);text-align:center;font:600 12.5px/1 var(--sans);padding:10px 8px}
+#fs .bar b{color:var(--blue)}
+#fs .gal{position:relative}
+#fs .gal .rail{margin:0;padding:0;gap:0;scroll-padding-left:0}
+#fs .slide{position:relative;flex:0 0 100%;aspect-ratio:1/1;overflow:hidden;background:#e9e4da}
+#fs .slide img{width:100%;height:100%;object-fit:cover}
+#fs .gal--tall .slide{aspect-ratio:4/5}
+#fs .gal--whole .slide{background:var(--bg)}
+#fs .gal--whole .slide img{object-fit:contain}
+#fs .slide img.box{position:absolute;right:14px;bottom:22px;width:80px;height:auto;transform:rotate(5deg);filter:drop-shadow(0 16px 20px rgba(0,0,0,.5))}
+#fs .gdots{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:6px}
+#fs .gdots i{width:6px;height:6px;border-radius:6px;background:rgba(255,255,255,.6)}
+#fs .gdots i:first-child{width:20px;background:#fff}
+#fs .thumbs{display:flex;gap:8px;padding:10px 18px 0;overflow:auto;scrollbar-width:none}
+#fs .thumbs img{width:54px;height:54px;border-radius:10px;object-fit:cover;flex:0 0 54px;border:2px solid transparent;opacity:.7}
+#fs .thumbs img:first-child{border-color:var(--ink);opacity:1}
+#fs .buy{padding-top:18px}
+#fs .who{display:flex;align-items:center;gap:8px;font:600 13px/1 var(--sans);color:var(--ink2)}
+#fs .who span{display:inline-flex;align-items:center;gap:5px;background:var(--blue2);color:var(--ink);padding:6px 9px;border-radius:20px;font-size:12px}
+#fs h1{font-size:34px;line-height:1.05;margin-top:0;letter-spacing:-.03em}
+#fs .ings{margin-top:16px;display:grid;gap:10px}
+#fs .ings li{list-style:none;display:grid;grid-template-columns:36px 1fr;gap:10px;align-items:center;font:500 14.5px/1.35 var(--sans);color:var(--ink2)}
+#fs .ings img{width:36px;height:36px;border-radius:50%;object-fit:cover;border:1.5px solid #fff;box-shadow:0 2px 6px rgba(3,45,33,.12)}
+#fs .ings b{color:var(--ink);font-weight:700}
+#fs .rev{margin-top:16px;padding:13px 14px;border-radius:14px;background:var(--card);border:1px solid var(--line);display:flex;gap:12px;align-items:center}
+#fs .rev .av{width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--bone);display:grid;place-items:center;font:500 14px/1 var(--serif);flex:0 0 40px}
+#fs .rev q{display:block;font:italic 400 14.5px/1.35 var(--serif);quotes:none}
+#fs .rev small{display:block;margin-top:6px;font:600 12px/1.3 var(--sans);color:var(--ink3)}
+#fs .rev .more{display:inline-block;margin-top:8px;font:700 12.5px/1 var(--sans);color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+#fs .packs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px}
+#fs .pk{position:relative;border-radius:14px;border:1.5px solid var(--line);background:var(--card);padding:14px 4px 11px;text-align:center;cursor:pointer;transition:border-color .2s,box-shadow .2s}
+#fs .pk.on{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+#fs .pk em{position:absolute;top:-10px;left:50%;transform:translateX(-50%);white-space:nowrap;font:700 10.5px/1 var(--sans);font-style:normal;background:var(--ink);color:var(--blue);padding:5px 8px;border-radius:20px}
+#fs .pk strong{display:block;font:600 13px/1.2 var(--sans)}
+#fs .pk b{display:block;font:500 22px/1.1 var(--serif);margin-top:4px;letter-spacing:-.02em}
+#fs .pk b small{font:500 11px var(--sans);color:var(--ink3)}
+#fs .pk .mr{display:flex;justify-content:center;gap:4px;align-items:center;margin-top:5px;font-size:11px;color:var(--ink3)}
+#fs .pk .mr i{font:700 10.5px/1 var(--sans);font-style:normal;padding:3px 5px;border-radius:4px;background:#DCEFE3;color:var(--glow)}
+#fs .pk.on .mr i{background:var(--ink);color:var(--blue)}
+#fs .pk .pd{display:block;margin-top:5px;font:700 12px/1 var(--sans);color:var(--glow)}
+/* Black Friday */
+.bar--bf{background:#021C14;font-weight:600}
+#fs .bft i{width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 0 rgba(124,217,166,.6);animation:fspulse 2.2s ease-out infinite;flex:0 0 7px}
+@keyframes fspulse{70%{box-shadow:0 0 0 8px rgba(124,217,166,0)}100%{box-shadow:0 0 0 0 rgba(124,217,166,0)}}
+#fs .bfb{position:absolute;z-index:3;top:12px;left:14px;display:flex;flex-direction:column;gap:5px;padding:10px 13px 9px;border-radius:12px;background:rgba(2,28,20,.93);color:var(--bone);pointer-events:none;box-shadow:0 10px 26px rgba(2,28,20,.28)}
+#fs .bfb small{font:700 9.5px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--blue)}
+#fs .bfb b{font:400 30px/1 var(--serif);letter-spacing:-.03em;color:var(--bone)}#fs .bfb b span{font:600 13px/1 var(--sans);letter-spacing:0;margin-left:3px;color:var(--blue)}
+#fs .bfo{padding-top:16px;padding-bottom:14px}
+#fs .bfo--d{display:none}
+#fs .bfo-r{display:flex;justify-content:space-between;align-items:center;gap:10px}
+#fs .bft{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:99px;background:var(--ink);color:var(--bone);font:700 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase}
+#fs .bfc{font:700 12.5px/1 var(--sans);color:var(--ink);background:var(--blue);padding:8px 11px;border-radius:99px;font-variant-numeric:tabular-nums;white-space:nowrap}
+#fs .bfc[hidden]{display:none}
+#fs p.bfh{font:400 31px/1.04 var(--serif);letter-spacing:-.035em;margin:12px 0 4px;color:var(--ink)}#fs p.bfh em{color:var(--glow)}
+#fs p.bfp{font:500 14px/1.4 var(--sans);color:var(--ink2)}#fs p.bfp b{color:var(--ink);font-weight:700}#fs p.bfp s{opacity:.7}
+#fs .bfx{margin-top:14px;padding:11px 13px;border-radius:12px;background:var(--blue2);border:1px solid var(--line)}
+#fs .bfs{font:500 13.5px/1.35 var(--sans);color:var(--ink)}#fs .bfs b{font-weight:700}
+#fs .bfn{margin-top:3px;font:500 12px/1.4 var(--sans);color:var(--ink2)}
+/* sale-mode packs: one big card, two quiet rows */
+#fs.bf .packs{display:flex;flex-direction:column;gap:10px;margin-top:20px}
+#fs.bf .pk{padding:0;border:0;background:none;box-shadow:none;border-radius:0;text-align:left;display:block}
+#fs.bf .pk input{position:absolute;opacity:0;pointer-events:none}
+#fs.bf .pk .bpb{position:relative;display:block;border:1.5px solid rgba(3,45,33,.2);border-radius:14px;background:var(--card);transition:border-color .15s,box-shadow .15s,background .15s}
+#fs.bf .pk:hover .bpb{border-color:var(--ink)}
+#fs.bf .pk.on .bpb{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink),0 10px 26px rgba(3,45,33,.12);background:#fff}
+#fs.bf .pk input:focus-visible+.bpb{outline:2px solid var(--ink);outline-offset:2px}
+#fs.bf .pk.sold{opacity:.5;cursor:not-allowed}
+#fs .bp-dot{display:block;width:20px;height:20px;flex:0 0 20px;border-radius:50%;border:1.5px solid rgba(3,45,33,.35);background:#fff}
+#fs.bf .pk.on .bp-dot{border-color:var(--ink);background:radial-gradient(circle,var(--ink) 0 46%,#fff 50%)}
+#fs.bf .pk--h .bpb{padding:20px 16px 15px}
+#fs .bp-tag{position:absolute;top:-10px;left:14px;background:var(--ink);color:var(--blue);font:700 10.5px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:4px}
+#fs .bp-top{display:flex;justify-content:space-between;align-items:center}
+#fs.bf .pk .bp-top strong{font:600 15px/1.2 var(--sans)}
+#fs .bp-pr{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;margin-top:6px}
+#fs.bf .pk .bp-pr b{display:inline;margin:0;font:400 46px/1 var(--serif);letter-spacing:-.035em}
+#fs.bf .pk .bp-pr s{font:500 17px/1 var(--sans);color:var(--ink3)}
+#fs .bp-off{font:800 12px/1 var(--sans);background:var(--ink);color:var(--blue);padding:5px 8px;border-radius:5px;align-self:center}
+#fs .bp-sub{display:block;margin-top:7px;font:700 12.5px/1.2 var(--sans);color:var(--glow)}
+#fs .bp-ck{list-style:none;margin:13px 0 0;padding:12px 0 0;border-top:1px solid var(--line);display:grid;gap:7px}
+#fs .bp-ck li{display:flex;gap:8px;align-items:center;font:500 13px/1.3 var(--sans);color:var(--ink2)}
+#fs .bp-ck li:before{content:'';flex:0 0 14px;height:14px;background:#1E8E3E;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/contain no-repeat}
+#fs .bp-or{margin:4px 0 0;font:600 12px/1 var(--sans);color:var(--ink3);letter-spacing:.02em}
+#fs.bf .pk--r .bpb{display:flex;align-items:center;gap:12px;padding:12px 14px}
+#fs .bp-l{flex:1;min-width:0}
+#fs.bf .pk .bp-l strong{display:block;font:600 15px/1.25 var(--sans)}
+#fs .bp-l small{display:block;margin-top:2px;font:500 12px/1.3 var(--sans);color:var(--ink3)}
+#fs .bp-mini{display:inline-block;margin-left:6px;vertical-align:1px;font:700 9.5px/1 var(--sans);letter-spacing:.05em;text-transform:uppercase;background:var(--blue);color:var(--ink);padding:3px 6px;border-radius:4px}
+#fs .bp-r{text-align:right;flex:0 0 auto}
+#fs.bf .pk .bp-r b{display:block;margin:0;font:400 22px/1 var(--serif);letter-spacing:-.02em}
+#fs.bf .pk .bp-r s{font:500 12px/1 var(--sans);color:var(--ink3);margin-right:6px}
+#fs.bf .pk .bp-r i{display:inline-block;margin-top:5px;font:700 11px/1 var(--sans);font-style:normal;color:var(--glow);background:#DCEFE3;padding:3px 6px;border-radius:4px}
+@media (min-width:600px){#fs p.bfh{font-size:40px}#fs.bf .pk .bp-pr b{font-size:52px}}
+@media (min-width:900px){#fs .bfo--m{display:none}#fs .bfo--d{display:block;padding:0 0 6px}#fs p.bfh{font-size:50px;margin-top:14px}#fs p.bfp{font-size:16.5px}#fs .bfb{top:16px;left:16px}#fs .bfb b{font-size:36px}}
+@media (prefers-reduced-motion:reduce){#fs .bft i{animation:none}}
+#fs .codeline{display:flex;align-items:center;gap:8px;margin-top:10px;font:500 12.5px/1.35 var(--sans);color:var(--ink2)}
+#fs .codeline .ic{width:16px;height:16px;color:var(--glow)}
+#fs .buy .btn{margin-top:14px}
+#fs .assure{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:14px;padding-bottom:22px}
+#fs .assure div{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;font:600 11.5px/1.25 var(--sans);color:var(--ink2)}
+#fs .assure .ic{color:var(--glow)}
+#fs .mq{background:var(--ink);color:var(--bone);overflow:hidden;white-space:nowrap}
+#fs .mq div{display:inline-flex;gap:26px;padding:13px 0;animation:fsmq 44s linear infinite}
+#fs .mq span{display:inline-flex;align-items:center;gap:8px;font:600 13px/1 var(--sans)}
+#fs .mq span:after{content:'✦';color:var(--blue);font-size:10px;margin-left:18px}
+@keyframes fsmq{to{transform:translateX(-50%)}}
+#fs /* ── PROBLEM ── */
+.pg{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+#fs .pc{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:1/1.18;background:#222;color:#fff}
+#fs .pc img{width:100%;height:100%;object-fit:cover;filter:saturate(.9)}
+#fs .pc:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.82))}
+#fs .pc p{position:absolute;z-index:2;left:12px;right:12px;bottom:12px;font:500 15.5px/1.2 var(--serif)}
+#fs .pc span{position:absolute;z-index:2;top:10px;left:10px;font:700 11px/1 var(--sans);background:rgba(255,255,255,.9);color:var(--ink);padding:5px 8px;border-radius:20px}
+#fs .turn{position:relative;margin-top:14px;padding:22px 20px;border-radius:18px;background:var(--ink);color:var(--bone)}
+#fs .turn p{font:500 22px/1.2 var(--serif);letter-spacing:-.02em}
+#fs .turn p em{color:var(--blue);font-style:italic}
+#fs .turn small{display:block;margin-top:8px;font:500 13.5px/1.4 var(--sans);color:rgba(243,240,234,.65)}
+#fs /* ── HOW IT WORKS ── */
+.chart{margin-top:22px;border-radius:20px;padding:18px 14px 14px;background:rgba(243,240,234,.05);border:1px solid rgba(243,240,234,.08)}
+#fs .chart svg{width:100%;height:auto;display:block}
+#fs .ctop{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+#fs .ctop b{font:500 17px/1.2 var(--serif)}
+#fs .ctop span{display:flex;flex-direction:column;gap:4px;font:600 11.5px/1 var(--sans);text-align:right;white-space:nowrap}
+#fs .ct{display:block;font:500 17px/1.2 var(--serif)}
+#fs .legend{display:flex;gap:16px;margin-top:8px}
+#fs .lg{display:flex;align-items:center;gap:7px;font:700 12px/1 var(--sans);color:var(--blue)}
+#fs .lg i{width:18px;display:inline-block}
+#fs .cap{font:500 11px/1.35 var(--sans);color:rgba(243,240,234,.42);margin-top:6px}
+#fs .duo{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+#fs .duo div{border-radius:16px;padding:14px;background:rgba(243,240,234,.06)}
+#fs .duo b{display:block;font:500 26px/1 var(--serif)}
+#fs .duo b small{font-size:13px;color:var(--blue)}
+#fs .duo span{display:block;margin-top:6px;font:500 12.5px/1.3 var(--sans);color:rgba(243,240,234,.7)}
+#fs .tl{margin-top:10px;border-radius:20px;padding:18px;background:rgba(243,240,234,.05);border:1px solid rgba(243,240,234,.1)}
+#fs .tl .ctop b{font-size:17px}
+#fs .weeks{display:grid;grid-template-columns:repeat(12,1fr);gap:3px;margin-top:14px}
+#fs .weeks i{height:30px;border-radius:5px;background:rgba(202,222,254,var(--a))}
+#fs .mk{display:flex;justify-content:space-between;margin-top:10px;font:600 12px/1.3 var(--sans);color:rgba(243,240,234,.75)}
+#fs .mk b{display:block;font-weight:700;color:var(--mint);font-size:11.5px;margin-bottom:3px}
+#fs .mk div:nth-child(2){text-align:center}
+#fs .mk div:nth-child(3){text-align:right}
+#fs /* ── INGREDIENTS ── */
+.ic2{flex:0 0 46%;border-radius:20px;background:var(--card);border:1px solid var(--line);padding:16px 14px;display:flex;flex-direction:column}
+#fs .ic2.big{flex-basis:78%;background:var(--ink);color:var(--bone);border:0;flex-direction:row;gap:14px;align-items:center}
+#fs .ic2 img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 6px 14px rgba(3,45,33,.14)}
+#fs .ic2.big img{width:92px;height:92px;flex:0 0 92px;border-color:rgba(243,240,234,.25)}
+#fs .ic2 .d{font:500 26px/1 var(--serif);letter-spacing:-.02em;margin-top:12px}
+#fs .ic2.big .d{margin-top:6px;font-size:32px}
+#fs .ic2 .d small{font-size:13px;color:var(--ink3)}
+#fs .ic2.big .d small{color:var(--blue)}
+#fs .ic2 b{display:block;margin-top:4px;font:700 14px/1.2 var(--sans)}
+#fs .ic2 span{display:block;margin-top:3px;font:500 12.5px/1.3 var(--sans);color:var(--ink3)}
+#fs .ic2.big span{color:rgba(243,240,234,.65)}
+#fs .ic2 a{margin-top:auto;padding-top:10px;font:700 12px/1 var(--sans);color:var(--glow)}
+#fs .ic2.big a{color:var(--blue)}
+#fs .ic2 span.tg{display:inline-block;color:var(--ink);margin:0;font:700 10.5px/1 var(--sans);background:var(--blue);color:var(--ink);padding:4px 7px;border-radius:20px}
+#fs .links{display:flex;gap:16px;margin-top:16px;font:700 13.5px/1 var(--sans)}
+#fs .links a{display:flex;align-items:center;gap:6px;text-decoration:underline;text-underline-offset:4px}
+#fs /* ── COMPARE ── */
+.cmp{margin-top:22px;border-radius:20px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
+#fs .cr{display:grid;grid-template-columns:1.2fr .9fr .9fr .9fr;align-items:center}
+#fs .cr>div{padding:12px 4px;display:flex;flex-direction:column;gap:5px;justify-content:center;align-items:center;text-align:center;min-height:56px}
+#fs .cr>div em{font:500 10.5px/1.2 var(--sans);font-style:normal;color:var(--ink3)}
+#fs .hf{width:26px;height:26px;border-radius:50%;background:linear-gradient(90deg,var(--blue) 50%,rgba(3,45,33,.06) 50%)}
+#fs .cr.h .cn{font:700 12px/1.1 var(--sans);color:var(--ink);white-space:nowrap}
+#fs .cr.h small{font:500 10px/1.2 var(--sans);color:var(--ink3)}
+#fs .cr.h>div:nth-child(2) .cn{font:500 19px/1 var(--serif);color:#fff}
+#fs .cr.h>div:nth-child(2) small{color:rgba(243,240,234,.6)}
+#fs .cr>div:first-child{align-items:flex-start;text-align:left;padding-left:14px;font:600 13px/1.25 var(--sans)}
+#fs .cr+.cr{border-top:1px solid var(--line)}
+#fs .cr>div:nth-child(2){background:var(--ink)}
+#fs .cr.h>div{flex-direction:column;gap:6px;font:600 11.5px/1.2 var(--sans);color:var(--ink3);padding-top:14px;padding-bottom:12px}
+#fs .cr.h>div:nth-child(2){color:#fff;font:500 18px/1 var(--serif)}
+#fs .cr.h .ic{width:22px;height:22px;color:var(--ink2)}
+#fs .y,#fs .n{width:26px;height:26px;border-radius:50%;display:grid;place-items:center}
+#fs .y{background:var(--blue);color:var(--ink)}
+#fs .n{background:rgba(3,45,33,.06);color:var(--ink3)}
+#fs .y .ic,#fs .n .ic{width:13px;height:13px;stroke-width:2.8}
+#fs .num{font:500 16px/1 var(--serif);color:var(--ink2)}
+#fs .cr>div:nth-child(2) .num{color:#fff}
+#fs .fn{margin-top:10px;font:500 11px/1.4 var(--sans);color:var(--ink3)}
+#fs /* ── RITUAL ── */
+.rc{position:relative;flex:0 0 72%;aspect-ratio:3/3.9;border-radius:20px;overflow:hidden;background:#ddd}
+#fs .rc img{width:100%;height:100%;object-fit:cover}
+#fs .rc:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(2,28,20,0) 50%,rgba(2,28,20,.85))}
+#fs .rc .n{white-space:nowrap;position:absolute;z-index:2;top:12px;left:12px;font:700 12px/1 var(--sans);color:var(--ink);background:var(--bone);box-shadow:0 2px 8px rgba(0,0,0,.15);padding:6px 10px;border-radius:20px}
+#fs .rc .t{position:absolute;z-index:2;left:16px;right:16px;bottom:16px;color:#fff}
+#fs .rc .t b{display:block;font:500 22px/1.1 var(--serif)}
+#fs .rc .t span{display:block;margin-top:5px;font:500 13px/1.3 var(--sans);color:rgba(255,255,255,.78)}
+#fs .ring{position:absolute;z-index:2;top:42%;left:50%;transform:translate(-50%,-50%);width:132px;height:132px;border-radius:50%;background:conic-gradient(var(--blue) 0 68%,rgba(255,255,255,.2) 68% 100%);display:grid;place-items:center}
+#fs .ring span{width:112px;height:112px;border-radius:50%;background:rgba(2,28,20,.9);display:grid;place-items:center;text-align:center;color:#fff;font:600 26px/1 var(--sans);letter-spacing:.02em}
+#fs .ring small{display:block;font:700 9.5px/1 var(--sans);color:var(--blue);letter-spacing:.08em;margin-top:6px}
+#fs /* ── REVIEWS ── */
+.rv{color:var(--ink);flex:0 0 82%;border-radius:20px;background:var(--card);border:1px solid var(--line);padding:20px;display:flex;flex-direction:column}
+#fs .rv .big{font:500 26px/1.05 var(--serif);letter-spacing:-.02em}
+#fs .rv q{display:block;margin-top:12px;font:400 15px/1.45 var(--sans);color:var(--ink2);quotes:none;flex:1}
+#fs .rv .by{display:flex;align-items:center;gap:10px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:13px}
+#fs .rv .by i{width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--bone);display:grid;place-items:center;font:500 13px/1 var(--serif);font-style:normal}
+#fs .rv .by b{display:block}
+#fs .rv .by span{color:var(--ink3);font-size:12px}
+#fs /* ── TEAM ── */
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px}
+#fs .tm img{width:100%;aspect-ratio:1/1.12;object-fit:cover;object-position:50% 18%;border-radius:16px}
+#fs .tm b{display:block;margin-top:8px;font:500 14px/1.2 var(--serif)}
+#fs .tm span{font:500 11.5px/1.2 var(--sans);color:var(--ink3)}
+#fs .coa{display:flex;align-items:center;gap:14px;margin-top:14px;padding:16px;border-radius:18px;background:var(--ink);color:var(--bone)}
+#fs .coa .seal{width:50px;height:50px;border-radius:50%;border:1.5px dashed var(--mint);display:grid;place-items:center;color:var(--mint);flex:0 0 50px}
+#fs .coa b{display:block;font:500 16px/1.2 var(--serif)}
+#fs .coa span{display:block;margin-top:3px;font:500 12px/1.3 var(--sans);color:rgba(243,240,234,.65)}
+#fs .coa a{margin-left:auto;font:700 12.5px/1 var(--sans);color:var(--blue);white-space:nowrap;text-decoration:underline;text-underline-offset:4px}
+#fs /* ── COURSE ── */
+.course{margin-top:22px;border-radius:24px;overflow:hidden;background:var(--card);color:var(--ink)}
+#fs .cv{position:relative;height:200px;background:radial-gradient(120% 90% at 50% 100%,#0F5A40 0%,#032D21 70%);display:flex;justify-content:center;align-items:flex-end;padding-bottom:18px}
+#fs .cv img{width:74px;filter:drop-shadow(0 16px 20px rgba(0,0,0,.5))}
+#fs .cv img:nth-of-type(1){transform:rotate(-8deg) translateX(16px)}
+#fs .cv img:nth-of-type(2){width:88px;position:relative;z-index:2}
+#fs .cv img:nth-of-type(3){transform:rotate(8deg) translateX(-16px)}
+#fs .cv .tg{position:absolute;top:14px;left:14px;font:700 11px/1 var(--sans);background:var(--blue);color:var(--ink);padding:6px 9px;border-radius:20px}
+#fs .cbody{padding:20px}
+#fs .perday{display:flex;align-items:flex-end;gap:10px}
+#fs .perday b{font:500 64px/.9 var(--serif);letter-spacing:-.05em}
+#fs .perday b small{font-size:26px;letter-spacing:-.02em}
+#fs .perday span{font:600 14px/1.25 var(--sans);color:var(--ink2);padding-bottom:6px}
+#fs .cline{display:flex;justify-content:space-between;align-items:center;margin-top:14px;padding-top:14px;border-top:1px solid var(--line);font:600 14px/1.3 var(--sans)}
+#fs .cline s{color:var(--ink3);font-weight:500;margin-right:6px}
+#fs .cline i{font:700 11px/1 var(--sans);font-style:normal;background:#DCEFE3;color:var(--glow);padding:4px 7px;border-radius:5px}
+#fs .inc{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+#fs .inc span{font:600 12px/1 var(--sans);padding:7px 10px;border-radius:20px;background:var(--bg);color:var(--ink2)}
+#fs .course .btn{margin-top:16px}
+#fs /* ── FAQ / END ── */
+.fq{margin-top:16px}
+#fs .fq details{border-bottom:1px solid var(--line)}
+#fs .fq summary{list-style:none;display:flex;justify-content:space-between;gap:14px;padding:16px 0;font:500 16px/1.3 var(--serif);cursor:pointer}
+#fs .fq summary::-webkit-details-marker{display:none}
+#fs .fq summary:after{content:'+';font:400 22px/1 var(--sans);color:var(--ink3)}
+#fs .fq p{padding:0 24px 16px 0;font-size:14px;color:var(--ink2)}
+#fs .end{position:relative;min-height:440px;display:flex;align-items:flex-end;overflow:hidden}
+#fs .end>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+#fs .end:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(2,28,20,.1),rgba(2,28,20,.94) 72%)}
+#fs .end .w{position:relative;z-index:2;padding-bottom:40px;color:#fff;width:100%}
+#fs .end h2{font-size:34px;color:#fff}
+#fs .end .btn{margin-top:18px;background:var(--blue);color:var(--ink)}
+#fs .end .btn i{background:rgba(3,45,33,.2)}
+#fs .legal{padding:20px 18px 100px;font-size:11px;color:var(--ink3);max-width:1180px;margin:0 auto}
+#fs .sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;align-items:center;gap:12px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(253,251,247,.95);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+#fs .sticky div{font:500 11.5px/1.25 var(--sans);color:var(--ink3)}
+#fs .sticky div b{display:block;font:500 19px/1 var(--serif);color:var(--ink)}
+#fs .legal{padding-bottom:90px}
+#fs .sticky .btn{flex:1;height:48px;font-size:15px;max-width:220px;margin-left:auto}
+@media (min-width:900px){#fs .w{padding:0 32px}
+#fs .sec{padding:72px 0}
+#fs h2{font-size:48px}
+#fs .lbl{font-size:17px}
+#fs .herog{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:start;max-width:1180px;margin:0 auto;padding:32px 32px 40px}
+#fs .gal{border-radius:24px;overflow:hidden}
+#fs .herog>div:first-child{position:sticky;top:128px}
+#fs .thumbs{padding:12px 0 0}
+#fs .buy{padding:0}
+#fs .buy.w{padding:0}
+#fs h1{font-size:52px}
+#fs .assure{padding-bottom:0}
+#fs .rail{margin:32px 0 0;padding:0;overflow:visible;display:grid}
+#fs .swipe{display:none}
+#fs .gal .rail{display:flex;overflow-x:auto;margin:0}
+#fs .pg{grid-template-columns:repeat(4,1fr);gap:14px}
+#fs .turn{display:flex;align-items:center;justify-content:space-between;gap:30px;padding:30px 36px}
+#fs .turn p{font-size:30px}
+#fs .g2{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:center}
+#fs .chart{margin-top:0}
+#fs .rail.ingr{grid-template-columns:2fr repeat(5,1fr);gap:12px}
+#fs .ic2,#fs .ic2.big{flex-basis:auto}
+#fs .ic2.big{flex-direction:column;align-items:flex-start}
+#fs .rail.rit{grid-template-columns:repeat(3,1fr);gap:16px}
+#fs .rail.revs{grid-template-columns:repeat(4,1fr);gap:16px}
+#fs .team{gap:16px;grid-template-columns:repeat(3,220px)}
+#fs .tm b{font-size:18px}
+#fs .tm span{font-size:13px}
+#fs .course{margin-top:0}
+#fs .end{min-height:560px}
+#fs .end h2{font-size:64px}
+#fs .end .btn{max-width:420px}
+#fs .cmp{max-width:none}
+#fs .cr>div{min-height:66px}
+#fs .cr>div:first-child{font-size:15px;padding-left:22px}
+#fs .cr.h .cn{font-size:14px}
+#fs .cr.h small{font-size:12px}
+#fs .cr>div em{font-size:12px}
+#fs .cr.h>div:nth-child(2) .cn{font-size:24px}
+#fs .links{margin-top:20px}
+#fs .coa{max-width:692px}
+#fs .sticky{display:none}
+
+}
+
+
+#fs{display:block;width:100%;overflow-x:clip;letter-spacing:0;text-transform:none}
+#fs *{letter-spacing:inherit}
+#fs h1,#fs h2,#fs h3,#fs p,#fs li,#fs span,#fs b,#fs strong,#fs small,#fs a,#fs label,#fs summary,#fs blockquote,#fs figcaption{color:inherit}
+#fs h1,#fs h2,#fs h3{font-family:var(--serif);font-weight:500;margin:0;text-transform:none}
+#fs h1{color:var(--ink)}#fs .dk h2{color:#fff}
+#fs blockquote{border:0;padding:0;margin:0;quotes:none;font-style:normal}
+#fs blockquote:before,#fs blockquote:after{content:none;display:none}
+#fs figure{margin:0}#fs ul{padding:0;margin:0}
+#fs a{text-decoration:none}
+#fs .sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#fs fieldset{border:0;min-width:0}
+#fs button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;-webkit-appearance:none;appearance:none}
+#fs .btn{background:var(--ink);color:var(--bone);letter-spacing:0;text-transform:none;min-height:0}
+#fs .btn:disabled{opacity:.5;cursor:not-allowed}
+#fs .pk input{position:absolute;opacity:0;pointer-events:none}
+#fs .pk:has(input:focus-visible){outline:2px solid var(--glow);outline-offset:2px}
+#fs .pk.sold{opacity:.5;cursor:not-allowed}
+#fs .gdots i.on{width:20px;background:#fff}
+#fs .gdots i:first-child{width:6px;background:rgba(255,255,255,.6)}
+#fs .gdots i.on:first-child{width:20px;background:#fff}
+#fs .thumbs button{flex:0 0 54px;padding:0;border-radius:10px}
+#fs .thumbs img{border:2px solid transparent;opacity:.7}
+#fs .thumbs img:first-child{border-color:transparent;opacity:.7}
+#fs .thumbs button.on img{border-color:var(--ink);opacity:1}
+#fs .prog:after{display:none}
+#fs .prog i{position:absolute;top:0;bottom:0;left:0;width:34%;background:var(--ink);border-radius:3px}
+#fs .dk .prog i{background:var(--bone)}
+#fs .ic2 button{margin-top:auto;padding-top:10px;font:700 12px/1 var(--sans);color:var(--glow);text-align:left}
+#fs .links button{font:700 13.5px/1 var(--sans);text-decoration:underline;text-underline-offset:4px}
+#fs .rv blockquote{display:block;margin-top:12px;font:400 15px/1.5 var(--sans);color:var(--ink2);flex:1}
+#fs .rv .by span{display:block;color:var(--ink3);font-size:12px}
+#fs .rv .by span b{display:block;color:var(--ink);font-size:13px}
+#fs .tm .ph{display:grid;place-items:center;width:100%;aspect-ratio:1/1.12;border-radius:16px;background:var(--blue2);font:500 28px/1 var(--serif);color:var(--ink3)}
+#fs .dk .cap{color:rgba(243,240,234,.45)}
+#fs .tm img{height:auto}#fs .tm span{display:block;margin-top:2px;line-height:1.3}#fs .cv img{height:auto}
+#fs .sticky{transform:translateY(110%);transition:transform .3s ease}
+#fs .sticky.show{transform:none}
+#fs .coa .ic{width:24px;height:24px}
+#fs .dlg{border:0;border-radius:20px;padding:26px 22px 22px;width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 40px);background:var(--card);color:var(--ink);font:400 14.5px/1.5 var(--sans);margin:auto}
+#fs .dlg::backdrop{background:rgba(2,28,20,.55)}
+#fs .dlg h3{font:500 26px/1.1 var(--serif)}
+#fs .dlg .sv{margin-top:6px;font-size:13.5px;color:var(--ink3)}
+#fs .dlg table{width:100%;border-collapse:collapse;margin-top:16px;font-size:14px}
+#fs .dlg th,#fs .dlg td{padding:10px 0;border-bottom:1px solid var(--line);text-align:left;font-weight:400}
+#fs .dlg thead th{font-weight:600;font-size:12.5px;color:var(--ink3);border-bottom:1.5px solid var(--ink)}
+#fs .dlg td,#fs .dlg thead th:last-child{text-align:right;white-space:nowrap;padding-left:12px}
+#fs .dlg .oth{margin-top:12px;font-size:12.5px;color:var(--ink2)}
+#fs .dx{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--bg)}
+#fs .end .btn{background:var(--blue);color:var(--ink)}
+#fs .guide{padding-top:0}
+#fs .gcard{display:grid;gap:22px;align-items:center;border-radius:24px;padding:26px 20px;background:var(--card);border:1px solid var(--line)}
+#fs .gcov{position:relative;width:170px;margin:4px auto 0;aspect-ratio:1/1.32}
+#fs .gcov>i{position:absolute;inset:0;border-radius:6px;background:#E9E4DA;box-shadow:0 2px 6px rgba(3,45,33,.08)}
+#fs .gcov>i:first-child{transform:rotate(-7deg) translate(-10px,4px)}
+#fs .gcov>i:nth-child(2){transform:rotate(4deg) translate(8px,2px);background:#EFEBE3}
+#fs .gcov>div{position:absolute;inset:0;border-radius:6px;background:#FDFBF7;border:1px solid var(--line);box-shadow:0 14px 30px -12px rgba(3,45,33,.35);padding:16px 14px;display:flex;flex-direction:column}
+#fs .gcov span{font:500 10px/1 var(--serif);color:var(--ink3)}
+#fs .gcov b{display:block;margin-top:auto;font:500 23px/1.02 var(--serif);letter-spacing:-.02em;color:var(--ink)}
+#fs .gcov em{display:block;margin-top:8px;font:400 9.5px/1.35 var(--sans);font-style:normal;color:var(--ink2)}
+#fs .gcov small{display:block;margin-top:10px;padding-top:8px;border-top:1px solid var(--line);font:600 9px/1 var(--sans);color:var(--glow)}
+#fs .glede{margin-top:10px;font-size:15px;line-height:1.5;color:var(--ink2)}
+#fs .gform{margin-top:16px}
+#fs .gfield{display:grid;gap:10px}
+#fs .gfield input{width:100%;height:54px;border-radius:14px;border:1.5px solid rgba(3,45,33,.22);background:#fff;padding:0 16px;font:400 16px/1 var(--sans);color:var(--ink);-webkit-appearance:none;appearance:none;box-shadow:none;outline:none}
+#fs .gfield input:focus{border-color:var(--ink);box-shadow:0 0 0 3px rgba(3,45,33,.1)}
+#fs .gfield input[aria-invalid=true]{border-color:#B3261E}
+#fs .gfield .btn{height:54px;font-size:16px}
+#fs .gerr{margin-top:8px;font-size:13px;color:#B3261E}#fs .gerr:empty{display:none}
+#fs .gfine{margin-top:10px;font-size:12px;color:var(--ink3)}
+#fs .gdone{margin-top:16px}#fs .gok{font:500 22px/1.2 var(--serif);color:var(--ink);margin-bottom:12px}
+#fs .gpop{border:0;padding:0;margin:auto auto 0;width:100%;max-width:100%;max-height:92dvh;border-radius:22px 22px 0 0;background:var(--bg);color:var(--ink);overflow:auto;transform:translateY(30px);opacity:0;transition:transform .35s cubic-bezier(.2,.8,.2,1),opacity .3s}
+#fs .gpop.in{transform:none;opacity:1}
+#fs .gpop::backdrop{background:rgba(3,45,33,.55)}
+#fs .gpop .gcov{width:132px;margin:30px auto 0}
+#fs .gpop .gcov b{font-size:18px}#fs .gpop .gcov em{font-size:8px}#fs .gpop .gcov small{font-size:8px}
+#fs .gpop .gbody{padding:20px 20px calc(20px + env(safe-area-inset-bottom))}
+#fs .gpop h3{font:500 30px/1.05 var(--serif);letter-spacing:-.02em;color:var(--ink)}
+#fs .gpop h3:focus{outline:none}
+#fs .gno{display:block;margin:12px auto 0;font:600 13px/1 var(--sans);color:var(--ink3);text-decoration:underline;text-underline-offset:3px;padding:6px}
+@media (min-width:900px){
+  #fs .gcard{grid-template-columns:260px 1fr;gap:48px;padding:40px 48px}
+  #fs .gcov{width:200px}#fs .gcov b{font-size:27px}
+  #fs .gfield{grid-template-columns:1fr auto}#fs .gfield .btn{padding:0 26px}
+  #fs .gbody{max-width:560px}
+  #fs .gpop{margin:auto;width:min(760px,calc(100vw - 48px));border-radius:22px;display:none;grid-template-columns:240px 1fr;align-items:center}
+  #fs .gpop[open]{display:grid}
+  #fs .gpop .gcov{width:170px;margin:36px auto}
+  #fs .gpop .gbody{padding:40px 40px 32px 0}
+}
+@media (prefers-reduced-motion:reduce){#fs .gpop{transition:none}}
+@media (prefers-reduced-motion:reduce){#fs .mq div{animation:none}#fs .sticky{transition:none}}
+/* desktop: larger type below the hero, tighter spacing */
+@media (min-width:900px){
+#fs{font:400 17.5px/1.5 var(--sans)}
+#fs .lbl{font:600 17.5px/1.2 var(--sans)}
+#fs .swipe span{font:600 14.6px/1 var(--sans)}
+#fs .note{font:italic 500 17.5px/1.25 var(--serif)}
+#fs .who{font:600 15.2px/1 var(--sans)}
+#fs .who span{font-size:14.0px}
+#fs .codeline{font:500 14.6px/1.35 var(--sans)}
+#fs .pc p{font:500 18.1px/1.2 var(--serif)}
+#fs .pc span{font:700 12.9px/1 var(--sans)}
+#fs .turn p{font:500 25.7px/1.2 var(--serif)}
+#fs .turn small{font:500 15.8px/1.4 var(--sans)}
+#fs .ctop b{font:500 19.9px/1.2 var(--serif)}
+#fs .ctop span{font:600 13.5px/1 var(--sans)}
+#fs .ct{font:500 19.9px/1.2 var(--serif)}
+#fs .cap{font:500 12.9px/1.35 var(--sans)}
+#fs .duo b small{font-size:15.2px}
+#fs .duo span{font:500 14.6px/1.3 var(--sans)}
+#fs .tl .ctop b{font-size:19.9px}
+#fs .mk{font:600 14.0px/1.3 var(--sans)}
+#fs .mk b{font-size:13.5px}
+#fs .ic2 .d small{font-size:15.2px}
+#fs .ic2 b{font:700 16.4px/1.2 var(--sans)}
+#fs .ic2 span{font:500 14.6px/1.3 var(--sans)}
+#fs .ic2 a{font:700 14.0px/1 var(--sans)}
+#fs .ic2 span.tg{font:700 12.3px/1 var(--sans)}
+#fs .links{font:700 15.8px/1 var(--sans)}
+#fs .cr>div em{font:500 12.3px/1.2 var(--sans)}
+#fs .cr.h .cn{font:700 14.0px/1.1 var(--sans)}
+#fs .cr.h small{font:500 11.7px/1.2 var(--sans)}
+#fs .cr.h>div:nth-child(2) .cn{font:500 22.2px/1 var(--serif)}
+#fs .cr>div:first-child{font:600 15.2px/1.25 var(--sans)}
+#fs .cr.h>div{font:600 13.5px/1.2 var(--sans)}
+#fs .cr.h>div:nth-child(2){font:500 21.1px/1 var(--serif)}
+#fs .num{font:500 18.7px/1 var(--serif)}
+#fs .fn{font:500 12.9px/1.4 var(--sans)}
+#fs .rc .n{font:700 14.0px/1 var(--sans)}
+#fs .rc .t b{font:500 25.7px/1.1 var(--serif)}
+#fs .rc .t span{font:500 15.2px/1.3 var(--sans)}
+#fs .ring small{font:700 11.1px/1 var(--sans)}
+#fs .rv q{font:400 17.5px/1.45 var(--sans)}
+#fs .rv .by{font-size:15.2px}
+#fs .rv .by i{font:500 15.2px/1 var(--serif)}
+#fs .rv .by span{font-size:14.0px}
+#fs .tm b{font:500 16.4px/1.2 var(--serif)}
+#fs .tm span{font:500 13.5px/1.2 var(--sans)}
+#fs .coa b{font:500 18.7px/1.2 var(--serif)}
+#fs .coa span{font:500 14.0px/1.3 var(--sans)}
+#fs .coa a{font:700 14.6px/1 var(--sans)}
+#fs .cv .tg{font:700 12.9px/1 var(--sans)}
+#fs .perday span{font:600 16.4px/1.25 var(--sans)}
+#fs .cline{font:600 16.4px/1.3 var(--sans)}
+#fs .cline i{font:700 12.9px/1 var(--sans)}
+#fs .inc span{font:600 14.0px/1 var(--sans)}
+#fs .fq summary{font:500 18.7px/1.3 var(--serif)}
+#fs .fq summary:after{font:400 25.7px/1 var(--sans)}
+#fs .fq p{font-size:16.4px}
+#fs .legal{font-size:12.9px}
+#fs .ic2 button{font:700 14.0px/1 var(--sans)}
+#fs .links button{font:700 15.8px/1 var(--sans)}
+#fs .rv blockquote{font:400 17.5px/1.5 var(--sans)}
+#fs .rv .by span{font-size:14.0px}
+#fs .rv .by span b{font-size:15.2px}
+#fs .dlg{font:400 17.0px/1.5 var(--sans)}
+#fs .dlg .sv{font-size:15.8px}
+#fs .dlg table{font-size:16.4px}
+#fs .dlg thead th{font-size:14.6px}
+#fs .dlg .oth{font-size:14.6px}
+#fs .glede{font-size:17.5px}
+#fs .gerr{font-size:15.2px}
+#fs .gfine{font-size:14.0px}
+#fs .gok{font:500 25.7px/1.2 var(--serif)}
+#fs .gno{font:600 15.2px/1 var(--sans)}
+#fs .w{max-width:1280px}
+#fs .sec{padding:56px 0}
+#fs .sec[style*="padding-top:0"]{padding-top:0}
+#fs .team{grid-template-columns:repeat(3,minmax(0,300px));gap:20px}
+#fs .tm b{font-size:21px}#fs .tm span{font-size:15px}
+#fs .legal{font-size:13px}
+}
+#fs .age{margin-top:12px;font:500 12px/1.3 var(--sans);color:var(--ink3);text-align:center}
+</style>
+
+<div id="fs" data-bf-end="2026-11-27T23:59:00+05:30">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="fs-chk" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="fs-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="fs-ship" viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.7"/><circle cx="17" cy="17.5" r="1.7"/></symbol>
+  <symbol id="fs-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></symbol>
+  <symbol id="fs-ret" viewBox="0 0 24 24"><path d="M4 12a8 8 0 108-8H8M8 4L5 7l3 3"/></symbol>
+  <symbol id="fs-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.4"/></symbol>
+  <symbol id="fs-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 002 3h10a2 2 0 002-3l-5-9V3M7.5 15h9"/></symbol>
+</svg><div class="bar">Student pricing from <b>₹649 a month</b> · Free shipping</div><section class="herog">
+  <div>
+    <div class="gal gal--whole"><div class="rail" data-gal><div class="slide"><img src="//savemybrain.in/cdn/shop/files/student-hero-sharpened.jpg?v=1795715116&width=800" srcset="//savemybrain.in/cdn/shop/files/student-hero-sharpened.jpg?v=1795715116&width=600 600w, //savemybrain.in/cdn/shop/files/student-hero-sharpened.jpg?v=1795715116&width=800 800w, //savemybrain.in/cdn/shop/files/student-hero-sharpened.jpg?v=1795715116&width=1100 1100w" sizes="(min-width: 900px) 50vw, 100vw" alt="Student studying with books and a focus. box" width="1100" height="1100" fetchpriority="high" style="object-position:50.0% 50.0%"></div><div class="slide"><img src="//savemybrain.in/cdn/shop/files/ads_2.0_23rd_Nov._1400_x_1400_px_1.png?v=1795497946&width=800" srcset="//savemybrain.in/cdn/shop/files/ads_2.0_23rd_Nov._1400_x_1400_px_1.png?v=1795497946&width=600 600w, //savemybrain.in/cdn/shop/files/ads_2.0_23rd_Nov._1400_x_1400_px_1.png?v=1795497946&width=800 800w, //savemybrain.in/cdn/shop/files/ads_2.0_23rd_Nov._1400_x_1400_px_1.png?v=1795497946&width=1100 1100w" sizes="(min-width: 900px) 50vw, 100vw" alt="" width="1100" height="1100" loading="lazy" style="object-position:50.0% 50.0%"></div><div class="slide"><img src="//savemybrain.in/cdn/shop/files/Untitled_Design_10.png?v=1795331883&width=800" srcset="//savemybrain.in/cdn/shop/files/Untitled_Design_10.png?v=1795331883&width=600 600w, //savemybrain.in/cdn/shop/files/Untitled_Design_10.png?v=1795331883&width=800 800w, //savemybrain.in/cdn/shop/files/Untitled_Design_10.png?v=1795331883&width=1100 1100w" sizes="(min-width: 900px) 50vw, 100vw" alt="" width="1100" height="1100" loading="lazy" style="object-position:50.0% 50.0%"></div><div class="slide"><img src="//savemybrain.in/cdn/shop/files/box-open.webp?v=1790937308&width=800" srcset="//savemybrain.in/cdn/shop/files/box-open.webp?v=1790937308&width=600 600w, //savemybrain.in/cdn/shop/files/box-open.webp?v=1790937308&width=800 800w, //savemybrain.in/cdn/shop/files/box-open.webp?v=1790937308&width=1100 1100w" sizes="(min-width: 900px) 50vw, 100vw" alt="" width="1100" height="1100" loading="lazy" style="object-position:50.0% 50.0%"></div><div class="slide"><img src="//savemybrain.in/cdn/shop/files/6_aa9e24b7-35fa-4471-b08d-33782a1f295d.png?v=1795331413&width=800" srcset="//savemybrain.in/cdn/shop/files/6_aa9e24b7-35fa-4471-b08d-33782a1f295d.png?v=1795331413&width=600 600w, //savemybrain.in/cdn/shop/files/6_aa9e24b7-35fa-4471-b08d-33782a1f295d.png?v=1795331413&width=800 800w, //savemybrain.in/cdn/shop/files/6_aa9e24b7-35fa-4471-b08d-33782a1f295d.png?v=1795331413&width=1100 1100w" sizes="(min-width: 900px) 50vw, 100vw" alt="" width="1100" height="1100" loading="lazy" style="object-position:50.0% 50.0%"></div><div class="slide"><img src="//savemybrain.in/cdn/shop/files/focus-supplement-facts-2048px.png?v=1794482165&width=800" srcset="//savemybrain.in/cdn/shop/files/focus-supplement-facts-2048px.png?v=1794482165&width=600 600w, //savemybrain.in/cdn/shop/files/focus-supplement-facts-2048px.png?v=1794482165&width=800 800w, //savemybrain.in/cdn/shop/files/focus-supplement-facts-2048px.png?v=1794482165&width=1100 1100w" sizes="(min-width: 900px) 50vw, 100vw" alt="" width="1100" height="1100" loading="lazy" style="object-position:50.0% 50.0%"></div></div>
+      <div class="gdots" aria-hidden="true"></div>
+    </div>
+    <div class="thumbs" data-thumbs><button type="button" aria-label="Show photo 1"><img src="//savemybrain.in/cdn/shop/files/student-hero-sharpened.jpg?v=1795715116&width=160" alt="" width="54" height="54" loading="lazy"></button><button type="button" aria-label="Show photo 2"><img src="//savemybrain.in/cdn/shop/files/ads_2.0_23rd_Nov._1400_x_1400_px_1.png?v=1795497946&width=160" alt="" width="54" height="54" loading="lazy"></button><button type="button" aria-label="Show photo 3"><img src="//savemybrain.in/cdn/shop/files/Untitled_Design_10.png?v=1795331883&width=160" alt="" width="54" height="54" loading="lazy"></button><button type="button" aria-label="Show photo 4"><img src="//savemybrain.in/cdn/shop/files/box-open.webp?v=1790937308&width=160" alt="" width="54" height="54" loading="lazy"></button><button type="button" aria-label="Show photo 5"><img src="//savemybrain.in/cdn/shop/files/6_aa9e24b7-35fa-4471-b08d-33782a1f295d.png?v=1795331413&width=160" alt="" width="54" height="54" loading="lazy"></button><button type="button" aria-label="Show photo 6"><img src="//savemybrain.in/cdn/shop/files/focus-supplement-facts-2048px.png?v=1794482165&width=160" alt="" width="54" height="54" loading="lazy"></button></div>
+  </div>
+
+  <div class="buy w"><h1>Prep is won on <span class="hl">ordinary days.</span></h1>
+    <ul class="ings">
+      <li><img src="https://cdn.shopify.com/s/files/1/0815/3042/1465/files/AaDu7LcoKZFF1cSbL9IOpA-AaDu7LcosOgHGDO5O2khWQ.jpg?v=1790746348&width=96" alt="" width="36" height="36"><span><b>Caffeine + L-theanine</b> for calm, smooth focus today</span></li>
+      <li><img src="https://cdn.shopify.com/s/files/1/0815/3042/1465/files/AaDu9Hgfy9dFr1dSXvasqQ-AaDu9HgfqWGTgfI03RQTVQ.jpg?v=1790746368&width=96" alt="" width="36" height="36"><span><b>BacoMind® Brahmi</b> for memory and recall over the months</span></li>
+      <li><img src="https://cdn.shopify.com/s/files/1/0815/3042/1465/files/AaDu7NBQfylVhXzJAKpGaQ-AaDu7NBQw-5314Z8wgLd1A.jpg?v=1790746347&width=96" alt="" width="36" height="36"><span><b>B6, B9, B12</b> to nourish your brain</span></li>
+    </ul>
+    <div class="rev"><span class="av" aria-hidden="true">PB</span><div><q>"I could concentrate for longer, and the afternoon crashes hit me less."</q><small>Pratham Bhutada, student</small><a class="more" href="#fs-reviews">Read more reviews →</a></div></div><form method="post" action="/cart/add" id="fs-form" accept-charset="UTF-8" class="fs-form" enctype="multipart/form-data" novalidate="novalidate"><input type="hidden" name="form_type" value="product" /><input type="hidden" name="utf8" value="✓" /><input type="hidden" name="id" value="51871958008025" data-vid>
+      <input type="hidden" name="quantity" value="1"><input type="hidden" name="return_to" value="/cart"><fieldset class="packs" id="fs-packs"><legend class="sr">Choose your pack</legend><label class="pk on">
+      <input type="radio" name="fs-pack" value="51871958008025" data-pay="749" data-save="350" data-t="1 month" data-d="25" checked><strong>1 month</strong>
+      <b>₹749</b>
+      <span class="mr"><s>₹1,099</s><i>32% off</i></span>
+      <span class="pd">₹25/day</span>
+    </label><label class="pk">
+      <input type="radio" name="fs-pack" value="51871958040793" data-pay="1,398" data-save="800" data-t="2 months" data-d="23"><strong>2 months</strong>
+      <b>₹699<small>/mo</small></b>
+      <span class="mr"><s>₹1,099</s><i>36% off</i></span>
+      <span class="pd">₹23/day</span>
+    </label><label class="pk">
+      <input type="radio" name="fs-pack" value="51871958073561" data-pay="1,947" data-save="1350" data-t="3 months" data-d="22"><em>best value · 12 weeks</em><strong>3 months</strong>
+      <b>₹649<small>/mo</small></b>
+      <span class="mr"><s>₹1,099</s><i>41% off</i></span>
+      <span class="pd">₹22/day</span>
+    </label></fieldset><button type="submit" class="btn" data-cta>Add to cart <i></i> <span data-cta-p>₹749</span></button><input type="hidden" name="product-id" value="10458669711577" /><input type="hidden" name="section-id" value="template--24769477083353__main" /></form><div class="assure">
+      <div><svg class="ic"><use href="#fs-lock"/></svg>Secure UPI<br>& cards</div>
+      <div><svg class="ic"><use href="#fs-ship"/></svg>Free shipping<br>across India</div>
+      <div><svg class="ic"><use href="#fs-ret"/></svg>Refund if<br>damaged</div>
+    </div>
+    <p class="age">Recommended for adults 18+</p>
+  </div>
+</section><div class="mq" aria-label="Formulated by doctors. Made in a WHO-GMP certified facility. FSSAI licensed. Lab-tested. Every dose on the label. 100% vegetarian."><div aria-hidden="true"><span>Formulated by doctors</span><span>Made in a WHO-GMP certified facility</span><span>FSSAI licensed</span><span>Lab-tested: heavy metals, assay, microbial</span><span>BacoMind®, a clinically studied extract</span><span>Every dose on the label</span><span>No proprietary blends</span><span>100% vegetarian capsules</span><span>Secure UPI and card checkout</span><span>Formulated by doctors</span><span>Made in a WHO-GMP certified facility</span><span>FSSAI licensed</span><span>Lab-tested: heavy metals, assay, microbial</span><span>BacoMind®, a clinically studied extract</span><span>Every dose on the label</span><span>No proprietary blends</span><span>100% vegetarian capsules</span><span>Secure UPI and card checkout</span></div></div><section class="sec">
+  <div class="w">
+    <span class="lbl">Sound familiar?</span>
+    <h2>Long hours at the desk.<br><span class="hl">Very little sticks.</span></h2>
+    <div class="pg"><div class="pc"><img src="//savemybrain.in/cdn/shop/files/photo-1756103714063-adca707650b5.jpg?v=1795635885&width=500" srcset="//savemybrain.in/cdn/shop/files/photo-1756103714063-adca707650b5.jpg?v=1795635885&width=360 360w, //savemybrain.in/cdn/shop/files/photo-1756103714063-adca707650b5.jpg?v=1795635885&width=500 500w, //savemybrain.in/cdn/shop/files/photo-1756103714063-adca707650b5.jpg?v=1795635885&width=700 700w" sizes="(min-width: 900px) 25vw, 50vw" alt="" width="500" height="590" loading="lazy" style="object-position:50.0% 50.0%"><span>10:40 am</span><p>Same page. Third read. Still blank.</p></div><div class="pc"><img src="//savemybrain.in/cdn/shop/files/student-late-night-scroll.jpg?v=1795716472&width=500" srcset="//savemybrain.in/cdn/shop/files/student-late-night-scroll.jpg?v=1795716472&width=360 360w, //savemybrain.in/cdn/shop/files/student-late-night-scroll.jpg?v=1795716472&width=500 500w, //savemybrain.in/cdn/shop/files/student-late-night-scroll.jpg?v=1795716472&width=700 700w" sizes="(min-width: 900px) 25vw, 50vw" alt="" width="500" height="590" loading="lazy" style="object-position:50.0% 50.0%"><span>11:15 am</span><p>"One reel." Back 40 minutes later.</p></div><div class="pc"><img src="//savemybrain.in/cdn/shop/files/photo-1699430245404-f01e874f3ba5.jpg?v=1795635886&width=500" srcset="//savemybrain.in/cdn/shop/files/photo-1699430245404-f01e874f3ba5.jpg?v=1795635886&width=360 360w, //savemybrain.in/cdn/shop/files/photo-1699430245404-f01e874f3ba5.jpg?v=1795635886&width=500 500w, //savemybrain.in/cdn/shop/files/photo-1699430245404-f01e874f3ba5.jpg?v=1795635886&width=700 700w" sizes="(min-width: 900px) 25vw, 50vw" alt="" width="500" height="590" loading="lazy" style="object-position:50.0% 50.0%"><span>3:30 pm</span><p>Post-lunch fog. Third chai.</p></div><div class="pc"><img src="//savemybrain.in/cdn/shop/files/My_Study_Space.jpg?v=1795459510&width=500" srcset="//savemybrain.in/cdn/shop/files/My_Study_Space.jpg?v=1795459510&width=360 360w, //savemybrain.in/cdn/shop/files/My_Study_Space.jpg?v=1795459510&width=500 500w, //savemybrain.in/cdn/shop/files/My_Study_Space.jpg?v=1795459510&width=700 700w" sizes="(min-width: 900px) 25vw, 50vw" alt="" width="500" height="590" loading="lazy" style="object-position:50.0% 50.0%"><span>10:00 pm</span><p>Revising last week like it's new.</p></div></div>
+    <div class="turn">
+      <p>It's not your discipline.<br><em>It's your attention.</em></p>
+      <small>And attention is something you can support, one day at a time.</small>
+    </div>
+  </div>
+</section><section class="sec dk">
+  <div class="w g2">
+    <div>
+      <span class="lbl">How it works</span>
+      <h2>Calm focus today.<br><span class="hl">Better recall</span> over the months.</h2>
+      <div class="duo">
+        <div><b>80<small>mg</small> + 40<small>mg</small></b><span>L-theanine with caffeine, the 2:1 pairing studied for attention</span></div>
+        <div><b>300<small>mg</small></b><span>BacoMind®, the dose used in a 12-week memory trial</span></div>
+      </div>
+    </div>
+    <div>
+      <div class="chart">
+        <b class="ct">Your focus, across a morning</b>
+        <div class="legend"><span class="lg"><i style="border-top:3px solid var(--blue)"></i>focus.</span><span class="lg" style="color:#E3A25B"><i style="border-top:2.5px dashed #E3A25B"></i>strong coffee</span></div>
+        <svg viewBox="0 0 340 170" style="margin-top:8px" role="img" aria-label="Illustration: strong coffee spikes then crashes, focus. rises gently and stays steady through the morning">
+          <defs><linearGradient id="fs-gf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CADEFE" stop-opacity=".35"/><stop offset="1" stop-color="#CADEFE" stop-opacity="0"/></linearGradient></defs>
+          <g stroke="rgba(243,240,234,.08)"><line x1="0" y1="30" x2="340" y2="30"/><line x1="0" y1="80" x2="340" y2="80"/><line x1="0" y1="130" x2="340" y2="130"/></g>
+          <path d="M0 140 C40 138 50 70 85 62 S150 56 200 58 S280 66 340 76 L340 150 L0 150Z" fill="url(#fs-gf)"/>
+          <path d="M0 140 C40 138 50 70 85 62 S150 56 200 58 S280 66 340 76" fill="none" stroke="#CADEFE" stroke-width="3" stroke-linecap="round"/>
+          <path d="M0 140 C25 138 35 20 60 18 S95 40 120 90 S170 140 210 128 S290 120 340 124" fill="none" stroke="#E3A25B" stroke-width="2.5" stroke-dasharray="5 5" stroke-linecap="round"/>
+          <circle cx="60" cy="18" r="4" fill="#E3A25B"/><text x="68" y="15" fill="#E3A25B" font-size="11" font-family="Public Sans,sans-serif" font-weight="700">jittery spike</text>
+          <text x="138" y="148" fill="#E3A25B" font-size="11" font-family="Public Sans,sans-serif" font-weight="700">the crash</text>
+          <text x="214" y="48" fill="#CADEFE" font-size="11" font-family="Public Sans,sans-serif" font-weight="700">steady, calm</text>
+          <g fill="rgba(243,240,234,.45)" font-size="10" font-family="Public Sans,sans-serif" font-weight="600"><text x="0" y="166">8 am</text><text x="104" y="166">10 am</text><text x="214" y="166">12 pm</text><text x="314" y="166">2 pm</text></g>
+        </svg>
+        <p class="cap">An illustration of how the formula is designed to feel, not measured data.</p>
+      </div>
+      <div class="tl">
+        <div class="ctop"><b>BacoMind® builds slowly</b><span style="color:rgba(243,240,234,.55)">12-week course</span></div>
+        <div class="weeks" aria-hidden="true"><i style="--a:0.12"></i><i style="--a:0.2"></i><i style="--a:0.28"></i><i style="--a:0.36"></i><i style="--a:0.44"></i><i style="--a:0.52"></i><i style="--a:0.6"></i><i style="--a:0.68"></i><i style="--a:0.76"></i><i style="--a:0.84"></i><i style="--a:0.92"></i><i style="--a:1.0"></i></div>
+        <div class="mk"><div><b>Day 1</b>Calm focus</div><div><b>Week 4</b>Building</div><div><b>Week 12</b>Full course</div></div>
+      </div>
+    </div>
+  </div>
+</section><section class="sec">
+  <div class="w">
+    <span class="lbl">What's inside</span>
+    <h2>Six ingredients.<br><span class="hl">Every dose shown.</span></h2>
+    <div class="rail ingr">
+      <div class="ic2 big"><img src="https://cdn.shopify.com/s/files/1/0815/3042/1465/files/AaDu9Hgfy9dFr1dSXvasqQ-AaDu9HgfqWGTgfI03RQTVQ.jpg?v=1790746368&width=200" alt="Brahmi leaves" width="92" height="92" loading="lazy"><div><span class="tg">hero ingredient</span><div class="d">300<small>mg</small></div><b>BacoMind® Brahmi</b><span>Memory and recall, studied over 12 weeks</span><a href="https://pubmed.ncbi.nlm.nih.gov/20590480/" target="_blank" rel="noopener">Read the trial ↗</a></div></div>
+      <div class="ic2"><img src="https://cdn.shopify.com/s/files/1/0815/3042/1465/files/AaDu7LcoKZFF1cSbL9IOpA-AaDu7LcosOgHGDO5O2khWQ.jpg?v=1790746348&width=140" alt="Green tea leaves" width="64" height="64" loading="lazy"><div class="d">80<small>mg</small></div><b>L-theanine</b><span>Calm attention</span><a href="https://pubmed.ncbi.nlm.nih.gov/18681988/" target="_blank" rel="noopener">Study ↗</a></div>
+      <div class="ic2"><img src="https://cdn.shopify.com/s/files/1/0815/3042/1465/files/AaDu7MGBqatgcTgDrinbpQ-AaDu7MGBtQ2iab2ouU2BSQ.jpg?v=1790746347&width=140" alt="Coffee beans" width="64" height="64" loading="lazy"><div class="d">40<small>mg</small></div><b>Natural caffeine</b><span>Gentle alertness</span><a href="https://pubmed.ncbi.nlm.nih.gov/20079786/" target="_blank" rel="noopener">Study ↗</a></div>
+      <div class="ic2"><img src="https://cdn.shopify.com/s/files/1/0815/3042/1465/files/AaDu7NBQfylVhXzJAKpGaQ-AaDu7NBQw-5314Z8wgLd1A.jpg?v=1790746347&width=140" alt="Vitamin B12" width="64" height="64" loading="lazy"><div class="d">2.2<small>mcg</small></div><b>Vitamin B12</b><span>Brain nutrition</span><button type="button" data-open="fs-facts">Details ↗</button></div>
+      <div class="ic2"><img src="https://cdn.shopify.com/s/files/1/0815/3042/1465/files/AaDu9IiRDwQvA5dmULFzIg-AaDu9IiRqpAwBN2sHOctpA.jpg?v=1790746369&width=140" alt="Vitamin B9" width="64" height="64" loading="lazy"><div class="d">300<small>mcg</small></div><b>Vitamin B9</b><span>Nervous system</span><button type="button" data-open="fs-facts">Details ↗</button></div>
+      <div class="ic2"><img src="https://cdn.shopify.com/s/files/1/0815/3042/1465/files/AaDu7OlAxIVGtKMUt1C-SQ-AaDu7OlAS7Nx9gMxF_O3Fg.jpg?v=1790746355&width=140" alt="Vitamin B6" width="64" height="64" loading="lazy"><div class="d">2<small>mg</small></div><b>Vitamin B6</b><span>Nervous system</span><button type="button" data-open="fs-facts">Details ↗</button></div>
+    </div>
+    <div class="swipe"><div class="prog"><i data-prog></i></div><span>Swipe →</span></div>
+    <div class="links"><button type="button" data-open="fs-facts">Supplement facts</button><a href="https://cdn.shopify.com/s/files/1/0815/3042/1465/files/2J26167_-_FOCUS_CAPSULES_WITH_MLT_1.pdf?v=1795460218" target="_blank" rel="noopener">Lab report (COA)</a></div>
+  </div>
+</section><section class="sec" style="padding-top:0">
+  <div class="w">
+    <span class="lbl">Why focus.</span>
+    <h2>Others do one job.<br><span class="hl">focus. does all three.</span></h2>
+    <div class="cmp" role="table" aria-label="focus. compared with caffeine-only and herbal-only products">
+      <div class="cr h" role="row"><div role="columnheader"><span class="sr">Benefit</span></div><div role="columnheader"><span class="cn">focus.</span><small>All three, one capsule</small></div><div role="columnheader"><span class="cn">Caffeine-only</span><small>Coffee, energy drinks</small></div><div role="columnheader"><span class="cn">Herbal-only</span><small>Ayurvedic blends</small></div></div>
+      <div class="cr" role="row"><div role="rowheader">Smooth, calm, non-jittery energy</div><div role="cell"><span class="y" aria-label="Yes"><svg class="ic"><use href="#fs-chk"/></svg></span></div><div role="cell"><span class="n" aria-label="No"><svg class="ic"><use href="#fs-x"/></svg></span><em>Jitters, crash</em></div><div role="cell"><span class="n" aria-label="No"><svg class="ic"><use href="#fs-x"/></svg></span><em>No quick lift</em></div></div>
+      <div class="cr" role="row"><div role="rowheader">Long-term cognitive wellness</div><div role="cell"><span class="y" aria-label="Yes"><svg class="ic"><use href="#fs-chk"/></svg></span></div><div role="cell"><span class="n" aria-label="No"><svg class="ic"><use href="#fs-x"/></svg></span></div><div role="cell"><span class="hf"></span><em>Rarely standardised</em></div></div>
+      <div class="cr" role="row"><div role="rowheader">Brain nutrition</div><div role="cell"><span class="y" aria-label="Yes"><svg class="ic"><use href="#fs-chk"/></svg></span></div><div role="cell"><span class="n" aria-label="No"><svg class="ic"><use href="#fs-x"/></svg></span></div><div role="cell"><span class="n" aria-label="No"><svg class="ic"><use href="#fs-x"/></svg></span></div></div>
+      <div class="cr" role="row"><div role="rowheader">Disclosed doses</div><div role="cell"><span class="y" aria-label="Yes"><svg class="ic"><use href="#fs-chk"/></svg></span></div><div role="cell"><span class="y" aria-label="Yes"><svg class="ic"><use href="#fs-chk"/></svg></span></div><div role="cell"><span class="hf"></span><em>Often hidden blends</em></div></div>
+    </div>
+  </div>
+</section><section class="sec" style="padding-top:0">
+  <div class="w">
+    <span class="lbl">The ritual</span>
+    <h2>Capsule. Phone away.<br><span class="hl">Lock in.</span></h2>
+    <div class="rail rit"><div class="rc"><img src="//savemybrain.in/cdn/shop/files/1000505996.png?v=1795291378&width=600" srcset="//savemybrain.in/cdn/shop/files/1000505996.png?v=1795291378&width=420 420w, //savemybrain.in/cdn/shop/files/1000505996.png?v=1795291378&width=600 600w, //savemybrain.in/cdn/shop/files/1000505996.png?v=1795291378&width=800 800w" sizes="(min-width: 900px) 33vw, 72vw" alt="" width="600" height="780" loading="lazy" style="object-position:50.0% 50.0%"><span class="n">Step 1</span><div class="t"><b>One capsule</b><span>With water, before you start.</span></div></div><div class="rc"><img src="//savemybrain.in/cdn/shop/files/box-open.webp?v=1790937308&width=600" srcset="//savemybrain.in/cdn/shop/files/box-open.webp?v=1790937308&width=420 420w, //savemybrain.in/cdn/shop/files/box-open.webp?v=1790937308&width=600 600w, //savemybrain.in/cdn/shop/files/box-open.webp?v=1790937308&width=800 800w" sizes="(min-width: 900px) 33vw, 72vw" alt="" width="600" height="780" loading="lazy" style="object-position:50.0% 50.0%"><span class="n">Step 2</span><div class="t"><b>Phone in the box</b><span>The box your capsules come in.</span></div></div><div class="rc"><img src="//savemybrain.in/cdn/shop/files/photo-1768501324377-879ba189d346.jpg?v=1795635885&width=600" srcset="//savemybrain.in/cdn/shop/files/photo-1768501324377-879ba189d346.jpg?v=1795635885&width=420 420w, //savemybrain.in/cdn/shop/files/photo-1768501324377-879ba189d346.jpg?v=1795635885&width=600 600w, //savemybrain.in/cdn/shop/files/photo-1768501324377-879ba189d346.jpg?v=1795635885&width=800 800w" sizes="(min-width: 900px) 33vw, 72vw" alt="" width="600" height="780" loading="lazy" style="object-position:50.0% 50.0%"><span class="n">Step 3</span><div class="t"><b>Lock in</b><span>Just you and the page.</span></div></div></div>
+    <div class="swipe"><div class="prog"><i data-prog></i></div><span>Swipe →</span></div>
+  </div>
+</section><section class="sec dk" id="fs-reviews">
+  <div class="w">
+    <span class="lbl">From students</span>
+    <h2>What they <span class="hl">noticed.</span></h2>
+    <div class="rail revs">
+      <figure class="rv" style="background:var(--blue2)"><p class="big">"Concentrate for longer."</p><blockquote>I could concentrate for longer without losing focus, and the afternoon crashes hit me less.</blockquote><figcaption class="by"><i>PB</i><span><b>Pratham Bhutada</b>Student</span></figcaption></figure>
+      <figure class="rv" style="background:#E6F2EA"><p class="big">"Brain fog reduced."</p><blockquote>My brain fog reduced and I felt more mentally present. I could concentrate for longer.</blockquote><figcaption class="by"><i>T</i><span><b>Tanay</b>Student</span></figcaption></figure>
+      <figure class="rv" style="background:var(--card)"><p class="big">"Crashes felt milder."</p><blockquote>Those afternoon energy crashes felt milder, or just came less often.</blockquote><figcaption class="by"><i>AC</i><span><b>Arsh Choudhary</b>Student</span></figcaption></figure>
+      <figure class="rv" style="background:var(--blue2)"><p class="big">"Fog eased."</p><blockquote>The brain fog eased and I felt more mentally present.</blockquote><figcaption class="by"><i>PD</i><span><b>Prajwal Darak</b>Student</span></figcaption></figure>
+    </div>
+    <div class="swipe"><div class="prog"><i data-prog></i></div><span>Swipe →</span></div>
+    <p class="cap" style="margin-top:12px">Early testers. Individual experiences vary.</p>
+  </div>
+</section><section class="sec">
+  <div class="w">
+    <span class="lbl">Who's behind it</span>
+    <h2>Formulated by doctors.<br><span class="hl">Tested by a lab.</span></h2>
+    <div class="team"><div class="tm"><img src="//savemybrain.in/cdn/shop/files/wmremove-transformed.jpg?v=1791267450&width=360" alt="Dr. Annie Jain" width="360" height="400" loading="lazy" style="object-position:50.0% 50.0%"><b>Dr. Annie Jain</b><span>Founder</span></div><div class="tm"><img src="//savemybrain.in/cdn/shop/files/wmremove-transformed_2.png?v=1791267659&width=360" alt="Dr. Shuchi Arora" width="360" height="400" loading="lazy" style="object-position:50.0% 50.0%"><b>Dr. Shuchi Arora</b><span>Formulation scientist</span></div><div class="tm"><img src="//savemybrain.in/cdn/shop/files/wmremove-transformed_1.png?v=1791267685&width=360" alt="Swayam Loya" width="360" height="400" loading="lazy" style="object-position:50.0% 50.0%"><b>Swayam Loya</b><span>Pharmacist, entrepreneur in residence</span></div></div><div class="coa"><span class="seal"><svg class="ic"><use href="#fs-flask"/></svg></span><div><b>Lab report, public</b><span>Heavy metals · assay · microbial</span></div><a href="https://cdn.shopify.com/s/files/1/0815/3042/1465/files/2J26167_-_FOCUS_CAPSULES_WITH_MLT_1.pdf?v=1795460218" target="_blank" rel="noopener">View COA</a></div></div>
+</section><section class="sec dk">
+  <div class="w g2">
+    <div>
+      <span class="lbl">The 12-week course</span>
+      <h2>One prep season.<br><span class="hl">One capsule a day.</span></h2>
+    </div>
+    <div class="course">
+      <div class="cv"><span class="tg">best value</span><img src="//savemybrain.in/cdn/shop/files/focus-box-cutout.png?v=1795635893&width=240" alt="" width="80" height="149" loading="lazy"><img src="//savemybrain.in/cdn/shop/files/focus-box-cutout.png?v=1795635893&width=240" alt="" width="80" height="149" loading="lazy"><img src="//savemybrain.in/cdn/shop/files/focus-box-cutout.png?v=1795635893&width=240" alt="" width="80" height="149" loading="lazy"></div>
+      <div class="cbody">
+        <div class="perday"><b><small>₹</small>22</b><span>a day,<br>for 12 weeks</span></div>
+        <div class="cline"><span>3 months · 90 capsules</span><span><s>₹3,297</s>₹1,947</span></div>
+        <div class="inc"><span>₹649 a month</span><span>40% off</span><span>Free shipping</span></div>
+        <button type="button" class="btn" data-pick="51871958073561">Start my 12 weeks <i></i> ₹1,947</button>
+      </div>
+    </div>
+  </div>
+</section><section class="sec guide">
+  <div class="w">
+    <div class="gcard">
+      <div class="gcov" aria-hidden="true"><i></i><i></i><div><span>save my brain.</span><b>Use it,<br>or lose it.</b><em>Eight habits, each backed by published research.</em><small>3 pages · PDF</small></div></div>
+      <div class="gbody">
+        <span class="lbl">Free guide</span>
+        <h2>Use it, <span class="hl">or lose it.</span></h2>
+        <p class="glede">Eight small, research-backed habits for a clearer, less foggy brain. Three pages, free.</p>
+        <form class="gform" data-guide-form data-hs-do-not-collect="true" novalidate>
+          <div class="gfield"><input type="email" name="email" inputmode="email" autocomplete="email" placeholder="Your email" aria-label="Your email" required><button type="submit" class="btn">Send me the guide</button></div>
+          <p class="gerr" role="alert" aria-live="polite"></p>
+          <p class="gfine">By signing up you agree to receive emails from save my brain.</p>
+        </form>
+        <div class="gdone" hidden><p class="gok">It's yours.</p><a class="btn" href="#" target="_blank" rel="noopener" data-guide-link>Download the guide</a></div>
+      </div>
+    </div>
+  </div>
+</section><section class="sec">
+  <div class="w g2" style="align-items:start">
+    <div><span class="lbl">Questions</span><h2>Good to know.</h2></div>
+    <div class="fq">
+      <details open><summary>When do I take it?</summary><p>One capsule with water, ideally after breakfast and before you start studying. Take it before 2 pm.</p></details>
+      <details><summary>Can I still have chai or coffee?</summary><p>Yes, in moderation. One capsule has 40 mg caffeine, less than half a cup of brewed coffee.</p></details>
+      <details><summary>Exam in 3 weeks. Worth starting?</summary><p>Calm focus from day one. Memory support builds over weeks 4 to 12. Don't start anything new in the last few days before an exam.</p></details>
+      <details><summary>Is it habit-forming?</summary><p>No. Nothing in it needs a bigger dose over time, and you can stop whenever you like.</p></details>
+      <details><summary>I take medicines. Is it safe?</summary><p>Check with your doctor first, especially if you are sensitive to caffeine.</p></details>
+      <details><summary>I'm under 18.</summary><p>focus. is made for adults 18 and over.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="end"><img src="//savemybrain.in/cdn/shop/files/My_Study_Space.jpg?v=1795459510&width=1200" srcset="//savemybrain.in/cdn/shop/files/My_Study_Space.jpg?v=1795459510&width=700 700w, //savemybrain.in/cdn/shop/files/My_Study_Space.jpg?v=1795459510&width=1200 1200w, //savemybrain.in/cdn/shop/files/My_Study_Space.jpg?v=1795459510&width=1800 1800w" sizes="100vw" alt="" width="1200" height="800" loading="lazy"><div class="w">
+    <h2>The next ordinary day <em>is tomorrow.</em></h2>
+    <a class="btn" href="#fs-packs">Choose my pack <i></i> from ₹649/mo</a>
+  </div>
+</section>
+<div class="legal">Contains natural caffeine (40 mg per capsule). For adults 18+. Not recommended for children, pregnant or lactating women, or people sensitive to caffeine. A nutraceutical, not a medicine. FSSAI Lic. 11526998000585.</div>
+
+<div class="sticky" data-sticky aria-hidden="true"><div><b data-st-p>₹749</b><span data-st-t>1 month · ₹25/day</span></div><a class="btn" href="#fs-packs" tabindex="-1">Add to cart</a></div><dialog class="dlg" id="fs-facts" aria-labelledby="fs-facts-h">
+  <button type="button" class="dx" data-close aria-label="Close"><svg class="ic"><use href="#fs-x"/></svg></button>
+  <h3 id="fs-facts-h">Supplement facts</h3>
+  <p class="sv">Serving size: 1 capsule. Servings per jar: 30.</p>
+  <table>
+    <thead><tr><th>Per capsule</th><th>Amount</th></tr></thead>
+    <tbody>
+      <tr><th>BacoMind® (Bacopa monnieri extract)</th><td>300 mg</td></tr>
+      <tr><th>L-theanine</th><td>80 mg</td></tr>
+      <tr><th>Natural caffeine</th><td>40 mg</td></tr>
+      <tr><th>Vitamin B6 (pyridoxine hydrochloride)</th><td>2 mg</td></tr>
+      <tr><th>Folic acid (176.47 mcg)</th><td>300 mcg DFE</td></tr>
+      <tr><th>Vitamin B12 (cyanocobalamin)</th><td>2.2 mcg</td></tr>
+    </tbody>
+  </table>
+  <p class="oth"><strong>Other ingredients:</strong> starch (INS 1400), dicalcium phosphate (INS 341(ii)), talc (INS 553(iii)), magnesium stearate of vegetable origin (INS 470(iii)), sodium benzoate (INS 211), HPMC capsule shell (INS 464). No gelatin. No colours.</p>
+  <p class="oth">Not for medicinal use. Contains caffeine. Not recommended for children, pregnant or lactating women, or people sensitive to caffeine.</p>
+</dialog>
+</div>
+
+<script>
+(function(){
+  var root=document.getElementById('fs');if(!root)return;
+  var $=function(q,c){return (c||root).querySelector(q)},$$=function(q,c){return [].slice.call((c||root).querySelectorAll(q))};
+  /* packs */
+  var vid=$('[data-vid]'),ctaP=$('[data-cta-p]'),stP=$('[data-st-p]'),stT=$('[data-st-t]');
+  function pick(r){
+    $$('.pk').forEach(function(l){l.classList.toggle('on',l.contains(r))});
+    vid.value=r.value;var bs=$('[data-bf-save]');if(bs)bs.innerHTML='<b>Black Friday price.</b> You save ₹'+(+r.dataset.save).toLocaleString('en-IN')+' on '+r.dataset.t+'.';ctaP.textContent='₹'+r.dataset.pay;stP.textContent='₹'+r.dataset.pay;stT.textContent=r.dataset.t+' · ₹'+r.dataset.d+'/day';
+  }
+  $$('.pk input').forEach(function(r){r.addEventListener('change',function(){pick(r)})});
+  var c0=$('.pk input:checked');if(c0&&$('[data-bf-save]'))pick(c0);
+  var BFE=Date.parse(root.getAttribute('data-bf-end')||''),bts=$$('[data-bf-timer]'),btws=$$('[data-bf-tw]');
+  function pad(n){return n<10?'0'+n:''+n}
+  function bfTick(){if(!bts.length||isNaN(BFE))return;var ms=BFE-Date.now(),over=ms<=0,t='';
+    if(!over){var h=Math.floor(ms/36e5),mi=Math.floor(ms%36e5/6e4),sc=Math.floor(ms%6e4/1e3);t=h>=48?Math.floor(h/24)+'d '+(h%24)+'h':pad(h)+'h '+pad(mi)+'m '+pad(sc)+'s'}
+    bts.forEach(function(e){e.textContent=t});btws.forEach(function(e){e.hidden=over})}
+  bfTick();if(bts.length&&!isNaN(BFE))setInterval(bfTick,1000);
+  $$('[data-pick]').forEach(function(b){b.addEventListener('click',function(){
+    var r=$('.pk input[value="'+b.dataset.pick+'"]');if(!r)return;r.checked=true;pick(r);
+    $('#fs-packs').scrollIntoView({behavior:'smooth',block:'center'});
+  })});
+  $('#fs-form').addEventListener('submit',function(){
+    try{window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'focus_student_add_to_cart',pack:($('.pk.on strong')||{}).textContent})}catch(e){}
+    try{if(window.fbq)fbq('track','AddToCart',{content_name:'focus. student pack'})}catch(e){}
+  });
+  /* rails: progress bars and gallery dots, set up after first paint */
+  function initRails(){
+    $$('.rail').forEach(function(r){
+      var wrap=r.parentNode,bar=wrap.querySelector('[data-prog]');
+      if(r.hasAttribute('data-gal')){
+        var dots=$('.gdots'),th=$$('[data-thumbs] button'),n=r.children.length;
+        if(n<2){dots.style.display='none'}else{for(var i=0;i<n;i++)dots.appendChild(document.createElement('i'))}
+        var mark=function(){var k=Math.round(r.scrollLeft/(r.clientWidth||1));$$('i',dots).forEach(function(d,j){d.classList.toggle('on',j===k)});th.forEach(function(t,j){t.classList.toggle('on',j===k)})};
+        th.forEach(function(t,j){t.addEventListener('click',function(){r.scrollTo({left:j*r.clientWidth,behavior:'smooth'})})});
+        r.addEventListener('scroll',mark,{passive:true});mark();return;
+      }
+      if(!bar)return;
+      var upd=function(){var m=r.scrollWidth-r.clientWidth;var w=r.clientWidth/r.scrollWidth*100;bar.style.width=w+'%';bar.style.left=(m>0?r.scrollLeft/m*(100-w):0)+'%'};
+      r.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);upd();
+    });
+  }
+  if(window.requestAnimationFrame){requestAnimationFrame(function(){setTimeout(initRails,0)})}else{initRails()}
+  /* sticky bar: shows once the buy button scrolls away */
+  var st=$('[data-sticky]'),cta=$('[data-cta]');
+  if(st&&cta&&'IntersectionObserver' in window){
+    new IntersectionObserver(function(e){var past=!e[0].isIntersecting&&e[0].boundingClientRect.top<0;st.classList.toggle('show',past);st.setAttribute('aria-hidden',past?'false':'true')}).observe(cta);
+  }
+  /* free guide: HubSpot form submit, shared by the section and the pop-up */var G={portal:"245955588",form:"2f51af3c-3729-4e9b-a849-36f614002d33",pdf:"https:\/\/cdn.shopify.com\/s\/files\/1\/0815\/3042\/1465\/files\/Use_it_or_lose_it_a_brain_guide_for_the_AI_age.pdf?v=1794892277"},GK='smb_guide';
+  var gget=function(){try{return JSON.parse(localStorage.getItem(GK)||'{}')}catch(e){return {}}};
+  var gset=function(o){try{var c=gget();for(var k in o)c[k]=o[k];localStorage.setItem(GK,JSON.stringify(c))}catch(e){}};
+  function gtrack(n){
+    try{window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:n,lead_magnet:'use_it_or_lose_it'})}catch(e){}
+    try{if(window.gtag)gtag('event',n,{lead_magnet:'use_it_or_lose_it'})}catch(e){}
+    try{if(n==='guide_signup'&&window.fbq)fbq('track','Lead',{content_name:'Use it, or lose it guide'})}catch(e){}
+  }
+  function gdone(){
+    $$('[data-guide-form]').forEach(function(f){f.hidden=true;var d=f.nextElementSibling;if(d){d.hidden=false;var a=d.querySelector('[data-guide-link]');if(a)a.href=G.pdf}});
+  }
+  if(gget().done)gdone();
+  $$('[data-guide-form]').forEach(function(f){
+    var em=f.querySelector('input[type=email]'),er=f.querySelector('.gerr'),b=f.querySelector('button[type=submit]');
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var v=(em.value||'').trim();
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){er.textContent='Please enter a valid email address.';em.setAttribute('aria-invalid','true');em.focus();return}
+      em.removeAttribute('aria-invalid');er.textContent='';b.disabled=true;b.textContent='Sending…';
+      var hk=(document.cookie.match(/(?:^|; )hubspotutk=([^;]+)/)||[])[1];
+      var body={fields:[{objectTypeId:'0-1',name:'email',value:v}],context:{pageUri:location.href,pageName:document.title}};
+      if(hk)body.context.hutk=hk;
+      var send=function(n){
+        return fetch('https://api.hsforms.com/submissions/v3/integration/submit/'+G.portal+'/'+G.form,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
+        .then(function(r){
+          if(r.ok)return true;
+          return r.json().catch(function(){return {}}).then(function(j){
+            var t=JSON.stringify(j||{});
+            if(/INVALID_EMAIL|BLOCKED_EMAIL/.test(t))throw new Error('email');
+            if(n<1)return send(n+1);
+            throw new Error('server');
+          });
+        },function(){if(n<1)return send(n+1);throw new Error('network')});
+      };
+      send(0).then(function(){
+        gset({done:true,at:Date.now()});gtrack('guide_signup');gdone();
+      }).catch(function(x){
+        b.disabled=false;b.textContent='Send me the guide';
+        er.textContent=x&&x.message==='email'?'That email address doesn\'t look right. Please check it.':'Something went wrong. Please try again in a moment.';
+      });
+    });
+  });/* dialogs */
+  $$('[data-open]').forEach(function(b){b.addEventListener('click',function(){var d=document.getElementById(b.dataset.open);if(d&&d.showModal)d.showModal()})});
+  $$('dialog').forEach(function(d){d.addEventListener('click',function(e){if(e.target===d||e.target.closest('[data-close]'))d.close()})});
+})();
+</script>
+
+
+</section></main><!-- BEGIN sections: footer-group -->
+<section id="shopify-section-sections--24769472790745__custom_liquid_UFBmGK" class="shopify-section shopify-section-group-footer-group section"><style data-shopify>.section-sections--24769472790745__custom_liquid_UFBmGK-padding {
+    padding-top: calc(0px * 0.75);
+    padding-bottom: calc(0px  * 0.75);
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-sections--24769472790745__custom_liquid_UFBmGK-padding {
+      padding-top: 0px;
+      padding-bottom: 0px;
+    }
+  }</style><div class="color-scheme-1 gradient">
+  <div class="section-sections--24769472790745__custom_liquid_UFBmGK-padding">
+    
+  </div>
+</div>
+
+
+</section><div id="shopify-section-sections--24769472790745__smb_footer_7GeYKc" class="shopify-section shopify-section-group-footer-group section-smb-footer"><style>
+.shopify-section:has(.smbf){margin:0!important;padding:0!important;background:#14102C!important}
+.smbf{--ink:#251E4C;--on:#FDF8F6;--on-2:rgba(253,248,246,.82);--on-3:rgba(253,248,246,.66);--line:rgba(253,248,246,.18);
+  --serif:'IBM Plex Serif',Georgia,'Times New Roman',serif;--sans:'Public Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  position:relative;overflow:hidden;background-color:#14102C;background-size:cover;background-position:var(--fpos,60% 45%);background-repeat:no-repeat;
+  color:var(--on);font:400 15.5px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+/* the theme adds letter-spacing and capitals to text; keep this footer clean */
+.smbf,.smbf *{letter-spacing:0!important;text-transform:none!important}
+.smbf *,.smbf *:before,.smbf *:after{box-sizing:border-box}
+.smbf :is(p,ul,li,h3){margin:0;padding:0;list-style:none}
+.smbf a{color:inherit;text-decoration:none}
+.smbf :focus-visible{outline:2px solid currentColor;outline-offset:3px}
+/* optional shade (0 = none), set in the theme editor */
+.smbf:before{content:'';position:absolute;inset:0;background:#14102C;opacity:var(--shade,0);pointer-events:none}
+.smbf-w{position:relative;width:min(1200px,calc(100% - 64px));margin-inline:auto}
+.smbf-top{display:flex;align-items:flex-end;justify-content:space-between;gap:32px 48px;flex-wrap:wrap;padding:88px 0 56px}
+.smbf-logo{display:block;font:400 40px/1.05 var(--serif);color:var(--on)}
+.smbf-tag{margin-top:12px;color:var(--on-2);font-size:16.5px;max-width:420px}
+.smbf-act{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.smbf-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:12px;background:var(--on);color:var(--ink)!important;font:600 16px/1 var(--sans);transition:opacity .2s}
+.smbf-btn:hover{opacity:.9}
+.smbf-btn svg{width:17px;height:17px}
+.smbf-mail{color:var(--on-2)}
+.smbf-mail a{color:var(--on);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.smbf-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 32px;padding:48px 0 56px;border-top:1px solid var(--line)}
+.smbf-col h3{font:500 17px/1.3 var(--serif);color:var(--on);margin-bottom:16px}
+.smbf-col li+li{margin-top:10px}
+.smbf-col a{color:var(--on-2);transition:color .2s}
+.smbf-col a:hover{color:var(--on);text-decoration:underline;text-underline-offset:4px}
+.smbf-social{display:flex;flex-wrap:wrap;gap:10px}
+.smbf-social a{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);color:var(--on-2);background:rgba(20,16,44,.25);transition:all .2s}
+.smbf-social a:hover{color:var(--on);border-color:var(--on)}
+.smbf-social svg{width:17px;height:17px}
+.smbf-legal{display:flex;justify-content:space-between;align-items:center;gap:10px 32px;flex-wrap:wrap;padding:22px 0 30px;border-top:1px solid var(--line);color:var(--on-3);font-size:15px}
+.smbf-legal ul{display:flex;flex-wrap:wrap;gap:6px 22px}
+.smbf-legal a:hover{color:var(--on)}
+.smbf-disc{width:100%;color:var(--on-3);font-size:15px}
+@media (max-width:900px){
+  .smbf{background-image:var(--fbg-m)!important;background-position:var(--fpos-m,55% 40%)}
+  .smbf-w{width:calc(100% - 40px)}
+  .smbf-top{padding:56px 0 40px;align-items:flex-start}
+  .smbf-logo{font-size:32px}
+  .smbf-act{width:100%}
+  .smbf-btn{width:100%}
+  .smbf-cols{grid-template-columns:1fr 1fr;gap:32px 20px;padding:36px 0 40px}
+  .smbf-legal{flex-direction:column;align-items:flex-start;padding:20px 0 26px}
+}
+</style>
+
+<footer class="smbf smbf-lz" aria-label="Footer" style="--shade:0.4;background-image:url('//savemybrain.in/cdn/shop/files/save-my-brain-hero-4480x2000.jpg?v=1794505376&width=2400');--fpos:60% 45%;--fpos-m:75% 50%;--fbg-m:url('//savemybrain.in/cdn/shop/files/save-my-brain-hero-4480x2000.jpg?v=1794505376&width=1400')">
+  <div class="smbf-w">
+    <div class="smbf-top">
+      <div>
+        <a class="smbf-logo" href="/">save my brain.</a>
+        <p class="smbf-tag">Nootropics and tools for focus, clarity and calm energy.</p>
+      </div>
+      <div class="smbf-act">
+        <a class="smbf-btn" href="/products/focus">Shop focus.<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <p class="smbf-mail">Questions? <a href="mailto:supportsavemybrain@gmail.com">supportsavemybrain@gmail.com</a></p>
+      </div>
+    </div>
+    <nav class="smbf-cols" aria-label="Footer links">
+      <div class="smbf-col"><h3>Explore</h3><ul>
+        <li><a href="/products/focus">Shop focus.</a></li>
+        <li><a href="/pages/ingredients">Ingredients</a></li>
+        <li><a href="/pages/bacomind">BacoMind®</a></li>
+      </ul></div>
+      <div class="smbf-col"><h3>Free tools</h3><ul>
+        <li><a href="/pages/brain-quiz">Brain quiz</a></li>
+        <li><a href="/pages/memory-challenge">Cognitive Challenge</a></li>
+        <li><a href="https://play.google.com/store/apps/details?id=com.savemybrain.app" target="_blank" rel="noopener">save my focus. app</a></li>
+      </ul></div>
+      <div class="smbf-col"><h3>Company</h3><ul>
+        <li><a href="/pages/about-us">About us</a></li>
+        <li><a href="/pages/digital-wellbeing-consultation">Consultation</a></li>
+        <li><a href="/pages/resources">Resources</a></li>
+      </ul></div>
+      <div class="smbf-col"><h3>Follow us</h3>
+        <div class="smbf-social">
+        <a href="https://www.instagram.com/savingmybrain/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://www.youtube.com/@DoctorSaveMyBrain" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-3.8 31 31 0 0 0-.4-3.8Z"/><path d="m10 15 5-3-5-3z" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://x.com/SaveMyBrain4you" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.7 3h3.1l-6.8 7.7 8 10.3h-6.3l-4.9-6.3L5.2 21H2.1l7.2-8.3L1.6 3h6.4l4.4 5.8Zm-1.1 16.2h1.7L7.1 4.7H5.2Z"/></svg></a>
+        <a href="https://www.linkedin.com/company/savemybrain/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3Zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4Z"/></svg></a>
+        <a href="https://www.facebook.com/profile.php?id=61592871294557" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4A21 21 0 0 0 15.3 4.3c-2.3 0-3.9 1.4-3.9 4v2.2H8.8v3h2.6V21Z"/></svg></a>
+      </div>
+      </div>
+    </nav>
+    <div class="smbf-legal">
+      <p>© 2026 save my brain.</p>
+      <ul>
+        <li><a href="/policies/privacy-policy">Privacy</a></li>
+        <li><a href="/policies/terms-of-service">Terms</a></li>
+        <li><a href="/policies/shipping-policy">Shipping</a></li>
+        <li><a href="/policies/refund-policy">Refunds</a></li>
+      </ul>
+      <p class="smbf-disc">Nutraceuticals, not medicines. Not intended to diagnose, treat, cure or prevent any disease.</p>
+    </div>
+  </div>
+</footer>
+
+</div>
+<!-- END sections: footer-group -->
+
+    <ul hidden>
+      <li id="a11y-refresh-page-message">Choosing a selection results in a full page refresh.</li>
+      <li id="a11y-new-window-message">Opens in a new window.</li>
+    </ul>
+
+    <script>
+      window.shopUrl = 'https://savemybrain.in';
+      window.routes = {
+        cart_add_url: '/cart/add',
+        cart_change_url: '/cart/change',
+        cart_update_url: '/cart/update',
+        cart_url: '/cart',
+        predictive_search_url: '/search/suggest',
+      };
+
+      window.cartStrings = {
+        error: `There was an error while updating your cart. Please try again.`,
+        quantityError: `You can only add [quantity] of this item to your cart.`,
+      };
+
+      window.variantStrings = {
+        addToCart: `Add to cart`,
+        soldOut: `Sold out`,
+        unavailable: `Unavailable`,
+        unavailable_with_option: `[value] - Unavailable`,
+      };
+
+      window.quickOrderListStrings = {
+        itemsAdded: `[quantity] items added`,
+        itemAdded: `[quantity] item added`,
+        itemsRemoved: `[quantity] items removed`,
+        itemRemoved: `[quantity] item removed`,
+        viewCart: `View cart`,
+        each: `[money]/ea`,
+        min_error: `This item has a minimum of [min]`,
+        max_error: `This item has a maximum of [max]`,
+        step_error: `You can only add this item in increments of [step]`,
+      };
+
+      window.accessibilityStrings = {
+        imageAvailable: `Image [index] is now available in gallery view`,
+        shareSuccess: `Link copied to clipboard`,
+        pauseSlideshow: `Pause slideshow`,
+        playSlideshow: `Play slideshow`,
+        recipientFormExpanded: `Gift card recipient form expanded`,
+        recipientFormCollapsed: `Gift card recipient form collapsed`,
+        countrySelectorSearchCount: `[count] countries/regions found`,
+      };
+    </script><script src="//savemybrain.in/cdn/shop/t/21/assets/predictive-search.js?v=57209189334897115771796155640" defer="defer"></script><style> @media (max-width: 900px) {/* Waitlist page: show the whole square photo */ #sm .sm-g-track, #sm .sm-g-slide {aspect-ratio: 1 / 1 !important; } /* Homepage "First formula" photo: taller box for the tall jar photo */ #smh .hm-focus-media {aspect-ratio: 4 / 5 !important; }} </style>
+<div id="shopify-block-AeXVNeFFXTDJQeW0xa__9278379683843197553" class="shopify-block shopify-app-block"><script>
+  window.AppointoProductObject = {"shop_id":132742,"product_details":[{"handle":"digital-wellbeing-consultation-with-dr-kruti","id":"gid:\/\/shopify\/Product\/9755654521049","activate":true,"show_widget":true}],"locale_values":{"de":{"addToCart":"In den Warenkorb","loadingCalendar":"Kalender wird geladen"},"it":{"addToCart":"Aggiungi al carrello","loadingCalendar":"Caricamento calendario"},"tr":{"addToCart":"Sepete Ekle","loadingCalendar":"Takvim Yükleniyor"},"pl":{"addToCart":"Dodaj do koszyka","loadingCalendar":"Ładowanie kalendarza"},"sk":{"addToCart":"Pridať do košíka","loadingCalendar":"Načítava sa kalendár"},"et":{"addToCart":"Lisa ostukorvi","loadingCalendar":"Laeb kalendrit"},"vi":{"addToCart":"Thêm vào giỏ hàng","loadingCalendar":"Đang tải lịch"},"cs":{"addToCart":"Přidat do košíku","loadingCalendar":"Načítání kalendáře"},"et-EE":{"addToCart":"Lisa ostukorvi","loadingCalendar":"Laeb kalendrit"},"lv":{"addToCart":"Pievienot groziņam","loadingCalendar":"Lādē kalendāru"},"fi":{"addToCart":"Lisää ostoskoriin","loadingCalendar":"Ladataan kalenteria"},"is":{"addToCart":"Bæta við körfu","loadingCalendar":"Hleður dagatal"},"ar":{"addToCart":"اضف الى عربة التسوق","loadingCalendar":"تحميل التقويم"},"bg":{"addToCart":"Добавяне към Количката","loadingCalendar":"Календарът се зарежда"},"pt":{"addToCart":"Adicionar ao carrinho","loadingCalendar":"Carregando calendário"},"nl":{"addToCart":"BOEK DEZE SESSIE","loadingCalendar":"Kalender laden"},"sl":{"addToCart":"Dodaj v voziček","loadingCalendar":"Nalaganje koledarja"},"zh-tw":{"addToCart":"加入購物車","loadingCalendar":"加载日历"},"en":{"addToCart":"Add to Cart","loadingCalendar":"Loading Calendar"},"da":{"addToCart":"Tilføj til kurv","loadingCalendar":"Indlæser kalender"},"ms":{"addToCart":"Tambah ke Troli","loadingCalendar":"Memuatkan Kalendar"},"no":{"addToCart":"Legg i handlekurv","loadingCalendar":"Laster kalender"},"hu":{"addToCart":"Kosárba helyezés","loadingCalendar":"Naptár betöltése"},"ca":{"addToCart":"Afegeix a la cistella","loadingCalendar":"S'està carregant el calendari"},"id":{"addToCart":"Masukkan ke keranjang","loadingCalendar":"Memuat Kalender"},"ja":{"addToCart":"カートに入れる","loadingCalendar":"カレンダーを読み込んでいます"},"ru":{"addToCart":"Добавить в корзину","loadingCalendar":"Загрузка календаря"},"th":{"addToCart":"หยิบใส่รถเข็น","loadingCalendar":"กำลังโหลดปฏิทิน"},"fr":{"addToCart":"Ajouter au panier","loadingCalendar":"Chargement du calendrier"},"es":{"addToCart":"Añadir al carrito","loadingCalendar":"Cargando Calendario"},"ro":{"addToCart":"Adaugă în coș","loadingCalendar":"Se încarcă calendarul"},"sv":{"addToCart":"Lägg till i kundvagn","loadingCalendar":"Laddar kalender"}}};
+</script>
+
+</div><script src="https://cdn.shopify.com/storefront/standard-actions.js" type="module" data-source-attribution="shopify.standard_actions"></script>
+</body>
+</html>
