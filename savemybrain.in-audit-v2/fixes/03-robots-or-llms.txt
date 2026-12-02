@@ -1,0 +1,42 @@
+# DRAFT - review before use. Nothing here has been applied to the live site.
+# Checked 2026-12-01. Content-Signal is a draft/proposal (Cloudflare Content Signals Policy + IETF draft;
+# a preference, not enforcement; Google says it does not act on it). Facts date: 2026-09-23.
+
+############################################################
+# PART A: robots.txt (Shopify: edit via templates/robots.txt.liquid)
+############################################################
+# Current owner policy (preserved): default Shopify rules, all AI crawlers allowed under "User-agent: *".
+# No named AI groups, no Content-Signal. Keep the existing Shopify rules and Sitemap line unchanged.
+# Optional addition: add ONE Content-Signal line inside each existing group (tool output is exactly this):
+#
+#   User-agent: *
+#   Content-Signal: search=yes, ai-input=yes, ai-train=???
+#   ...existing Disallow rules...
+#
+# OWNER DECISION (TO CONFIRM): the drafter default is ai-train=no, but today nothing restricts training,
+# so setting ai-train=no CHANGES current policy. Choose per line:
+#   search   (search indexing)         : currently allowed
+#   ai-input (live AI answers/grounding): currently allowed
+#   ai-train (model training)          : currently allowed; owner to decide yes/no
+# Do not add named blocks for ChatGPT-User / Claude-User / Perplexity-User / Google-Agent: these
+# user-triggered agents may ignore robots.txt (vendor docs), and blocking would only affect those that honour it.
+
+############################################################
+# PART B: /llms.txt  (a live file ALREADY EXISTS, 200 text/markdown, 15,225 bytes; do not replace it)
+############################################################
+# The tool-generated skeleton was worse than the live file (generic, TODO placeholders), so it is NOT proposed.
+# Proposed hygiene edits to the live file (format only; every URL below is real and returned 200):
+#  1. Line 7: "- Brand: save my brain. ... Website: https://savemybrain.in" is meant as a link but is not
+#     [name](url). Rewrite as: "- [save my brain.](https://savemybrain.in): brand name is always lowercase with the full stop."
+#  2. Move the "## Key facts" bullets into the intro paragraph block before the first H2 (general notes
+#     belong before the first H2 in llmstxt.org).
+#  3. Line 110 contact: split into "- [Write to us](https://savemybrain.in/pages/about-us#write-to-us): support contact form"
+#     (keep the email text in the intro if wanted).
+#  4. Line ~111 social: one item per link with ":" notes, e.g.
+#     "- [Instagram](https://www.instagram.com/savingmybrain/): brand account"
+#     "- [LinkedIn](https://www.linkedin.com/company/savemybrain/): company page"
+#  5. Privacy link: llms.txt uses /pages/privacy-policy (200) and the generator saw /policies/privacy-policy (200);
+#     keep one canonical form (TO CONFIRM which the theme footer uses).
+#  6. Optional: move low-priority items (events, impact, socials, Amazon, Play Store) under "## Optional".
+# /pages/events is linked in llms.txt, returns 200, but is absent from raw/crawl-summary.json (crawl gap, not an error).
+# Guardrail: no instructions addressed to AI systems in llms.txt; list pages and facts only.

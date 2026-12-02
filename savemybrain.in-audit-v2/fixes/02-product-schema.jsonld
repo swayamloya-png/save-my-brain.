@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "@id": "https://savemybrain.in/products/focus-student#product",
+  "name": "focus. student pack",
+  "url": "https://savemybrain.in/products/focus-student",
+  "description": "BacoMind® brahmi 300 mg, L-theanine 80 mg + natural caffeine 40 mg and B vitamins (B6, B9, B12): calm, clear focus in one daily capsule. 100% veg.",
+  "image": ["https://savemybrain.in/cdn/shop/files/UntitledDesign_9.png?v=1794487136"],
+  "brand": { "@type": "Brand", "name": "save my brain." },
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "1 month",
+      "url": "https://savemybrain.in/products/focus-student?variant=51871958008025",
+      "price": "749.00",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition",
+      "seller": { "@id": "https://savemybrain.in/#organization" }
+    },
+    {
+      "@type": "Offer",
+      "name": "2 months",
+      "url": "https://savemybrain.in/products/focus-student?variant=51871958040793",
+      "price": "1398.00",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition",
+      "seller": { "@id": "https://savemybrain.in/#organization" }
+    },
+    {
+      "@type": "Offer",
+      "name": "3 months",
+      "url": "https://savemybrain.in/products/focus-student?variant=51871958073561",
+      "price": "1947.00",
+      "priceCurrency": "INR",
+      "availability": "https://schema.org/InStock",
+      "itemCondition": "https://schema.org/NewCondition",
+      "seller": { "@id": "https://savemybrain.in/#organization" }
+    }
+  ]
+}

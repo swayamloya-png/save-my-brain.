@@ -1,0 +1,145 @@
+{
+ "category": "Performance",
+ "score": 88,
+ "data_basis": "LAB only (single-run Chromium, cloud sandbox via proxy, unthrottled, third-party hosts blocked). PSI 429 unavailable; CrUX/lcp_subparts need API key. Not field CWV. Score is heuristic estimate, not Lighthouse.",
+ "lab_metrics": {
+  "home_mobile": {
+   "ttfb_ms": 230,
+   "fcp_ms": 516,
+   "lcp_ms": 516,
+   "lcp_element": "img.hm-hd hero webp 25.6KB",
+   "cls": 0,
+   "long_tasks": 1,
+   "dom": 828,
+   "transfer_kb": 1615
+  },
+  "home_desktop": {
+   "ttfb_ms": 269,
+   "fcp_ms": 592,
+   "lcp_ms": 636,
+   "lcp_element": "img.hm-hd hero webp 38KB",
+   "cls": 0.0002,
+   "long_tasks": 1,
+   "dom": 827,
+   "transfer_kb": 1651
+  },
+  "focus_mobile": {
+   "ttfb_ms": 230,
+   "fcp_ms": 576,
+   "lcp_ms": 964,
+   "lcp_element": "gallery img ads_2.0 webp 77KB",
+   "cls": 0.0001,
+   "long_tasks": 2,
+   "dom": 1273,
+   "transfer_kb": 1773
+  },
+  "focus_desktop": {
+   "ttfb_ms": 270,
+   "fcp_ms": 624,
+   "lcp_ms": 624,
+   "lcp_element": "gallery img ads_2.0",
+   "cls": 0.0154,
+   "long_tasks": 2,
+   "dom": 1282,
+   "transfer_kb": 2024
+  },
+  "blog_mobile": {
+   "ttfb_ms": 346,
+   "fcp_ms": 732,
+   "lcp_ms": 732,
+   "lcp_element": "H1.article-template__title",
+   "cls": 0.0029,
+   "long_tasks": 1,
+   "dom": 708,
+   "transfer_kb": 1586
+  },
+  "blog_desktop": {
+   "ttfb_ms": 258,
+   "fcp_ms": 508,
+   "lcp_ms": 656,
+   "lcp_element": "cover img webp 65KB",
+   "cls": 0,
+   "long_tasks": 2,
+   "dom": 690,
+   "transfer_kb": 1581
+  },
+  "preload_check_score": {
+   "home": 100,
+   "focus": 100,
+   "blog": 100
+  }
+ },
+ "what_works": [
+  "LCP images preloaded with fetchpriority=high, eager (preload_check 100 on all 3 URLs)",
+  "Only one render-blocking resource (base.css ~11KB br); all theme JS deferred/async",
+  "Shopify CDN serves webp/avif/jxl, 1-year immutable cache, brotli HTML/CSS",
+  "Lab LCP <1s and lab CLS <0.02 on all six runs",
+  "Small DOM (690-1282 nodes), lazy-loading and width/height on images",
+  "font-display: swap on all @font-face; LCP font preloaded"
+ ],
+ "findings": [
+  {
+   "title": "Field CWV and PSI unavailable; verdict is lab-only",
+   "severity": "Medium",
+   "description": "PSI keyless returned 429 on both strategies; lcp_subparts/CrUX require an API key. INP not measurable in lab. All numbers are single-run lab from a sandbox through a proxy.",
+   "recommendation": "Add a Google API key, rerun pagespeed_check.py and crux_history.py; check CrUX for origin and /products/focus.",
+   "effort": "Low",
+   "surface": "Off-Site Accounts",
+   "verify_check": "pagespeed_check.py returns field_metrics and crux non-null"
+  },
+  {
+   "title": "Many third-party tags/apps (weight unmeasured)",
+   "severity": "Medium",
+   "description": "Present on all pages: Meta Pixel, Microsoft Clarity, HubSpot (245955588.js), 3 gtag IDs (G-8EDDS39D1S, AW-18604087598, GT-PJNQ8CVP), Appointo app bundle, Shopify web pixels (wpm 122KB transferred/414KB decoded, 2 pixel sandbox iframes ~108KB). Hosts blocked in sandbox so bytes/main-thread unmeasured. Lab long tasks 118-144ms.",
+   "recommendation": "Remove unused tags; load Appointo only on booking/consultation templates; defer HubSpot/Clarity until consent/interaction; consolidate gtag IDs via one GTM container. TO CONFIRM impact with a throttled trace.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Throttled Lighthouse/PSI shows reduced TBT and third-party blocking time"
+  },
+  {
+   "title": "Duplicated/mixed font delivery incl. Google Fonts",
+   "severity": "Medium",
+   "description": "Shopify-hosted IBM Plex Serif (preloaded) plus Inter plus a fonts.googleapis.com stylesheet (IBM Plex Serif 300-700 + italics, IBM Plex Mono, Public Sans). 5-8 woff2 files ~15-39KB each on /products/focus and the blog post; extra googleapis->gstatic round trips.",
+   "recommendation": "Use one font source (Shopify-hosted or self-hosted), drop unused weights/italics and Google stylesheet, remove unused preconnects.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Network panel shows no fonts.googleapis.com/gstatic requests; woff2 count <=4"
+  },
+  {
+   "title": "Oversized product/home images for rendered slots",
+   "severity": "Low",
+   "description": "/products/focus mobile loads 20240419_170111.jpg (123KB) and My_Study_Space.jpg (114KB) at 640w for 212x262 slots; home 13.png 96KB@900w for ~350px slot; some images use raw cdn.shopify.com/s/files URLs (home 11.png, Minimal_Smartphone_Flat_Lay_*.png).",
+   "recommendation": "Correct `sizes` attributes, compress source art, use theme image_url filters on savemybrain.in/cdn paths.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Image transfer for /products/focus mobile drops by >100KB"
+  },
+  {
+   "title": "Product page form shift",
+   "severity": "Low",
+   "description": "Lab CLS 0.0149 at ~715ms on /products/focus desktop from form.shopify-product-form / figure.fb-proof / label.fb-pk. Blog mobile 0.0029 from div.w-card at ~8.9s.",
+   "recommendation": "Reserve min-height for product form/proof block and card components.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Layout Shift regions clear in DevTools; lab CLS ~0"
+  },
+  {
+   "title": "Shopify checkout JS prefetch inflates transfer",
+   "severity": "Info",
+   "description": "~100 prefetch requests, ~927KB (checkout-web legacy bundles 428KB + 130KB polyfills) fetched ~1.5-3s after navigation on every page; platform behaviour via checkouts/internal/preloads.js.",
+   "recommendation": "No action needed unless data-saver mobile users are a concern; cannot be changed in theme. TO CONFIRM it is low priority in Chrome.",
+   "effort": "Low",
+   "surface": "Hosting/DNS",
+   "verify_check": "n/a"
+  },
+  {
+   "title": "Home autoplay YouTube iframe",
+   "severity": "Info",
+   "description": "Home page includes a muted autoplay youtube-nocookie iframe (Px2e1nzh11Q); bytes not measured (host blocked).",
+   "recommendation": "Confirm facade/lazy loading; TO CONFIRM.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "No youtube.com requests before interaction/scroll"
+  }
+ ]
+}

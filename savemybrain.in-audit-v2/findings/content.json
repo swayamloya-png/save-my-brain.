@@ -1,0 +1,391 @@
+{
+ "category": "Content Quality, E-E-A-T and Metadata (re-audit 2026-12-02)",
+ "score": 77,
+ "scores": {
+  "content_quality": 77,
+  "eeat_composite": 67,
+  "experience": 54,
+  "expertise": 77,
+  "authoritativeness": 57,
+  "trustworthiness": 75,
+  "ai_citation_readiness": 83,
+  "metadata_hygiene": 88
+ },
+ "previous_score": 74,
+ "what_works": [
+  "Blog: evidence-led, candid about weak evidence; content_quality mean 87.4 over 38 posts, filler 0, AI-pattern 0 on 37 of 38",
+  "4 new articles: full author-year citations with DOIs, no efficacy claims, low compliance risk",
+  "/pages/authors with linked bylines, ProfilePage schema, Swayam credential B.Pharm BITS Pilani visible",
+  "Metadata: 0 of 60 titles over 60 chars, 0 descriptions over 160, 56 of 60 at 140-160; metadata_template site_risk low, templated_ratio 0.0",
+  "Keep-reading topic hubs on all fetched posts; ?goal= variants canonicalised; cart and duplicate privacy noindexed"
+ ],
+ "metrics": {
+  "content_quality_blog_mean": 87.4,
+  "blogs_fetched": 38,
+  "metadata_site_risk": "low",
+  "templated_ratio": 0.0,
+  "shared_cta_phrases": {},
+  "titles_over_60": 0,
+  "descriptions_over_160": 0,
+  "pages_missing_description": 1
+ },
+ "fact_contradictions": [
+  {
+   "fact": "Bacopa as classical Medhya Rasayana",
+   "page_a": "/blogs/resources/brahmi-vs-gotu-kola",
+   "page_b": "/blogs/resources/what-are-medhya-rasayana",
+   "severity": "Medium"
+  },
+  {
+   "fact": "Studied dose theanine+caffeine",
+   "page_a": "/products/focus 'at studied doses'",
+   "page_b": "l-theanine post 100 mg + 50 mg vs focus. 80 + 40",
+   "severity": "Medium"
+  },
+  {
+   "fact": "Clinically studied product vs ingredient",
+   "page_a": "/products/focus badge",
+   "page_b": "calm-focus-combo post",
+   "severity": "Medium"
+  },
+  {
+   "fact": "Dr. Kruti role",
+   "page_a": "Home 'digital wellbeing doctor'",
+   "page_b": "/pages/digital-wellbeing-consultation 'independent counsellor'",
+   "severity": "Medium"
+  },
+  {
+   "fact": "Student vs standard pack price/duration",
+   "page_a": "/products/focus 3 months 2,292.45",
+   "page_b": "/products/focus-student 3 months 1,947 'for 12 weeks'",
+   "severity": "Medium (TO CONFIRM)"
+  },
+  {
+   "fact": "Contact phone/response time",
+   "page_a": "/policies/contact-information meta description",
+   "page_b": "same page body",
+   "severity": "Low"
+  },
+  {
+   "fact": "Review date vs dateModified",
+   "page_a": "visible Last reviewed Aug-Nov 2026",
+   "page_b": "schema dateModified 2026-12-02",
+   "severity": "Low"
+  },
+  {
+   "fact": "Currency format",
+   "page_a": "Rs. (home CTA, /pages/corporate)",
+   "page_b": "₹ elsewhere",
+   "severity": "Low"
+  }
+ ],
+ "previous_findings_status": [
+  {
+   "finding": "A1 Time-bound efficacy on /products/focus",
+   "status": "Not fixed (out of scope)",
+   "evidence": "Copy unchanged; homepage/product copy was out of scope"
+  },
+  {
+   "finding": "A2 Homepage timeline (1 day/6 weeks/12 weeks)",
+   "status": "Not fixed (out of scope)",
+   "evidence": "Unchanged in raw homepage HTML"
+  },
+  {
+   "finding": "A3 /products/focus-student efficacy copy",
+   "status": "Not fixed (out of scope; noindex ads page)",
+   "evidence": "Owner decision"
+  },
+  {
+   "finding": "A4 /pages/bacomind 'full benefit' and over-55 trial extrapolation",
+   "status": "Not fixed",
+   "evidence": "Line 'A three-month course gives you the full benefit' present"
+  },
+  {
+   "finding": "A5 Cart 'think clearer, feel better'",
+   "status": "Not fixed",
+   "evidence": "/cart now noindex but copy unchanged"
+  },
+  {
+   "finding": "A6 'Think better, feel better, do better'",
+   "status": "Not fixed (out of scope)",
+   "evidence": "Home footer CTA and /products/focus"
+  },
+  {
+   "finding": "B Not habit-forming / safe every day claims",
+   "status": "Not fixed (out of scope)",
+   "evidence": "/products/focus, /products/focus-student"
+  },
+  {
+   "finding": "C Mood/sleep tiles, unsourced chart, burnout wording",
+   "status": "Not fixed (out of scope)",
+   "evidence": "Home; 'burnout' also on /pages/about-us"
+  },
+  {
+   "finding": "C2 Home 'digital wellbeing doctor' vs consultation 'counsellor'",
+   "status": "Not fixed",
+   "evidence": "Home out of scope; consultation page unchanged, Dr. Kruti qualification not shown (TO CONFIRM)"
+  },
+  {
+   "finding": "D Unscoped 'clinically studied' and ingredient subtitles",
+   "status": "Not fixed",
+   "evidence": "/products/focus, /pages/bacomind, /pages/ingredients"
+  },
+  {
+   "finding": "E 'At studied doses' (80/40 mg vs 100/50 mg studied)",
+   "status": "Not fixed (out of scope)",
+   "evidence": "/products/focus"
+  },
+  {
+   "finding": "F Disparaging comparison table",
+   "status": "Not fixed (out of scope)",
+   "evidence": "/products/focus"
+  },
+  {
+   "finding": "G Doctor wording and credentials",
+   "status": "Withdrawn (owner decision)",
+   "evidence": "Owner confirmed wording; qualifications intentionally hidden"
+  },
+  {
+   "finding": "H Testimonials unquantified/anonymous",
+   "status": "Not fixed",
+   "evidence": "/products/focus, consultation page"
+  },
+  {
+   "finding": "EE1 Independent reviewer",
+   "status": "Not fixed (new posts have no reviewer)",
+   "evidence": "Only Dr. Annie Jain reviews 35 older posts"
+  },
+  {
+   "finding": "EE2 Author pages, linked bylines, Mihika on About, anchors",
+   "status": "Partly fixed",
+   "evidence": "/pages/authors live, bylines linked; Mihika not on About, @id anchors unresolved, no credentials shown"
+  },
+  {
+   "finding": "EE3 Swayam 'Pharmacist' title",
+   "status": "Fixed",
+   "evidence": "Now 'Entrepreneur in Residence, B.Pharm, BITS Pilani'"
+  },
+  {
+   "finding": "EE4 Dr. Annie Jain credential detail",
+   "status": "Withdrawn (owner decision)",
+   "evidence": ""
+  },
+  {
+   "finding": "EE5 Experience signals",
+   "status": "Not fixed",
+   "evidence": "No reviews, customer photos or original data"
+  },
+  {
+   "finding": "EE6 Authority signals; unnamed lab",
+   "status": "Not fixed",
+   "evidence": "focus-student 'Tested by a lab' unnamed"
+  },
+  {
+   "finding": "EE7 Citation quality/format",
+   "status": "Partly fixed",
+   "evidence": "4 new posts full author-year with DOIs; famous-people, celebrities, medhya, B-vitamins unchanged"
+  },
+  {
+   "finding": "EE8 Review date vs dateModified; identical datePublished",
+   "status": "Not fixed",
+   "evidence": "dateModified 2026-12-02 on 34 of 38 fetched posts; 6 posts share 2026-11-15T00:00:26"
+  },
+  {
+   "finding": "EE9 Gmail contact, no phone/hours",
+   "status": "Not fixed",
+   "evidence": "Contact body lacks phone/hours; two Gmail addresses"
+  },
+  {
+   "finding": "T1 /cart noindex",
+   "status": "Fixed",
+   "evidence": "robots noindex, follow"
+  },
+  {
+   "finding": "T2 /collections/all",
+   "status": "Fixed (intro short)",
+   "evidence": "Intro ~45 words, description 141, new title"
+  },
+  {
+   "finding": "T3 /pages/brain-quiz",
+   "status": "Partly fixed",
+   "evidence": "Questionnaire still unnamed; 62 words"
+  },
+  {
+   "finding": "T4 /pages/corporate seasonal copy, Rs.",
+   "status": "Not fixed",
+   "evidence": "'this Christmas and New Year'"
+  },
+  {
+   "finding": "T5 Contact page",
+   "status": "Partly fixed",
+   "evidence": "Description added; body unchanged"
+  },
+  {
+   "finding": "T6 Policy meta descriptions",
+   "status": "Fixed",
+   "evidence": "5 of 5 present, 140-156 chars"
+  },
+  {
+   "finding": "T7 Duplicate privacy policies",
+   "status": "Partly fixed",
+   "evidence": "/policies/ copy noindexed; two different texts live; TO CONFIRM canonical"
+  },
+  {
+   "finding": "T8 ?goal= duplicate metadata",
+   "status": "Fixed",
+   "evidence": "Canonical to base page"
+  },
+  {
+   "finding": "M1 Titles over 60 chars",
+   "status": "Fixed",
+   "evidence": "0 of 60 over 60 (was 41 of 56)"
+  },
+  {
+   "finding": "M2 Missing descriptions",
+   "status": "Fixed",
+   "evidence": "1 left: /cart (noindex)"
+  },
+  {
+   "finding": "M3 Descriptions over 160",
+   "status": "Fixed",
+   "evidence": "0 over 160 (was 8)"
+  },
+  {
+   "finding": "M4 focus = focus-student description",
+   "status": "Not fixed",
+   "evidence": "noindex page; no search impact"
+  },
+  {
+   "finding": "M5 Claims in meta (product description 'calm, clear focus')",
+   "status": "Not fixed",
+   "evidence": "About title is owner decision"
+  }
+ ],
+ "findings": [
+  {
+   "title": "brahmi-vs-gotu-kola contradicts what-are-medhya-rasayana",
+   "severity": "Medium",
+   "description": "Gotu-kola article says Brahmi (Bacopa) and Mandukaparni (Centella) 'both are listed among the Medhya Rasayana'. The medhya article says Bacopa is outside the classical four (Mandukaparni, Yashtimadhu, Guduchi, Shankhapushpi), matching the Charaka grouping.",
+   "recommendation": "Correct the sentence and first key takeaway on /blogs/resources/brahmi-vs-gotu-kola; check against Singh 2008 (TO CONFIRM).",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Search both posts for 'Medhya Rasayana'; statements agree."
+  },
+  {
+   "title": "'2027' study cited in an article dated December 2026",
+   "severity": "Medium",
+   "description": "/blogs/resources/natural-vs-synthetic-caffeine cites Yanay et al. (2027), Rapid Commun Mass Spectrom 41(2), e70201, as 'one 2027 analysis'. Looks like a future date to readers; may be an online-first 2026 paper. Short answer also omits that samples were US products.",
+   "recommendation": "Verify DOI and dates (TO CONFIRM), phrase as online 2026 / issue 2027, add 'US products' to the short answer.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Reference shows a real, resolvable DOI with a non-future online date."
+  },
+  {
+   "title": "No reviewer on the 4 new articles",
+   "severity": "Medium",
+   "description": "how-long-does-brahmi-take-to-work, brahmi-vs-gotu-kola, natural-vs-synthetic-caffeine, vitamin-b12-vitamin-d-and-brain-fog have byline only; authors page says reviewer for 35 articles. The B12/D post gives health-testing guidance.",
+   "recommendation": "Add a named reviewer (ideally independent clinical) and reviewedBy in Article schema.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Posts show Reviewed by and date; schema has reviewedBy."
+  },
+  {
+   "title": "dateModified bulk-bumped and out of step with visible review dates",
+   "severity": "Medium",
+   "description": "dateModified is 2026-12-02 on 34 of 38 fetched posts while visible 'Last reviewed' is Aug to Nov 2026 (June on 6 Mihika posts). 6 posts still share datePublished 2026-11-15T00:00:26+05:30.",
+   "recommendation": "Bump dateModified only for substantive edits; keep visible review date and schema aligned; correct true publish dates.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Visible date equals schema date on each post."
+  },
+  {
+   "title": "Author credentials and About page gaps",
+   "severity": "Medium",
+   "description": "/pages/authors lists Mihika Degwekar as 'Neuropsychologist' without qualification or registration (TO CONFIRM); About page still omits her; Person @id points to /pages/about-us#... anchors that do not exist; Dr. Annie Jain degree is intentionally hidden (owner decision).",
+   "recommendation": "Show Mihika's qualification, add her to About or point @id at /pages/authors.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Authors page shows verified credential; @id resolves."
+  },
+  {
+   "title": "Commercial-page claims unchanged (A to F)",
+   "severity": "High",
+   "description": "Time-bound efficacy, mood claims, 'not habit-forming', unscoped 'clinically studied', 'at studied doses', disparaging comparisons remain on / , /products/focus, /products/focus-student (noindex), /pages/bacomind ('full benefit'), /pages/ingredients subtitles, /cart. Homepage and product copy were out of scope this round. New blog posts are low risk.",
+   "recommendation": "Regulatory (FSSAI/ASCI/D&MR) review when copy is reopened; start with /pages/bacomind and /pages/ingredients and /cart, which were not excluded.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Claims reworded per counsel; strings no longer present."
+  },
+  {
+   "title": "/pages/authors meta description too short",
+   "severity": "Low",
+   "description": "72 chars, repeats brand; shortest on site.",
+   "recommendation": "Use proposed 153-char description in fixes/04-titles-and-descriptions.csv.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Description 140-160 chars."
+  },
+  {
+   "title": "Contact page description and body disagree",
+   "severity": "Low",
+   "description": "Meta description promises a phone number and 'within 2 days'; body shows no phone (phone only in ToS) and says '2 business days'. Two Gmail addresses (support, and teamsavemybrain on /pages/corporate).",
+   "recommendation": "Add phone and hours to body, align wording, use branded email.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Body and description match."
+  },
+  {
+   "title": "Two privacy policies live",
+   "severity": "Low",
+   "description": "/policies/privacy-policy is noindex; /pages/privacy-policy (different text) is the indexable one.",
+   "recommendation": "Confirm the canonical policy and that both agree, or redirect.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "One indexable policy."
+  },
+  {
+   "title": "Older reference lists lack author/year",
+   "severity": "Low",
+   "description": "famous-people (podcasts/personal sites), celebrities, medhya (0 of 6 with year), B-vitamins (1 of 7).",
+   "recommendation": "Apply the author-year style used on the new posts; prefer primary sources.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Each reference shows author, year, venue."
+  },
+  {
+   "title": "Raw <title> contains a newline before brand suffix",
+   "severity": "Low",
+   "description": "Liquid-rendered pages emit a newline before ' – save my brain.' in raw HTML.",
+   "recommendation": "Strip whitespace in the title template.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "View-source title on one line."
+  },
+  {
+   "title": "Residual thin/utility pages",
+   "severity": "Low",
+   "description": "/pages/events (67 quality, 'coming soon'), /pages/brain-quiz (62 words, questionnaire unnamed), /collections/all intro ~45 words, /pages/corporate seasonal wording.",
+   "recommendation": "Name quiz source, extend collection intro, make corporate evergreen.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Pages meet intent."
+  },
+  {
+   "title": "Blog fetch blocked",
+   "severity": "Info",
+   "description": "/blogs/resources/what-to-look-for-when-buying-supplements-india-specific-checklist returned HTTP 429 twice; body text, byline and quality score not checked (crawl: 200, 3,013 words, title 58, desc 152).",
+   "recommendation": "Re-check manually.",
+   "effort": "Low",
+   "surface": "Hosting/DNS",
+   "verify_check": "200 response to a normal client."
+  }
+ ],
+ "limitations": [
+  "One blog URL returned HTTP 429 on fetch",
+  "Cited papers not opened (PubMed blocked); figures reproduced from articles",
+  "Homepage/product copy out of scope; owner decisions applied"
+ ],
+ "artifacts": [
+  "fixes/04-titles-and-descriptions.csv"
+ ]
+}
