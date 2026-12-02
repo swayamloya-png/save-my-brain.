@@ -1,0 +1,23 @@
+{"category":"Schema / Structured Data","score":87,
+"what_works":["Valid JSON-LD on all 11 URLs, https://schema.org context, no Microdata/RDFa","Single consistent Organization @id with legalName, address, contactPoint, sameAs","Product/Offer prices, availability, shipping and return policy match live Shopify and refund-policy text","Manufacturer consistent (Walpar Wellness) across Product and DietarySupplement","BlogPosting with author url to /pages/authors, publisher, ISO 8601 dates; reviewedBy on WebPage","New /pages/authors ProfilePage; single BreadcrumbList on all pages","No fabricated ratings"],
+"previous_findings_status":[
+{"title":"Student pack has no Product schema","status":"Not fixed (owner decision: noindex ads-only page, accepted)"},
+{"title":"Manufacturer entity inconsistent","status":"Fixed"},
+{"title":"Blog author jobTitle conflicts with About page","status":"Fixed"},
+{"title":"Return policy markup needs verification","status":"Fixed (matches policy text)"},
+{"title":"No gtin; duplicate SKUs","status":"Partly fixed (GTIN on 1M offer; 2M/3M no barcode; student SKUs still duplicate in Shopify)"},
+{"title":"MobileApplication block weak","status":"Not fixed"},
+{"title":"Founder Person not defined on homepage","status":"Fixed (inline node with @id)"},
+{"title":"Duplicate BreadcrumbList on /pages/ingredients","status":"Fixed"},
+{"title":"No collection-level markup on /collections/all","status":"Not fixed"},
+{"title":"FAQPage on 4 pages","status":"Unchanged (Info)"}],
+"unconfirmed_facts":["foundingDate 2026","Google Play listing URL","GTINs for 2M/3M/student","reviewer status of two new posts","public taxID intent","FSSAI/ASCI review of claim text in JSON-LD"],
+"findings":[
+{"title":"GTIN only on 1-month offer; student SKUs duplicate main SKUs","severity":"Low","description":"gtin 884400804761 present on FOCUS-1M offer; FOCUS-2M/3M have no barcode in /products/focus.js. Student pack variants reuse FOCUS-1M/2M/3M SKUs with no barcodes.","recommendation":"Add GTINs for 2M/3M if barcodes exist; give student variants unique SKUs.","effort":"Low","surface":"Codebase/CMS","verify_check":"Offers for 2M/3M contain gtin; /products/focus-student.js SKUs unique"},
+{"title":"MobileApplication url is a Play Store search URL","severity":"Low","description":"Homepage MobileApplication url=play.google.com/store/search?q=save my focus; publisher Organization has no @id; no rating so no rich result.","recommendation":"Use the exact listing URL and reference publisher @id, or remove the block.","effort":"Low","surface":"Codebase/CMS","verify_check":"url resolves to app listing"},
+{"title":"/collections/all has no CollectionPage/ItemList or breadcrumb","severity":"Low","description":"Only Organization/WebSite graph on /collections/all.","recommendation":"Add CollectionPage with BreadcrumbList (optional).","effort":"Low","surface":"Codebase/CMS","verify_check":"CollectionPage present"},
+{"title":"foundingDate 2026 unverified in Organization","severity":"Low","description":"Present on every page; unclear if incorporation or brand launch.","recommendation":"Confirm or remove.","effort":"Low","surface":"Codebase/CMS","verify_check":"Owner confirmation"},
+{"title":"New posts use logo as image and lack reviewer markup","severity":"Low","description":"how-long-does-brahmi-take-to-work and natural-vs-synthetic-caffeine: image is save_my_brain.png, no reviewedBy/lastReviewed (older posts have both).","recommendation":"Use cover images; add reviewedBy once reviewed.","effort":"Low","surface":"Codebase/CMS","verify_check":"Posts show cover image and reviewer"},
+{"title":"Person url differs between about-us and authors for same @id; ProfilePage uses hasPart","severity":"Low","description":"@id about-us#annie-jain has url about-us#ab-team on about-us and authors#annie-jain on authors. ProfilePage lacks mainEntity.","recommendation":"Align person urls to /pages/authors#slug.","effort":"Low","surface":"Codebase/CMS","verify_check":"Single url per Person @id"},
+{"title":"priceValidUntil fixed at 2027-12-31","severity":"Low","description":"Hard-coded date will lapse.","recommendation":"Calendar a refresh or generate dynamically.","effort":"Low","surface":"Codebase/CMS","verify_check":"Date in future"},
+{"title":"FAQPage on 4 pages: no Google SERP benefit","severity":"Info","description":"Home, focus, ingredients (and bacomind per prior audit). FAQ rich results retired 7 May 2026; AI/GEO benefit unconfirmed.","recommendation":"Optional keep; do not expect SERP gains.","effort":"Low","surface":"Codebase/CMS","verify_check":"n/a"}]}
