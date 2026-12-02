@@ -1,0 +1,15 @@
+{"category":"AI Search Readiness (Agent readiness)","score":100,
+"score_basis":"Agent-UX heuristic 100/100 (complete). Lighthouse Agentic Browsing unavailable: PSI 429 keyless quota.",
+"what_works":["Server-rendered content (1,081 words without JS)","robots.txt 200, nothing blocked for training, search or user-triggered agents","llms.txt and llms-full.txt 200, passes Lighthouse rules, now lists /pages/authors","Correct 404 handling","Valid /.well-known ucp and oauth documents","Accessibility tree clean: 0 unnamed interactive nodes, 0 unlabeled inputs, 21 landmarks"],
+"previous_findings_status":[
+{"title":"Server rendering and robots.txt reachable","status":"Fixed","note":"Still pass, no change needed"},
+{"title":"No Content-Signal","status":"Not fixed","note":"Optional draft; owner decision on ai-train TO CONFIRM"},
+{"title":"llms.txt hygiene","status":"Partly fixed","note":"Warnings 2 to 1, link-less items 16 to 17 plus 1 link-not-at-start; file updated to 16,485 bytes"},
+{"title":"Markdown delivery absent","status":"Not fixed","note":"Opportunity only"},
+{"title":"WebMCP absent / ai-catalog.json 404","status":"Not fixed","note":"Opportunity only; drafts"},
+{"title":"Well-known documents","status":"Fixed","note":"Still 200 valid JSON; UCP host mismatch TO CONFIRM"},
+{"title":"404 handling","status":"Fixed","note":"Still correct"}],
+"findings":[
+{"title":"No Content-Signal declared","severity":"Info","description":"robots.txt has 2 groups via User-agent: * only; no Content-Signal (Cloudflare proposal/IETF draft, checked 2026-09-23).","recommendation":"Optional: declare a preference once the owner decides on ai-train.","effort":"Low","surface":"Hosting/DNS","verify_check":"agentic_check content-signal"},
+{"title":"llms.txt format hygiene","severity":"Info","description":"1 malformed-link item (line 7), 17 link-less items, 1 link-not-at-start. Lighthouse rules pass.","recommendation":"Move key facts before the first H2 and write line 7 as [name](url).","effort":"Low","surface":"Codebase/CMS","verify_check":"agentic_check llms-txt"},
+{"title":"No Markdown delivery, WebMCP or ai-catalog.json","severity":"Info","description":"/index.md returns HTML; 3 forms unannotated; ai-catalog.json, api-catalog, agent-card.json 404. All drafts or community practice.","recommendation":"Optional opportunity; no ranking or citation effect promised.","effort":"Medium","surface":"Codebase/CMS","verify_check":"agentic_check markdown-delivery, webmcp-form-annotations"}]}
