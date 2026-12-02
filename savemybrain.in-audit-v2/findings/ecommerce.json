@@ -1,0 +1,190 @@
+{
+ "category": "E-commerce SEO",
+ "score": 79,
+ "sub_scores": {
+  "schema": 88,
+  "images": 68,
+  "content": 82,
+  "internal_linking": 78,
+  "merchant_readiness": 78,
+  "marketplace": null
+ },
+ "previous_score": 70,
+ "what_works": [
+  "Server-rendered Product JSON-LD with gtin on 1M, shipping, return policy, itemDefectReturnFees; validator ok",
+  "'Scientifically proven' removed from body_html",
+  "compare_at_price populated",
+  "/collections/all has meta description, H1 and intro copy",
+  "Student pack hidden and noindex as intended",
+  "UCP profile valid"
+ ],
+ "previous_findings_status": [
+  {
+   "finding": "Scientifically proven in body_html",
+   "status": "Fixed",
+   "evidence": "0 matches for 'proven' in both product JSON"
+  },
+  {
+   "finding": "Efficacy claims FSSAI/ASCI review",
+   "status": "Not fixed",
+   "evidence": "Clinically studied / no crash / jitters / comparative 'most human-clinically-studied' still present; doctor wording excluded per owner"
+  },
+  {
+   "finding": "Exam marketing vs 18+",
+   "status": "Fixed",
+   "evidence": "18+ line beside Add to cart on /products/focus"
+  },
+  {
+   "finding": "GTIN and unique MPN",
+   "status": "Partly fixed",
+   "evidence": "gtin on 1M; mpn FOCUS still shared; 2M/3M no barcode"
+  },
+  {
+   "finding": "Return policy schema vs written policy",
+   "status": "Partly fixed",
+   "evidence": "itemDefectReturnFees added; category still NotPermitted"
+  },
+  {
+   "finding": "Student pack noindex/schema/SKUs",
+   "status": "Partly fixed (owner-accepted)",
+   "evidence": "Hidden from grid, noindex kept; SKUs reused, duplicate meta description remain"
+  },
+  {
+   "finding": "Compare-at empty on 1M",
+   "status": "Fixed",
+   "evidence": "compare_at_price 1099.00"
+  },
+  {
+   "finding": "Single Shopify image",
+   "status": "Partly fixed",
+   "evidence": "Still 1 media image; og:image now https"
+  },
+  {
+   "finding": "/collections/all thin",
+   "status": "Partly fixed",
+   "evidence": "Meta description, H1, intro added; no collection/ItemList schema"
+  },
+  {
+   "finding": "No reviews/ratings",
+   "status": "Not fixed",
+   "evidence": "No review widget or markup"
+  },
+  {
+   "finding": "Blog-to-product linking",
+   "status": "Partly fixed",
+   "evidence": "New post has body CTA, Keep reading hubs; product page links 0 posts; full recount blocked by Cloudflare challenge"
+  },
+  {
+   "finding": "Merchant Center readiness",
+   "status": "Partly fixed",
+   "evidence": "GTIN, compare-at, no 'proven'; one image, shared SKUs remain; account unverifiable"
+  },
+  {
+   "finding": "Marketplace presence",
+   "status": "Not checked",
+   "evidence": "No WebSearch/DataForSEO"
+  },
+  {
+   "finding": "UCP profile",
+   "status": "Fixed/still valid",
+   "evidence": "ucp_check re-run ok"
+  },
+  {
+   "finding": "Title/H1",
+   "status": "Partly fixed",
+   "evidence": "Title ~52 chars; H1 unchanged"
+  }
+ ],
+ "findings": [
+  {
+   "title": "Remaining efficacy/comparative claims need FSSAI/ASCI review",
+   "severity": "Medium",
+   "description": "/products/focus.json body_html: 'among the most human-clinically-studied forms of Bacopa monnieri'; page: 'Clinically studied ingredients', 'without the jitters or the crash', 'Smooth energy in, no crash out'. Doctor wording excluded per owner.",
+   "recommendation": "Counsel review; use substantiated ingredient-level wording.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "focus.json body_html reviewed; claims register signed off"
+  },
+  {
+   "title": "Return policy schema contradictory",
+   "severity": "Medium",
+   "description": "returnPolicyCategory MerchantReturnNotPermitted with itemDefectReturnFees FreeReturn on all 3 Offers; refund policy allows free defect/wrong-item returns within 10 days.",
+   "recommendation": "Align JSON-LD with Merchant Center returns settings (best modelling TO CONFIRM).",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Rich Results Test and Merchant Center agree with /policies/refund-policy"
+  },
+  {
+   "title": "Variant identifiers incomplete",
+   "severity": "Medium",
+   "description": "mpn 'FOCUS' on all offers; gtin only on FOCUS-1M (884400804761); FOCUS-2M/3M no barcode; no ProductGroup.",
+   "recommendation": "Unique mpn per variant; GTIN for bundles only if real.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Validator and Merchant Center show no identifier warnings"
+  },
+  {
+   "title": "Only one Shopify product image",
+   "severity": "Medium",
+   "description": "focus.json has 1 image (1080px, alt ok); JSON-LD lists 6 theme PNGs with generic names.",
+   "recommendation": "Upload facts and lifestyle images to product media with alt.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "focus.json shows 4+ images with alt"
+  },
+  {
+   "title": "No customer reviews/ratings",
+   "severity": "Medium",
+   "description": "No review widget or Review/AggregateRating markup; one named testimonial only.",
+   "recommendation": "Collect verified reviews, then mark up from real data.",
+   "effort": "Medium",
+   "surface": "Codebase/CMS",
+   "verify_check": "Review widget live; Review snippets recognised"
+  },
+  {
+   "title": "/collections/all lacks structured data",
+   "severity": "Low",
+   "description": "JSON-LD only Organization/WebSite; facets show '2 products' while one card renders.",
+   "recommendation": "Add CollectionPage/ItemList/BreadcrumbList.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Rich Results Test valid"
+  },
+  {
+   "title": "Product page links to no blog posts; blog CTA coverage not re-verified",
+   "severity": "Low",
+   "description": "/products/focus links only to /pages/ hubs; Cloudflare challenge blocked recount of 38 older posts; new post has in-body CTA.",
+   "recommendation": "Add 3-4 contextual blog links; recount posts once fetch is possible.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Product page links 3+ posts; 39/39 posts have body CTA"
+  },
+  {
+   "title": "Student pack residual duplicates (owner-accepted noindex)",
+   "severity": "Low",
+   "description": "Reused SKUs FOCUS-1M/2M/3M, same meta description as /products/focus, listed in /products.json.",
+   "recommendation": "Unique SKUs; unique meta description.",
+   "effort": "Low",
+   "surface": "Codebase/CMS",
+   "verify_check": "Unique SKUs in Shopify"
+  },
+  {
+   "title": "Marketplace presence unverified",
+   "severity": "Info",
+   "description": "No WebSearch/DataForSEO.",
+   "recommendation": "Manual check of Amazon.in, Flipkart, Nykaa, 1mg.",
+   "effort": "Low",
+   "surface": "Off-Site Accounts",
+   "verify_check": "Comparison sheet done"
+  },
+  {
+   "title": "Merchant Center account status unverified",
+   "severity": "Info",
+   "description": "Account-side approval and supplement-policy review not visible externally.",
+   "recommendation": "Check Diagnostics before ads.",
+   "effort": "Medium",
+   "surface": "Off-Site Accounts",
+   "verify_check": "Products approved in Merchant Center"
+  }
+ ]
+}
