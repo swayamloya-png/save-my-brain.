@@ -21,7 +21,7 @@ rows=[('80&nbsp;mg L&#8209;theanine +<br>40&nbsp;mg natural caffeine','Paired 2:
       ('Vitamins B6, B9 and B12','Everyday brain nutrition.')]
 r=''.join(f'<div class="row"><p class="s rt"><b>{a}</b></p><p class="rd">{b}</p></div>' for a,b in rows)
 page('2_one_capsule', f'''
-<div class="ph" style="inset:0;background-image:url({P("p42A.jpg")});background-size:cover"></div>
+<div class="ph" style="inset:0;background-image:url({P("p42B.jpg")});background-size:cover"></div>
 <p class="s" style="position:absolute;left:130px;top:150px;font-size:140px;line-height:1.03">One capsule.<br><b>Three jobs.</b></p>
 <div style="position:absolute;left:130px;top:630px;width:760px">{r}</div>
 <p style="position:absolute;left:130px;top:1790px;font-size:42px;color:var(--g);font-weight:600">Every dose on the label. No proprietary blend.</p>
