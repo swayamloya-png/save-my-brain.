@@ -1,0 +1,213 @@
+<html><head><meta charset="utf-8"><title>Meta campaign build brief</title></head>
+<body style="font-family:Arial">
+<p style="font-size:24pt;color:#0e3b30"><b>Meta campaign build brief: Brain Fog Purchase Test</b></p>
+<p style="font-size:13pt">save my brain. · focus. · Thu 3 Dec 2026 (evening) → Sun 6 Dec 2026 (evening) · total cash ₹2,000 incl. GST</p>
+<p><i>Prepared for Swayam Loya, to be executed in Meta Ads Manager by Claude (Chrome extension). Version 1 · 3 Dec 2026.</i></p>
+
+<table border="1" cellpadding="8" style="border-collapse:collapse;width:100%;border-color:#cccccc"><tr><td style="background-color:#fbe9e4">
+<p><b>Rules for the Claude building this campaign (read first)</b></p>
+<p>1. Build <b>exactly</b> what this document says. If a field is missing, named differently, or Meta forces a different value, <b>stop and ask Loya</b> with a screenshot. Never guess.</p>
+<p>2. <b>Do not press Publish.</b> Build everything, then show Loya the review screen and wait for his written "publish".</p>
+<p>3. Do not accept any Meta recommendation, "Opportunity score" suggestion or pop-up that turns on AI features, raises budgets or loosens targeting.</p>
+<p>4. Do not create other campaigns, edit other campaigns, add payment methods or change billing.</p>
+<p>5. Take a screenshot after finishing each section (account settings, campaign, ad set, each ad) and share it with Loya.</p>
+<p>6. Brand names are always lowercase with a full stop: <b>save my brain.</b> and <b>focus.</b> Copy text exactly as written here.</p>
+</td></tr></table>
+
+<h1 style="color:#0e3b30">1. Campaign at a glance</h1>
+<table border="1" cellpadding="6" style="border-collapse:collapse;width:100%;border-color:#cccccc">
+<tr><th style="background-color:#eef4ec;text-align:left">Item</th><th style="background-color:#eef4ec;text-align:left">Setting</th></tr>
+<tr><td>Goal</td><td><b>Get the first genuine purchase from Meta</b> (confirmed in Shopify) and learn which of 4 creatives brings buyers.</td></tr>
+<tr><td>Structure</td><td>1 campaign → 1 ad set → 4 ads (1 founder video + 3 statics)</td></tr>
+<tr><td>Objective / optimisation</td><td>Sales → Website → Maximise number of conversions → <b>Purchase</b></td></tr>
+<tr><td>Audience</td><td>Working professionals, 6 metro areas, age 23–48, all genders, affluence signals as targeting inputs</td></tr>
+<tr><td>Budget</td><td><b>Lifetime budget ₹1,690</b> on the ad set (= about ₹2,000 after Meta's 18% GST). If the founder approves ₹2,500: ₹2,115.</td></tr>
+<tr><td>Schedule</td><td>Start <b>Thu 3 Dec 2026, 19:30 IST</b> (or the moment it's approved) → End <b>Sun 6 Dec 2026, 22:00 IST</b></td></tr>
+<tr><td>Landing page</td><td>The redesigned focus. product page (brain fog hero, 3 pm slump section), via the 10% discount link. <b>Loya must confirm the exact URL is live before publishing.</b></td></tr>
+<tr><td>Expected spend pace</td><td>About ₹540 a day</td></tr>
+</table>
+
+<h1 style="color:#0e3b30">2. Before building: checks and account settings</h1>
+<h2>2.1 Confirm you are in the right place</h2>
+<table border="1" cellpadding="6" style="border-collapse:collapse;width:100%;border-color:#cccccc">
+<tr><th style="background-color:#eef4ec;text-align:left">Check</th><th style="background-color:#eef4ec;text-align:left">Expected</th></tr>
+<tr><td>Ad account</td><td>The save my brain. ad account (currency INR, time zone Asia/Kolkata). If there is more than one, ask Loya which.</td></tr>
+<tr><td>Facebook Page / Instagram</td><td>Page: save my brain. · Instagram: @savingmybrain</td></tr>
+<tr><td>Dataset (pixel)</td><td><b>2198607840873033</b> ("Save My Brain's pixel"). Events Manager → Overview should show Purchase and InitiateCheckout events received recently.</td></tr>
+<tr><td>Payment</td><td>Funds or card available for ₹2,000. Don't add or change payment methods; ask Loya.</td></tr>
+</table>
+
+<h2>2.2 Account-level settings (Ads Manager → menu → Advertising settings / Account controls)</h2>
+<p>These apply to the whole ad account. Show Loya each change before saving.</p>
+<table border="1" cellpadding="6" style="border-collapse:collapse;width:100%;border-color:#cccccc">
+<tr><th style="background-color:#eef4ec;text-align:left">Setting</th><th style="background-color:#eef4ec;text-align:left">Set to</th><th style="background-color:#eef4ec;text-align:left">Why</th></tr>
+<tr><td>Account spending limit (Billing → Payment settings)</td><td><b>₹1,690</b> (or ₹2,115 if the ₹2,500 budget is approved)</td><td>Hard stop: Meta can never spend more than this.</td></tr>
+<tr><td>Placement controls</td><td>Block: <b>Audience Network</b>, <b>Messenger</b>, <b>Facebook right column</b>, <b>Facebook search results</b>, <b>Threads</b></td><td>These placements bring cheap, accidental taps. The previous campaign got about ₹4–5 clicks and no add-to-carts, which fits that pattern.</td></tr>
+<tr><td>If placement controls are not available</td><td>Value rules → Audience Network → lower bid by 90%</td><td>Fallback that makes those placements almost never win.</td></tr>
+<tr><td>Audience controls</td><td>Country: India · Minimum age: <b>21</b></td><td>Safety floor for an 18+ caffeine product. The ad set uses 23+.</td></tr>
+<tr><td>Brand safety → Inventory filter</td><td>Moderate (default)</td><td>No change needed.</td></tr>
+</table>
+
+<h2>2.3 Create two exclusion audiences (Audiences → Create audience → Custom audience)</h2>
+<table border="1" cellpadding="6" style="border-collapse:collapse;width:100%;border-color:#cccccc">
+<tr><th style="background-color:#eef4ec;text-align:left">Name</th><th style="background-color:#eef4ec;text-align:left">Source</th><th style="background-color:#eef4ec;text-align:left">Settings</th></tr>
+<tr><td><b>SMB · Purchasers · 180d</b></td><td>Website (pixel 2198607840873033)</td><td>Event: Purchase · Retention 180 days</td></tr>
+<tr><td><b>SMB · Customer list</b></td><td>Customer list</td><td>Only if Loya provides the Shopify customer export (email + phone of buyers). Otherwise skip.</td></tr>
+</table>
+<p>Purpose: don't spend this tiny budget on people who already bought.</p>
+
+<h1 style="color:#0e3b30">3. Campaign level</h1>
+<table border="1" cellpadding="6" style="border-collapse:collapse;width:100%;border-color:#cccccc">
+<tr><th style="background-color:#eef4ec;text-align:left">Field</th><th style="background-color:#eef4ec;text-align:left">Value</th><th style="background-color:#eef4ec;text-align:left">Notes</th></tr>
+<tr><td>Buying type</td><td>Auction</td><td></td></tr>
+<tr><td>Campaign objective</td><td><b>Sales</b></td><td>Not Traffic, not Engagement, not Leads.</td></tr>
+<tr><td>Setup (if asked: Advantage+ or Manual)</td><td>Advantage+ (default) is fine</td><td>We switch the audience to original options at ad set level. Meta may then say the campaign is "not Advantage+". That's expected.</td></tr>
+<tr><td>Campaign name</td><td><b>SMB_Sales_BrainFog_PurchaseTest_Dec26</b></td><td></td></tr>
+<tr><td>Special ad categories</td><td>None</td><td></td></tr>
+<tr><td>Product data / catalog</td><td><b>Off</b></td><td>No catalog ads.</td></tr>
+<tr><td>Advantage+ campaign budget (campaign budget)</td><td><b>Off</b>: budget is set on the ad set</td><td>Lifetime budgets with an end date are set on the ad set.</td></tr>
+<tr><td>A/B test</td><td>Off</td><td></td></tr>
+</table>
+
+<h1 style="color:#0e3b30">4. Ad set level</h1>
+<table border="1" cellpadding="6" style="border-collapse:collapse;width:100%;border-color:#cccccc">
+<tr><th style="background-color:#eef4ec;text-align:left">Field</th><th style="background-color:#eef4ec;text-align:left">Value</th><th style="background-color:#eef4ec;text-align:left">Notes</th></tr>
+<tr><td>Ad set name</td><td><b>Pros_6Metros_23-48_Purchase</b></td><td></td></tr>
+<tr><td>Conversion location</td><td>Website</td><td></td></tr>
+<tr><td>Performance goal</td><td>Maximise number of conversions</td><td>Not "value".</td></tr>
+<tr><td>Dataset</td><td>2198607840873033</td><td></td></tr>
+<tr><td>Conversion event</td><td><b>Purchase</b></td><td>Meta looks for people who buy online, not people who just click.</td></tr>
+<tr><td>Cost per result goal / bid strategy</td><td>Empty / <b>Highest volume</b></td><td>No cost cap, no bid cap.</td></tr>
+<tr><td>When you get charged</td><td>Impression (the only option for Purchase optimisation)</td><td>"Link click" billing only exists for Traffic campaigns. Do not switch objective to get it.</td></tr>
+<tr><td>Attribution setting</td><td>Default: 7-day click, 1-day engage-through, 1-day view</td><td>Keep the default so Meta has the most signal to learn from. We judge success only on Shopify orders.</td></tr>
+<tr><td>Budget</td><td><b>Lifetime budget ₹1,690</b> (or ₹2,115 if approved)</td><td></td></tr>
+<tr><td>Schedule</td><td>Start: <b>3 Dec 2026, 19:30</b> · End: <b>6 Dec 2026, 22:00</b> (time zone Asia/Kolkata)</td><td>If approval takes longer, ads start when approved; leave the start time.</td></tr>
+<tr><td>Ad scheduling (run on a schedule)</td><td>Off: run ads all the time</td><td></td></tr>
+<tr><td>Audience type</td><td><b>Use original audience options</b> (turn Advantage+ audience off)</td><td>Needed so the age range 23–48 is a hard limit. If Meta doesn't offer this, stop and ask Loya.</td></tr>
+<tr><td>Custom audiences: exclude</td><td>SMB · Purchasers · 180d · SMB · Customer list (if created)</td><td></td></tr>
+<tr><td>Locations</td><td>Mumbai (+40 km) · Pune (+25 km) · New Delhi (+40 km) · Gurugram (+17 km) · Noida (+17 km) · Bengaluru (+30 km) · Hyderabad (+30 km) · Chennai (+30 km)</td><td>"People living in or recently in this location".</td></tr>
+<tr><td>Age</td><td><b>23 – 48</b></td><td></td></tr>
+<tr><td>Gender</td><td>All</td><td></td></tr>
+<tr><td>Detailed targeting: include (match ANY)</td><td>See the list in 4.1</td><td>Add each one that exists in the search box. Skip any that don't exist; don't substitute others.</td></tr>
+<tr><td>Advantage detailed targeting</td><td>Leave as Meta sets it (it is usually forced <b>on</b> for Purchase)</td><td>Meta may reach beyond the interests when it predicts a purchase. Age, location and exclusions stay fixed.</td></tr>
+<tr><td>Languages</td><td>Leave empty</td><td>"English" can exclude phones set to Hindi or Marathi.</td></tr>
+<tr><td>Estimated audience size</td><td>Note the number in a screenshot</td><td>If below about 500,000, tell Loya before continuing.</td></tr>
+<tr><td>Placements</td><td>Manual placements if offered: <b>Instagram</b> Feed, Profile feed, Explore, Stories, Reels · <b>Facebook</b> Feed, Stories, Reels. Untick everything else.<br>If only Advantage+ placements is available: accept; the account-level blocks apply.</td><td>Most of our audience is on Instagram.</td></tr>
+<tr><td>Devices / OS</td><td>All</td><td></td></tr>
+<tr><td>Brand safety</td><td>Default</td><td></td></tr>
+</table>
+
+<h2>4.1 Detailed targeting list (include, match ANY)</h2>
+<p>These signal "affluent working professional" to Meta. Meta has no job-title targeting any more; these are the best available proxies.</p>
+<table border="1" cellpadding="6" style="border-collapse:collapse;width:100%;border-color:#cccccc">
+<tr><th style="background-color:#eef4ec;text-align:left">Type</th><th style="background-color:#eef4ec;text-align:left">Options to add (if they exist)</th></tr>
+<tr><td>Demographics → Financial → Household income</td><td>Top 10%, 11–20%, 21–30% (only if shown for India)</td></tr>
+<tr><td>Behaviours → Mobile device user</td><td>All iOS devices / iPhone owners (newest models listed)</td></tr>
+<tr><td>Behaviours → Travel</td><td>Frequent international travellers · Frequent travellers</td></tr>
+<tr><td>Interests: work</td><td>Entrepreneurship · Startup company · Management consulting · Software development · Information technology · Sales · Digital marketing · LinkedIn · Productivity</td></tr>
+<tr><td>Interests: premium café habit (matches the coffee creative)</td><td>Starbucks · Coffeehouse · Espresso</td></tr>
+<tr><td>Interests: business media</td><td>Harvard Business Review · Forbes · The Economic Times</td></tr>
+</table>
+
+<h1 style="color:#0e3b30">5. Ads</h1>
+<h2>5.1 Settings for all 4 ads</h2>
+<table border="1" cellpadding="6" style="border-collapse:collapse;width:100%;border-color:#cccccc">
+<tr><th style="background-color:#eef4ec;text-align:left">Field</th><th style="background-color:#eef4ec;text-align:left">Value</th></tr>
+<tr><td>Identity</td><td>Facebook Page: save my brain. · Instagram account: @savingmybrain</td></tr>
+<tr><td>Partnership ad</td><td>Off</td></tr>
+<tr><td>Ad setup / format</td><td>Create ad · <b>Single image or video</b> (not Carousel, not Flexible format)</td></tr>
+<tr><td>Multi-advertiser ads</td><td><b>Off</b> (on by default; untick it)</td></tr>
+<tr><td>Website URL</td><td><b>https://savemybrain.in/discount/focus2026?redirect=/products/focus</b> (Loya to confirm the new landing page path; if different, keep the /discount/focus2026?redirect= part and change only the path)</td></tr>
+<tr><td>Display link</td><td>savemybrain.in</td></tr>
+<tr><td>Call to action</td><td><b>Shop now</b></td></tr>
+<tr><td>URL parameters (Tracking)</td><td>utm_source=meta&amp;utm_medium=paid_social&amp;utm_campaign={{campaign.name}}&amp;utm_content={{ad.name}}&amp;utm_term={{adset.name}}</td></tr>
+<tr><td>Tracking → Website events</td><td>On · dataset 2198607840873033</td></tr>
+<tr><td>App events / Offline events</td><td>Off</td></tr>
+<tr><td>Languages / translations</td><td>Off</td></tr>
+<tr><td>Browser add-ons, Instant Experience, Site links, Product extensions</td><td>Off / none</td></tr>
+<tr><td>"Add text options" / "Generate text variations" with AI</td><td>Do not use. Enter only the text in 5.3.</td></tr>
+</table>
+
+<h2>5.2 Advantage+ creative enhancements: all OFF</h2>
+<p>Open the enhancements panel (pencil icon or "Advantage+ creative / Optimisations") on <b>every</b> ad. Many are on by default. After saving, reopen each ad and confirm they are still off.</p>
+<table border="1" cellpadding="6" style="border-collapse:collapse;width:100%;border-color:#cccccc">
+<tr><th style="background-color:#eef4ec;text-align:left">Enhancement (names vary)</th><th style="background-color:#eef4ec;text-align:left">Set</th></tr>
+<tr><td>Text improvements / Optimise text per person / Text generation</td><td><b style="color:#b3361f">Off</b></td></tr>
+<tr><td>Music / Add music</td><td><b style="color:#b3361f">Off</b></td></tr>
+<tr><td>Add overlays / Text overlays</td><td><b style="color:#b3361f">Off</b></td></tr>
+<tr><td>Enhance CTA</td><td><b style="color:#b3361f">Off</b></td></tr>
+<tr><td>Visual touch-ups / Adjust brightness and contrast / Image filters</td><td><b style="color:#b3361f">Off</b></td></tr>
+<tr><td>Expand image / Image aspect ratio / Generate backgrounds / Image generation</td><td><b style="color:#b3361f">Off</b></td></tr>
+<tr><td>Image animation / 3D animation / Generate video / Video templates</td><td><b style="color:#b3361f">Off</b></td></tr>
+<tr><td>Relevant comments</td><td><b style="color:#b3361f">Off</b></td></tr>
+<tr><td>Site links / Product extensions / Show summaries / Info labels</td><td><b style="color:#b3361f">Off</b></td></tr>
+<tr><td>Translate text / Dynamic languages</td><td><b style="color:#b3361f">Off</b></td></tr>
+<tr><td>Flex media / Dynamic media</td><td><b style="color:#b3361f">Off</b></td></tr>
+<tr><td>Auto-generated captions on video</td><td><b style="color:#b3361f">Off</b> if the video already has burned-in captions</td></tr>
+</table>
+
+<h2>5.3 The 4 ads</h2>
+<p>Media: upload the file Loya provides for each ad. Where both 4:5 and 9:16 versions exist, use "Customise for placements": 4:5 for Feed, 9:16 for Stories and Reels.</p>
+
+<p><b>Ad 1 · A1_FounderVideo_BrahmiStory_v1</b> (35-second founder video, 9:16; add the 4:5 version for Feed if provided; thumbnail: a frame showing Dr. Annie's face or the jar)</p>
+<table border="1" cellpadding="8" style="border-collapse:collapse;width:100%;border-color:#cccccc"><tr><td style="background-color:#f7f7f2"><span style="font-family:Courier New">
+<b>Primary text:</b><br>3 pm. Fourth coffee. Brain still not braining.<br>Our founder, Dr. Annie Jain, knows that fog well. In 35 seconds: why she turned to brahmi, and why the brahmi in focus. is BacoMind®, a standardised extract studied in 12-week human trials, not a generic powder.<br>focus. = 300 mg BacoMind® brahmi + L-theanine + 40 mg natural caffeine + B6, B9, B12. One capsule a day. Every dose on the label.<br>₹25/day on the 12-week course · 10% off your first order · Free shipping<br><br>
+<b>Headline:</b> Why our founder switched to brahmi<br>
+<b>Description:</b> Made by doctors · Individual experiences vary
+</span></td></tr></table>
+
+<p><b>Ad 2 · A2_POV_3pm_ThenNow_v1</b> (POV: IT'S 3 PM. then/now static, 9:16 for Stories and Reels; for Feed use a 4:5 version if Loya provides one, otherwise let Meta place the 9:16)</p>
+<table border="1" cellpadding="8" style="border-collapse:collapse;width:100%;border-color:#cccccc"><tr><td style="background-color:#f7f7f2"><span style="font-family:Courier New">
+<b>Primary text:</b><br>POV: it's 3 pm.<br>Then: the 3 pm slump, brain fog, doomscroll brain, brain not braining.<br>Now: one focus. capsule after breakfast. Natural caffeine + L-theanine for calm focus, BacoMind® brahmi for the long run, B vitamins for everyday brain nutrition.<br>₹25/day on the 12-week course + 10% off your first order.<br><br>
+<b>Headline:</b> For the 3 pm slump<br>
+<b>Description:</b> One capsule. Three jobs.
+</span></td></tr></table>
+
+<p><b>Ad 3 · A3_CoffeeVsUs_static_v1</b> (Them vs. us coffee static, 4:5)</p>
+<table border="1" cellpadding="8" style="border-collapse:collapse;width:100%;border-color:#cccccc"><tr><td style="background-color:#f7f7f2"><span style="font-family:Courier New">
+<b>Primary text:</b><br>Cup no. 4, or one capsule?<br>A café coffee costs about ₹200. focus. starts at about ₹23 a day: 40 mg natural caffeine balanced with L-theanine for calm, steady focus, plus 300 mg BacoMind® brahmi and B vitamins.<br>One capsule a day. Made by doctors. Every dose on the label.<br><br>
+<b>Headline:</b> Skip cup no. 4<br>
+<b>Description:</b> 10% off your first order
+</span></td></tr></table>
+
+<p><b>Ad 4 · A4_BrainFog_Corporate_static_v1</b> ("NO MORE BRAIN FOG." / "Wait, which deck?" static, 4:5 for Feed + 9:16 for Stories and Reels)</p>
+<table border="1" cellpadding="8" style="border-collapse:collapse;width:100%;border-color:#cccccc"><tr><td style="background-color:#f7f7f2"><span style="font-family:Courier New">
+<b>Primary text:</b><br>Wait… which deck?<br>Brain fog makes simple work feel heavier. focus. is one capsule with three jobs: calm focus from natural caffeine + L-theanine, 300 mg BacoMind® brahmi studied over 12 weeks, and B6, B9, B12.<br>Made by doctors. Every dose on the label.<br>₹25/day on the 12-week course + 10% off your first order.<br><br>
+<b>Headline:</b> For foggy afternoons at work<br>
+<b>Description:</b> Individual experiences vary
+</span></td></tr></table>
+
+<h1 style="color:#0e3b30">6. Before publishing (Loya and the building Claude together)</h1>
+<table border="1" cellpadding="6" style="border-collapse:collapse;width:100%;border-color:#cccccc">
+<tr><th style="background-color:#eef4ec;text-align:left">#</th><th style="background-color:#eef4ec;text-align:left">Check</th></tr>
+<tr><td>1</td><td>The new landing page is <b>live</b> and its hero talks about brain fog and the 3 pm slump.</td></tr>
+<tr><td>2</td><td>Opening the ad's Website URL on a phone lands on that page with 10% off applied.</td></tr>
+<tr><td>3</td><td>Account spending limit = ₹1,690 (or ₹2,115).</td></tr>
+<tr><td>4</td><td>Ad set: Purchase · lifetime budget · correct dates · age 23–48 · 8 locations · purchasers excluded.</td></tr>
+<tr><td>5</td><td>All 4 ads: multi-advertiser off, all enhancements off, Shop now, UTM parameters filled, text matches section 5.3.</td></tr>
+<tr><td>6</td><td>Preview each ad in Feed, Stories and Reels. No text is cut off and nothing important sits under the Reels buttons.</td></tr>
+<tr><td>7</td><td>Loya types "publish". Then click Publish.</td></tr>
+</table>
+
+<h1 style="color:#0e3b30">7. After launch (Loya)</h1>
+<table border="1" cellpadding="6" style="border-collapse:collapse;width:100%;border-color:#cccccc">
+<tr><th style="background-color:#eef4ec;text-align:left">When</th><th style="background-color:#eef4ec;text-align:left">Do</th></tr>
+<tr><td>Within 2 hours of approval</td><td>All 4 ads show "Active". Shopify → Analytics → Live view shows visitors with utm_source=meta.</td></tr>
+<tr><td>Thu night → Sat night</td><td><b>Don't edit anything.</b> Editing restarts Meta's learning. Only reply to comments.</td></tr>
+<tr><td>Fri evening</td><td>If total spend is under ₹150 after 24 hours, tell me: Purchase optimisation may be too narrow, and we decide together.</td></tr>
+<tr><td>Any time</td><td>An ad is rejected: send me the reason before editing anything.</td></tr>
+<tr><td>A purchase arrives</td><td>Confirm in Shopify that the order has utm_source=meta. That's the founder's proof. Don't scale mid-run; plan the ₹10,000 round on Monday.</td></tr>
+<tr><td>Mon 7 Dec</td><td>Send me, per ad: amount spent, impressions, link CTR, cost per landing page view, landing page views, checkouts initiated, purchases. Plus the Shopify orders with utm_source=meta.</td></tr>
+</table>
+
+<h1 style="color:#0e3b30">8. Notes for Loya: why these choices</h1>
+<p><b>"Pay per click instead of per impression".</b> Meta only allows paying per link click in <b>Traffic</b> campaigns. Those deliberately find people who click a lot, the opposite of what we want. When you optimise for <b>Purchase</b>, Meta charges per impression but shows the ad to people it predicts will buy. You get fewer, pricier clicks from people more likely to buy. That's the behaviour you described.</p>
+<p><b>"Each creative gets ₹400–500".</b> It won't be an even split. Inside one ad set, Meta moves most of the budget to the 1–2 ads it predicts will convert, often within 24–48 hours. That uneven spend is itself a result: it's Meta's verdict. Compare the ads on link CTR and cost per landing page view, and treat any ad under ₹150 spend as "Meta didn't pick it", not as a loser.</p>
+<p><b>Purchase optimisation on a tiny budget.</b> Meta learns best with about 50 purchases a week, which we won't reach. It still works as a filter: delivery goes to people with an online-buying history. The risk is that it spends slowly; the Friday-evening check covers that.</p>
+<p><b>Affluence targeting.</b> Meta has no job-title or reliable income targeting in India. Household income bands are reported for India, but their accuracy is unclear. The list in 4.1 tells Meta who we mean (iPhone users, frequent travellers, café-coffee drinkers, business readers), and Meta may still go beyond it when it predicts a purchase.</p>
+<p><b>What ₹1,690 can do.</b> It's enough for a few hundred quality visits and a realistic chance at the first purchase. It can't prove Meta works or doesn't. If there's no sale but there are checkouts, the landing page and offer come next, not more ads.</p>
+
+<h1 style="color:#0e3b30">Sources</h1>
+<p>Meta "Andromeda 2.0" (28 Oct 2026, no new settings): https://ansonpj.com/meta-andromeda-2-0-update/ · Consolidated structures: https://www.socialmediaexaminer.com/facebook-ad-algorithm-changes-for-2026-what-marketers-need-to-know/ · Small-budget purchase optimisation: https://adlibrary.com/posts/meta-ads-low-budget-strategy and https://www.stackmatix.com/blog/facebook-ads-minimum-budget-requirements · Household income targeting in India: https://insights.vaizle.com/news/meta-launches-household-income-targeting-in-india/ and https://www.sauravdoesmarketing.com/post/meta-s-new-targeting-option-household-income-targeting-in-india-for-meta-ads-what-it-means-for-mar · iPhone and affluence proxies: https://adlibrary.com/posts/meta-ads-india-playbook-2026 · Placement controls: https://thesocialshepherd.ca/meta-ad-placement-exclusions-2026/ · Creative enhancements: https://www.sparkugc.com/resources/advantage-plus-creative-best-practices-2026 · Multi-advertiser ads: https://ads.expert/insights/meta-multi-advertiser-ads</p>
+<p><i>Internal draft · save my brain. · nothing in this document has been published or spent.</i></p>
+</body></html>
