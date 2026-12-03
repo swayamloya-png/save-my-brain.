@@ -16,16 +16,17 @@ def page(name, body, extra=''):
 P=lambda f:f'../prep/{f}'
 
 # 2. One capsule, three jobs (his "Here's how focus. works" language, on the spilled-jar photo)
-rows=[('80&nbsp;mg L&#8209;theanine +<br>40&nbsp;mg natural caffeine','Paired 2:1 for calm, steady focus within the hour.'),
+rows=[('80&nbsp;mg L&#8209;theanine +<br>40&nbsp;mg natural caffeine','Paired 2:1 for calm, steady<br>focus within the hour.'),
       ('300&nbsp;mg BacoMind<sup>®</sup>&nbsp;brahmi','Studied over 12 weeks for memory and attention.'),
       ('Vitamins B6, B9 and B12','Everyday brain nutrition.')]
 r=''.join(f'<div class="row"><p class="s rt"><b>{a}</b></p><p class="rd">{b}</p></div>' for a,b in rows)
 page('2_one_capsule', f'''
-<div class="ph" style="left:900px;top:560px;width:1220px;height:1525px;background-image:url({P("p42c.jpg")});background-size:cover"></div>
-<p class="s" style="position:absolute;left:130px;top:150px;font-size:132px;line-height:1.04">One capsule.<br><b>Three jobs.</b></p>
-<div style="position:absolute;left:130px;top:610px;width:790px">{r}</div>
-''','''.row{border-top:2px solid var(--rule);padding:46px 0 50px}.rt{font-size:57px;line-height:1.16}
-.rd{font-size:47px;line-height:1.34;color:var(--mut);margin-top:16px}''')
+<div class="ph" style="inset:0;background-image:url({P("p42comp.jpg")});background-size:cover"></div>
+<p class="s" style="position:absolute;left:130px;top:150px;font-size:140px;line-height:1.03">One capsule.<br><b>Three jobs.</b></p>
+<div style="position:absolute;left:130px;top:630px;width:800px">{r}</div>
+<p style="position:absolute;left:130px;top:1790px;font-size:42px;color:var(--g);font-weight:600">Every dose on the label. No proprietary blend.</p>
+''','''.row{border-top:2px solid var(--rule);padding:54px 0 62px}.rt{font-size:60px;line-height:1.15}
+.rd{font-size:48px;line-height:1.34;color:var(--mut);margin-top:18px}''')
 
 # 3. What to expect, on the thinking photo
 steps=[('Day 1','Calm, focused energy<br>within the hour.'),('Week 1','Focus feels a little steadier.'),('Week 4','Afternoons feel less foggy.'),('Week 12','Attention and recall build.')]
@@ -49,10 +50,10 @@ page('4_made_by_doctors', f'''
 ''')
 
 # 5. Ritual, three moments
-cards=[('p38.jpg','50% 40%','One capsule before<br>focused work.'),('p18.jpg','50% 45%','Phone goes<br>in the box.'),('p31.jpg','38% 24%','Lock in.')]
+cards=[('p38.jpg','50% 40%','One capsule before<br>focused work.'),('p18.jpg','50% 45%','Phone goes<br>in the box.'),('p35.jpg','50% 30%','Lock in.')]
 cs=''.join(f'<div class="cd"><div class="im" style="background-image:url({P(f)});background-position:{pos}"></div><p class="s cap">{t}</p></div>' for f,pos,t in cards)
 page('5_ritual', f'''
-<p class="s" style="position:absolute;left:0;width:2000px;text-align:center;top:150px;font-size:108px;line-height:1.08">Capsule in. Phone in. <b>Lock in.</b></p>
+<p class="s" style="position:absolute;left:0;width:2000px;text-align:center;top:165px;font-size:110px;line-height:1.08">Capsule in. Phone in. <b>Lock in.</b></p>
 <div style="position:absolute;left:110px;top:430px;width:1780px;display:grid;grid-template-columns:repeat(3,1fr);gap:40px">{cs}</div>
-''','''.im{width:100%;height:1150px;background-size:cover;border-radius:10px}.cap{font-size:56px;line-height:1.2;margin-top:44px;text-align:center}''')
+''','''.im{width:100%;height:1250px;background-size:cover;border-radius:10px}.cap{font-size:56px;line-height:1.2;margin-top:44px;text-align:center}''')
 print('ok')
