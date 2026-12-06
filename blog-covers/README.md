@@ -28,6 +28,11 @@ Upload each photo to Shopify admin → Content → Files, named `cover-photo-<ha
 | what-form-of-supplements-is-cleanest-to-take | brand capsules photo | "assorted vitamin pills gummies" |
 | famous-people-who-take-nootropics | brand capsules photo | "podcast microphone studio" |
 | the-calm-focus-combo-why-l-theanine-caffeine-works-better-together | chart, not a photo | "green tea cup and coffee cup" |
+| omega-3-for-brain | no cover yet (new, 6 Dec) | "flaxseed walnuts", "fish oil capsules close up" |
+| brain-foods-for-indian-vegetarians | no cover yet (new, 6 Dec) | "indian thali dal vegetables", "spinach lentils bowl" |
+| how-to-stop-overthinking | no cover yet (new, 6 Dec) | "man thinking window", "woman journaling notebook" |
+| do-brain-games-work | no cover yet (new, 6 Dec) | "crossword puzzle pencil", "older adult learning guitar" |
+| supplements-for-memory | no cover yet (new, 6 Dec) | "herbal supplements assorted", "pills on white background" (no brand labels) |
 
 ## Generate a cover
 
