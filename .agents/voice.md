@@ -48,7 +48,8 @@ Write to **one person**, in second person ("you"), as if replying to a friend on
 - **No em dashes or en dashes in copy.** Use a full stop, a comma or a colon.
 - **No "·" separators** in captions or on-image text.
 - **No exclamation marks.** Calm confidence, not excitement.
-- **Sentence case** for headings and on-image text. No ALL CAPS, except a single word for emphasis, rarely.
+- **On-image headlines in all lowercase** are our house style on the grid ("what's inside this jar?", "for those who need to get over brain fog."). Keep them. Captions use normal sentence case. No ALL CAPS, except a single word for emphasis, rarely.
+- **Casual internet words are allowed in organic posts,** sparingly and one per post: "ofc", "kinda", "POV", "lock in", "brain not braining", "-maxxing". **No profanity or near-profanity** ("WTF", "what the hell"): we're a doctor-made health brand and ads re-use organic posts.
 - **Numbers exactly:** 40 mg, 300 mg, 12 weeks, ₹899, ₹25 a day. Use the ₹ symbol, never "Rs." or "INR".
 - **Short paragraphs.** One idea per line on social. Leave white space.
 - **Emojis:** at most 1–2 per caption, never in a reel hook or on-image text. Preferred: 🧠 ☕ 📱 ✅. Avoid 🔥 💯 🚀 💊 and any emoji that implies medicine.
@@ -106,8 +107,14 @@ Rules: FSSAI, ASCI, Drugs & Magic Remedies Act, CCPA. When in doubt, soften or c
 8. **Never** show before/after results, exam marks or ranks, star ratings that aren't real, or fake urgency ("only 3 left", fake countdowns).
 9. **Never** show or name a competitor's pack, logo or trade dress. Compare categories instead: "coffee", "energy drinks", "generic brahmi", "caffeine-only gums".
 10. **Never** target or picture under-18s or school students.
-11. **Never** mention products we haven't launched.
+11. **Never** mention products we haven't launched, and never say focus. helps you sleep.
 12. **Discount codes:** only the public first-order code may appear (currently **focus2026**, 10% off). Never post offline codes.
+13. **"FSSAI licensed", never "FSSAI approved".** FSSAI licenses manufacturers and sellers; it doesn't approve or endorse products.
+14. **No celebrity faces or names to sell.** No photos of Warren Buffett, Lakshmi Mittal or anyone else famous, and no implied endorsement. Indian courts protect personality rights, and press photos are copyrighted. Describe a public habit in text, with a credited source, without their picture.
+15. **Music:** use only Instagram's licensed commercial audio library (business account). No chart songs (e.g., Rihanna, Drake); they can get muted or taken down, and they can't be boosted as ads.
+16. **Disease hooks are off-limits even as jokes:** "I think I have a disease 😱" style hooks invite a Drugs & Magic Remedies Act problem. Use "I think my brain is buffering."
+17. **Offers expire, so posts must too.** When a sale ends (e.g., the Black Friday 50% off), archive the post. A visitor who sees "50% off" and then lands on ₹899 feels tricked, and "only for today" must actually be only for today.
+18. **Traditional claims need the safe version:** not "monks used this herb to memorise scriptures and mathematical formulas", but "brahmi has been used in Ayurveda for centuries; we use a standardised extract studied in people".
 
 ## 7. Format playbook
 
@@ -197,6 +204,38 @@ Rules: FSSAI, ASCI, Drugs & Magic Remedies Act, CCPA. When in doubt, soften or c
 > Our 3-step ritual for the first hour of real work.
 > What's your phone-free hack? Tell us below.
 
+## 9b. What's working on our account (Insights, 30 days to 7 Dec 2026)
+
+- **43,233 views from 18,927 accounts. 80.6% non-followers.** Reels bring 83% of views; static posts 0.7%. **Reels are the growth engine.**
+- **Static posts and carousels still earn 32.7% of interactions.** They speak to people who already follow.
+- **Top reels by views:**
+  - "your attention span has become low" (7k)
+  - "made live by your demand… cause just like us you wanted to deal with brain fog" (3.7k)
+  - Black Friday (2.7k)
+  - Broadway store (1.8k)
+  - Dr. Annie "pinch me moment" (1.3k)
+- **Top by interactions:**
+  - "focus. now live" (63)
+  - Broadway (53)
+  - "for those who need to get over brain fog" (51)
+  - Dr. Annie talking-head reels (46, 43)
+- **What wins:** product in hand plus a brain-fog hook; real-world proof (Broadway shelf); Dr. Annie talking to camera (car selfie or office); lowercase serif hooks.
+- **The leak:** 18,927 viewers became 756 profile visits (4%) and 62 link taps. Followers are only 246. **People watch, visit, and don't follow.** Every post should give a reason to follow (a series, a promise of the next part); the bio and pinned posts must answer "what is this and why trust it" in 3 seconds.
+
+**Do more of:**
+- Dr. Annie talking-head reels with one relatable hook.
+- Product in hand in real places (WeWork, Broadway, a desk).
+- "what's inside this jar?" style explainers.
+- Running series:
+  - "brain hacks"
+  - "nootropics, explained"
+  - "is it worth it?" (creatine, ashwagandha, coffee)
+
+**Do less of:**
+- Celebrity carousels.
+- Stock-looking lifestyle photos.
+- Sale posts without an end date.
+
 ## 10. Content pillars (rough weekly mix)
 
 | Pillar | Share | Examples |
@@ -231,5 +270,7 @@ Rules: FSSAI, ASCI, Drugs & Magic Remedies Act, CCPA. When in doubt, soften or c
 - [ ] No exclamation marks, em dashes or "·" separators. At most 2 emojis.
 - [ ] Hook works in the first line or the first 2 seconds.
 - [ ] One CTA only.
-- [ ] Nobody under 18, no competitor packs, no unlaunched products.
+- [ ] Nobody under 18, no competitor packs, no unlaunched products, no "sleep".
+- [ ] No celebrity photos or names used to sell. Licensed commercial audio only.
+- [ ] Any offer has a real end date; archive the post when it ends.
 - [ ] A human (Loya or Dr. Annie) approves before anything is posted. The agent drafts; it never publishes.
