@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>focus. | from fog to focus</title>
+<meta name="description" content="focus. by save my brain.: a daily nootropic with BacoMind®, L-theanine, natural caffeine and B vitamins. Prototype of a scroll-driven 3D story.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  premium, hushed, doctor-led: a night sky of light that slowly comes to order
+   IDEA   brain fog as a cloud of light; scrolling gathers it into each ingredient, one capsule, then the target from the focus. label
+   PICTURE one live WebGL particle field behind the whole story (Three.js), shape on the right on laptops, top half on phones
+   COLOUR deep brand navy #14102C ground, cream #F4EEF8 ink, lavender #C4BEF0 support, leaf, tea and bean colours only inside the particles
+   TYPE   IBM Plex Serif (the brand wordmark face) for headlines, Public Sans (the site body face) for text
+   LAYOUT laptop: copy column left, 3D shape right, progress rail far right; phone: shape top half, copy panel below */
+:root{--bg:#14102C;--bg2:#1B1638;--ink:#F4EEF8;--mute:#B9B3D6;--lav:#C4BEF0;--line:rgba(196,190,240,.22);color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2{font-family:"IBM Plex Serif",Georgia,serif;font-weight:400;letter-spacing:-.025em;line-height:1.04;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,6.4vw,92px)}
+h2{font-size:clamp(34px,4.4vw,60px)}
+p{margin:0}
+
+#gl{position:fixed;inset:0;width:100%;height:100%;display:block;z-index:0}
+.veil{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(120% 90% at 70% 45%,transparent 40%,rgba(10,8,26,.55) 100%)}
+.nogl #gl{display:none}
+.nogl .veil{background:radial-gradient(70% 60% at 72% 45%,#2b2360 0%,#14102C 70%)}
+
+header{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px max(4vw,16px);background:rgba(20,16,44,.55);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid rgba(196,190,240,.08)}
+.word{font-family:"IBM Plex Serif",serif;font-size:22px;text-decoration:none;letter-spacing:-.01em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:46px;padding:0 22px;border-radius:10px;background:var(--ink);color:#251E4C;font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap;transition:transform .2s,background .2s}
+.btn:hover{background:#fff;transform:translateY(-1px)}
+.btn:focus-visible,.rail a:focus-visible,.word:focus-visible{outline:3px solid var(--lav);outline-offset:3px}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
+.bar{position:fixed;top:0;left:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--lav);z-index:6}
+
+.rail{position:fixed;right:max(2.2vw,14px);top:50%;transform:translateY(-50%);z-index:5;display:flex;flex-direction:column;gap:14px;list-style:none;margin:0;padding:0}
+.rail a{display:flex;align-items:center;justify-content:flex-end;gap:10px;text-decoration:none;font-size:13px;color:var(--mute);min-height:20px}
+.rail a span{opacity:0;transform:translateX(6px);transition:.25s}
+.rail a i{width:7px;height:7px;border-radius:50%;background:rgba(196,190,240,.35);transition:.25s;flex:none}
+.rail a:hover span,.rail a[aria-current=true] span{opacity:1;transform:none}
+.rail a[aria-current=true]{color:var(--ink)}
+.rail a[aria-current=true] i{background:var(--ink);transform:scale(1.5)}
+
+main{position:relative;z-index:2}
+.st{min-height:100svh;display:grid;align-items:center;padding:110px max(6vw,16px) 80px}
+.st+.st{min-height:115svh}
+.copy{max-width:31rem;display:grid;gap:22px}
+.st:first-child .copy{max-width:40rem}
+.kick{font-size:15px;color:var(--lav);font-weight:500}
+.lede{font-size:clamp(17px,1.35vw,19px);color:var(--mute);max-width:30em}
+h1,h2,.lede,.kick{text-shadow:0 0 18px #14102C,0 0 4px #14102C}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.facts li{font-size:14px;padding:6px 12px;border-radius:99px;box-shadow:inset 0 0 0 1px var(--line);color:var(--ink);white-space:nowrap;background:rgba(20,16,44,.35)}
+.facts b{font-weight:600}
+.cue{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--mute);margin-top:18px}
+.cue i{width:1px;height:40px;background:linear-gradient(var(--lav),transparent);animation:cue 2.4s ease-in-out infinite}
+@keyframes cue{0%{transform:scaleY(.2);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}100%{transform:scaleY(.2);transform-origin:bottom}}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.tl li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
+.tl b{font-family:"IBM Plex Serif",serif;font-weight:400;font-size:18px;white-space:nowrap}
+.tl span{color:var(--mute)}
+.price{font-size:15px;color:var(--mute)}
+
+footer{position:relative;z-index:2;background:var(--bg);border-top:1px solid var(--line);padding:40px max(6vw,16px) 48px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px 48px;font-size:14px;color:var(--mute)}
+footer .word{color:var(--ink)}
+footer p+p{margin-top:8px}
+
+@media (max-width:760px){
+  .rail{display:none}
+  header{padding:12px 16px}
+  .word{font-size:19px}
+  header .btn{min-height:42px;padding:0 16px;font-size:14px}
+  .st{align-items:end;padding:0 16px 56px}
+  .st+.st{min-height:120svh}
+  .st:first-child{min-height:100svh}
+  .copy{max-width:none;gap:16px;padding:20px 18px 22px;border-radius:18px;background:rgba(20,16,44,.72);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px var(--line)}
+  .st:first-child .copy{background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;padding:0 2px}
+  h1{font-size:clamp(40px,11vw,56px)}
+  h2{font-size:clamp(30px,8.4vw,40px)}
+  .lede{font-size:16px}
+  .tl li{grid-template-columns:7.2em minmax(0,1fr);gap:10px;padding:10px 0;font-size:14.5px}
+  .tl b{font-size:16px}
+  #focus .price{display:none}
+  #focus h2{font-size:52px!important}
+  .cue{display:none}
+  footer{grid-template-columns:minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cue i{animation:none}.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="bar" id="bar"></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="veil"></div>
+
+<header>
+  <a class="word" href="https://savemybrain.in/">save my brain.</a>
+  <a class="btn" href="https://savemybrain.in/products/focus">Shop focus.</a>
+</header>
+
+<nav aria-label="Story progress"><ol class="rail" id="rail"></ol></nav>
+
+<main>
+  <section class="st" id="fog" data-k="Fog">
+    <div class="copy">
+      <p class="kick">focus. by save my brain.</p>
+      <h1>From scattered to focused.</h1>
+      <p class="lede">A daily nootropic for focus, clarity and calm energy, built for overstimulated minds.</p>
+      <div class="row"><a class="btn" href="https://savemybrain.in/products/focus">Shop focus.</a><a class="btn ghost" href="#formula">See the formula</a></div>
+      <p class="cue"><i></i>Scroll to clear the fog</p>
+    </div>
+  </section>
+
+  <section class="st" id="noise" data-k="Scatter">
+    <div class="copy">
+      <p class="kick">The problem</p>
+      <h2>Scroll. Ping. Switch. Repeat.</h2>
+      <p class="lede">The digital world was built to capture attention. You struggle to stay with one task long enough to finish it, and by the afternoon you hit a wall.</p>
+    </div>
+  </section>
+
+  <section class="st" id="formula" data-k="BacoMind®">
+    <div class="copy">
+      <p class="kick">Ingredient one</p>
+      <h2>BacoMind®, the clinically studied brahmi.</h2>
+      <p class="lede">A standardised Bacopa monnieri extract, so every batch carries a consistent level of bacosides. It builds with daily use: its human trials ran for 12 weeks.</p>
+      <ul class="facts"><li><b>300 mg</b> per capsule</li><li>Memory and recall</li></ul>
+    </div>
+  </section>
+
+  <section class="st" id="calm" data-k="Calm energy">
+    <div class="copy">
+      <p class="kick">Ingredients two and three</p>
+      <h2>L-theanine, with natural caffeine.</h2>
+      <p class="lede">Caffeine alone spikes and crashes. Paired 1:2 with L-theanine, the amino acid that makes green tea feel calm, it becomes a lift without the jolt.</p>
+      <ul class="facts"><li><b>80 mg</b> L-theanine</li><li><b>40 mg</b> caffeine</li><li>Less than half a cup of coffee</li></ul>
+    </div>
+  </section>
+
+  <section class="st" id="vitamins" data-k="B vitamins">
+    <div class="copy">
+      <p class="kick">Everyday brain nutrition</p>
+      <h2>B6, B9 and B12.</h2>
+      <p class="lede">Three B vitamins that support normal nervous system function, working alongside each other.</p>
+      <ul class="facts"><li><b>2 mg</b> B6</li><li><b>300 mcg DFE</b> folate</li><li><b>2.2 mcg</b> B12</li></ul>
+    </div>
+  </section>
+
+  <section class="st" id="capsule" data-k="One capsule">
+    <div class="copy">
+      <p class="kick">All of it, together</p>
+      <h2>One capsule. One a day.</h2>
+      <p class="lede">Ingredients studied in people, at the doses used in that research, with every dose printed on the label.</p>
+      <ul class="facts"><li>30 capsules</li><li>100% vegetarian</li><li>Doctor-led</li></ul>
+    </div>
+  </section>
+
+  <section class="st" id="focus" data-k="focus.">
+    <div class="copy">
+      <h2 style="font-size:clamp(56px,7vw,104px)">focus.</h2>
+      <p class="lede">Clearer today, sharper every week.</p>
+      <ul class="tl">
+        <li><b>After 1 day</b><span>Calm, clear focus within the hour</span></li>
+        <li><b>After 6 weeks</b><span>BacoMind® starts to build up</span></li>
+        <li><b>After 12 weeks</b><span>The point most Bacopa studies measure</span></li>
+      </ul>
+      <div class="row"><a class="btn" href="https://savemybrain.in/products/focus">Shop focus. · Rs. 899</a><span class="price">Free shipping across India</span></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div><a class="word" href="https://savemybrain.in/">save my brain.</a><p style="margin-top:8px">Nootropics, an app and a doctor, all built for a brain on screens.</p></div>
+  <div>
+    <p>Contains natural caffeine (40 mg, less than half a cup of coffee). For healthy adults 18+. Not for pregnancy, breastfeeding or caffeine sensitivity. A nutraceutical, not a medicine: not for medicinal use.</p>
+    <p>Prototype for internal review. Not the live site.</p>
+  </div>
+</footer>
+
+<script src="three.min.js"></script>
+<script>
+{
+/* ---------- story data ---------- */
+const secs=[...document.querySelectorAll(".st")];
+const NS=secs.length; // 7 stages
+// per-stage look: point size, brightness, drift, auto-turn, pointer push, sits-in-slot
+const LOOK=[
+  {size:3.4,alpha:.62,amp:.85,turn:0,push:1.0,slot:0},
+  {size:1.7,alpha:1.0,amp:.30,turn:0,push:.6,slot:0},
+  {size:1.2,alpha:.92,amp:.035,turn:1,push:.15,slot:1},
+  {size:1.2,alpha:.92,amp:.035,turn:1,push:.15,slot:1},
+  {size:1.2,alpha:.92,amp:.045,turn:1,push:.15,slot:1},
+  {size:1.1,alpha:.85,amp:.025,turn:1,push:.15,slot:1},
+  {size:1.25,alpha:.95,amp:0,turn:0,push:.05,slot:1}
+];
+
+/* ---------- rail + progress ---------- */
+const rail=document.getElementById("rail"),bar=document.getElementById("bar");
+rail.innerHTML=secs.map((s,i)=>`<li><a href="#${s.id}" data-i="${i}"><span></span><i></i></a></li>`).join("");
+const links=[...rail.querySelectorAll("a")];
+links.forEach((a,i)=>a.querySelector("span").textContent=secs[i].dataset.k);
+
+/* ---------- shapes (identical particle order in every stage) ---------- */
+const hex=h=>[parseInt(h.slice(1,3),16)/255,parseInt(h.slice(3,5),16)/255,parseInt(h.slice(5,7),16)/255];
+const mix=(a,b,t)=>[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,a[2]+(b[2]-a[2])*t];
+const C={};for(const[k,v]of Object.entries({fogA:"#4d4878",fogB:"#a29dc2",red:"#ff5a4e",streak:"#8f8ab8",blue:"#79a2ff",leafA:"#3c8a47",leafB:"#b3dc96",stem:"#86b46f",flower:"#ffffff",tea:"#a7c564",teaRib:"#e6f2ad",beanA:"#9a6238",beanB:"#f0c690",groove:"#4a2a1a",pink:"#f4b3c4",lav:"#c4bef0",cream:"#f7e0ab",capA:"#6f8d4e",capB:"#c9dc9e",powder:"#8a9a62",seam:"#f4f0ff",ring:"#efeafa",core:"#ffffff",arrow:"#c4bef0"}))C[k]=hex(v);
+function rng(s){return()=>(s=s*16807%2147483647)/2147483647}
+
+function build(N){
+  const r=rng(20261208),G=()=>(r()+r()+r()-1.5)/1.5;
+  const P=[],K=[];for(let k=0;k<NS;k++){P.push(new Float32Array(N*3));K.push(new Float32Array(N*3))}
+  const set=(k,i,x,y,z,c)=>{P[k].set([x,y,z],i*3);K[k].set(c,i*3)};
+  const streaks=[];for(let j=0;j<90;j++){const a=r()*6.283;streaks.push({x:(r()-.5)*24,y:(r()-.5)*13,z:(r()-.5)*6-1,dx:Math.cos(a),dy:Math.sin(a)*.55,L:1.2+r()*3.8,c:r()<.12?C.red:r()<.15?C.blue:C.streak})}
+  const unit=()=>{let x,y,z,d;do{x=G();y=G();z=G();d=Math.hypot(x,y,z)}while(d<.05);return[x/d,y/d,z/d]};
+  for(let i=0;i<N;i++){
+    // 0 fog: soft lumpy haze across the whole view
+    {const lump=i%5===0;set(0,i,G()*(lump?6:12),G()*(lump?3.5:7),G()*5-1.5,mix(C.fogA,C.fogB,r()))}
+    // 1 scatter: streaks flying in every direction, a few red "notification" flecks
+    {const s=streaks[i%90],t=r();set(1,i,s.x+s.dx*s.L*t+G()*.04,s.y+s.dy*s.L*t+G()*.04,s.z,s.c)}
+    // 2 bacopa sprig: stem, opposite rounded leaves, a few white flowers
+    {const u=r(),stem=t=>[.35*Math.sin(t*3),-3.5+6.8*t,.22*Math.cos(t*2)];
+     if(u<.2){const t=r(),p=stem(t);set(2,i,p[0]+G()*.05,p[1],p[2]+G()*.05,C.stem)}
+     else if(u<.235){const t=[.46,.7,.94][i%3],p=stem(t),side=(i%2?1:-1);const a=r()*6.283,rr=Math.sqrt(r())*.17;set(2,i,p[0]+side*.55+Math.cos(a)*rr,p[1]+.2+Math.sin(a)*rr,p[2]+.3,mix(C.flower,C.lav,r()*.3))}
+     else{const k=Math.floor(r()*7),side=r()<.5?0:Math.PI,t=.07+k*.135,n=stem(t);
+      const L=1.35-k*.08,W=.85-k*.05,rr=Math.sqrt(r()),an=r()*6.283;
+      const lx=(Math.cos(an)*rr*.5+.5)*L,ly=Math.sin(an)*rr*W/2*(.7+.3*lx/L),lz=.5*(ly/W)**2;
+      const th=side?Math.PI-.42:.42,be=(k%2?.55:-.55)*(side?-1:1),cb=Math.cos(be);
+      const A=[Math.cos(th)*cb,Math.sin(th)*cb,Math.sin(be)],B=[-Math.sin(th),Math.cos(th),0],Nn=[A[1]*B[2]-A[2]*B[1],A[2]*B[0]-A[0]*B[2],A[0]*B[1]-A[1]*B[0]];
+      set(2,i,(n[0]+A[0]*lx+B[0]*ly+Nn[0]*lz)*1.2,n[1]+A[1]*lx+B[1]*ly+Nn[1]*lz,(n[2]+A[2]*lx+B[2]*ly+Nn[2]*lz)*1.2,mix(C.leafA,C.leafB,lx/L*.75+r()*.25))}}
+    // 3 tea leaf (L-theanine) beside a coffee bean (caffeine)
+    {if(i<N*.56){const t=r(),u=r(),wid=tt=>1.2*Math.pow(Math.sin(Math.PI*tt),.85)*(1-.25*tt);
+       let tt=t,s,c=C.tea;
+       if(u<.2){s=G()*.025;c=C.teaRib}
+       else if(u<.38){const v=Math.floor(r()*9),q=r(),sg=r()<.5?-1:1;tt=.1+v*.09+q*.12;s=sg*q*wid(tt)*.92;c=mix(C.tea,C.teaRib,.6)}
+       else{s=(r()*2-1)*wid(t);if(Math.abs(s)>.88*wid(t))s+=.05*Math.sin(t*80)}
+       const L=-2.7+5.4*tt,a=-.55,ux=Math.sin(a),uy=Math.cos(a),vx=Math.cos(a),vy=-Math.sin(a);
+       const z=.35*(s/1.2)**2-.4*Math.sin(Math.PI*tt);
+       set(3,i,-2.35+ux*L+vx*s,.25+uy*L+vy*s,z,mix(c,[1,1,1],Math.max(0,s)*.08))}
+     else{const d=unit();let x=d[0]*1.2,y=d[1]*1.62,z=d[2]*.92,c=mix(C.beanA,C.beanB,Math.max(0,Math.min(1,(d[0]*.6+d[2]*.5+d[1]*.3)*.6+.45)));
+       if(z>0){z*=.72;if(Math.abs(x-.16*Math.sin(y*2.4))<.09){z*=.35;c=C.groove}}
+       const a=.4;set(3,i,2.6+x*Math.cos(a)-y*Math.sin(a),-.25+x*Math.sin(a)+y*Math.cos(a),z,c)}}
+    // 4 B6, B9, B12: three spheres, each with its own orbit
+    {const k=i%3,ang=1.571+k*2.094,cx=Math.cos(ang)*2.35,cy=Math.sin(ang)*2.35-.25,col=[C.pink,C.lav,C.cream][k];
+     if(r()<.64){const d=unit();set(4,i,cx+d[0]*.95,cy+d[1]*.95,d[2]*.95,mix(col,[1,1,1],Math.max(0,(d[0]+d[1]+d[2])*.22)))}
+     else{const a=r()*6.283,tilt=.5+k*.85,R=1.6+G()*.02;set(4,i,cx+Math.cos(a)*R,cy+Math.sin(a)*R*Math.cos(tilt),Math.sin(a)*R*Math.sin(tilt),mix(col,[.35,.33,.55],.35))}}
+    // 5 the capsule: two-tone shell, bright seam, powder inside
+    {const R=1.15,H=1.75;let x,y,z,c;const u=r();
+     if(u<.13){x=(r()*2-1)*(H+.4);y=G()*.55;z=G()*.55;c=C.powder}
+     else if(u<.62){x=(r()*2-1)*H;const a=r()*6.283;y=Math.cos(a)*R;z=Math.sin(a)*R;c=x<.12?C.capA:C.capB}
+     else{const d=unit(),sg=r()<.5?-1:1;x=sg*(H+Math.abs(d[0])*R);y=d[1]*R;z=d[2]*R;c=sg<0?C.capA:C.capB}
+     if(u>=.13&&Math.abs(x-.12)<.05)c=C.seam;
+     if(u>=.13)c=mix(c,[1,1,1],Math.max(0,y/R)*.3);
+     const a=.42;set(5,i,x*Math.cos(a)-y*Math.sin(a),x*Math.sin(a)+y*Math.cos(a),z,c)}
+    // 6 the target and arrow from the focus. label: perfectly still
+    {const u=r();
+     if(u<.11){const f=r();
+       if(f<.72){const t=r();set(6,i,.3+t*3.5,.3+t*3.5,0,C.arrow)}
+       else{const s=[3.15,3.45,3.75][i%3],q=r(),side=r()<.5?1:-1,h=.7071;set(6,i,s+side*q*.42*h+q*.36*h,s-side*q*.42*h+q*.36*h,0,C.arrow)}}
+     else if(u<.2){const a=r()*6.283,rr=Math.sqrt(r())*.38;set(6,i,Math.cos(a)*rr,Math.sin(a)*rr,0,C.core)}
+     else{const q=r()*6,ri=q<1?1:q<3?2:3,a=r()*6.283,R=ri*1.07+G()*.04;set(6,i,Math.cos(a)*R,Math.sin(a)*R,G()*.03,C.ring)}}
+  }
+  const rnd=new Float32Array(N*4),del=new Float32Array(N);
+  for(let i=0;i<N;i++){rnd[i*4]=r()*6.283;rnd[i*4+1]=r()*6.283;rnd[i*4+2]=r()*6.283;rnd[i*4+3]=.55+r()*.9;del[i]=r()}
+  return{P,K,rnd,del};
+}
+
+/* ---------- scroll -> stage ---------- */
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const ease=t=>t<=0?0:t>=1?1:t*t*(3-2*t);
+let centers=[];
+function measure(){centers=secs.map(s=>s.offsetTop+s.offsetHeight/2)}
+function stageFromScroll(){
+  const mid=scrollY+innerHeight/2;
+  if(mid<=centers[0])return 0;
+  for(let k=0;k<NS-1;k++){if(mid<centers[k+1]){const f=(mid-centers[k])/(centers[k+1]-centers[k]);return k+ease((f-.18)/.64)}}
+  return NS-1;
+}
+let active=-1;
+function ui(S){
+  const doc=document.documentElement,max=doc.scrollHeight-innerHeight;bar.style.transform=`scaleX(${max>0?scrollY/max:0})`;
+  const k=Math.round(S);if(k!==active){active=k;links.forEach((a,i)=>a.setAttribute("aria-current",i===k?"true":"false"))}
+}
+
+/* ---------- WebGL ---------- */
+let gl3=null;
+try{if(window.THREE){const t=document.createElement("canvas");gl3=t.getContext("webgl")||t.getContext("experimental-webgl")}}catch(e){gl3=null}
+if(!gl3){
+  document.documentElement.classList.add("nogl");
+  measure();addEventListener("resize",measure);addEventListener("scroll",()=>ui(stageFromScroll()),{passive:true});ui(0);
+}else{
+  const cores=navigator.hardwareConcurrency||4,small=innerWidth<760;
+  const N=small?(cores<=4?5000:7000):(cores<=4?9000:14000);
+  const D=build(N);
+  const canvas=document.getElementById("gl");
+  const renderer=new THREE.WebGLRenderer({canvas,antialias:false,alpha:false,powerPreference:"high-performance"});
+  renderer.setClearColor(0x14102C,1);
+  const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(40,1,.1,100);camera.position.set(0,0,14);
+  const geo=new THREE.BufferGeometry();
+  const aFrom=new THREE.BufferAttribute(new Float32Array(N*3),3),aTo=new THREE.BufferAttribute(new Float32Array(N*3),3);
+  const cFrom=new THREE.BufferAttribute(new Float32Array(N*3),3),cTo=new THREE.BufferAttribute(new Float32Array(N*3),3);
+  [aFrom,aTo,cFrom,cTo].forEach(a=>a.setUsage(THREE.DynamicDrawUsage));
+  geo.setAttribute("position",aFrom);geo.setAttribute("aTo",aTo);geo.setAttribute("cFrom",cFrom);geo.setAttribute("cTo",cTo);
+  geo.setAttribute("aRnd",new THREE.BufferAttribute(D.rnd,4));geo.setAttribute("aDelay",new THREE.BufferAttribute(D.del,1));
+  geo.boundingSphere=new THREE.Sphere(new THREE.Vector3(),100);
+  const U={uT:{value:0},uTime:{value:0},uAmp:{value:1},uSize:{value:2},uAlpha:{value:.3},uPR:{value:1},uScale:{value:1},uOff:{value:new THREE.Vector2()},
+    uSlotA:{value:0},uSlotB:{value:0},uRot:{value:0},uTilt:{value:0},uPtr:{value:new THREE.Vector2(99,99)},uPush:{value:1},uH:{value:800}};
+  const mat=new THREE.ShaderMaterial({uniforms:U,transparent:true,depthWrite:false,depthTest:false,blending:THREE.AdditiveBlending,
+    vertexShader:`
+      attribute vec3 aTo;attribute vec3 cFrom;attribute vec3 cTo;attribute vec4 aRnd;attribute float aDelay;
+      uniform float uT,uTime,uAmp,uSize,uPR,uScale,uSlotA,uSlotB,uRot,uTilt,uPush,uH;uniform vec2 uOff,uPtr;
+      varying vec3 vC;varying float vA;
+      void main(){
+        float t=clamp(uT*1.45-aDelay*.45,0.,1.);t=t*t*(3.-2.*t);
+        vec3 p=mix(position,aTo,t);
+        float slot=mix(uSlotA,uSlotB,t);
+        p+=uAmp*vec3(sin(uTime*.55+aRnd.x),sin(uTime*.47+aRnd.y),cos(uTime*.38+aRnd.z))*(.6+.4*sin(uTime*.2+aRnd.x));
+        float r=uRot*slot,cr=cos(r),sr=sin(r);p=vec3(p.x*cr+p.z*sr,p.y,-p.x*sr+p.z*cr);
+        float tl=uTilt*slot,ct=cos(tl),st=sin(tl);p=vec3(p.x,p.y*ct-p.z*st,p.y*st+p.z*ct);
+        p*=mix(1.,uScale,slot);p.xy+=uOff*slot;
+        vec2 d=p.xy-uPtr;float dd=dot(d,d);p.xy+=normalize(d+1e-4)*uPush*1.6*exp(-dd/2.2);
+        vec4 mv=modelViewMatrix*vec4(p,1.);
+        gl_Position=projectionMatrix*mv;
+        gl_PointSize=uSize*aRnd.w*uPR*(uH/900.)*(55./-mv.z);
+        vC=mix(cFrom,cTo,t);
+        vA=.6+.4*sin(aRnd.y*3.+uTime*.8*uAmp);
+      }`,
+    fragmentShader:`
+      uniform float uAlpha;varying vec3 vC;varying float vA;
+      void main(){float d=length(gl_PointCoord-.5);if(d>.5)discard;
+        float a=smoothstep(.5,.0,d);a=a*a*(.55+.45*smoothstep(.22,.0,d));
+        gl_FragColor=vec4(vC*a*uAlpha*vA,1.);}`
+  });
+  scene.add(new THREE.Points(geo,mat));
+
+  let curA=-1,curB=-1;
+  function load(A,B){
+    if(A===curA&&B===curB)return;curA=A;curB=B;
+    aFrom.array.set(D.P[A]);aTo.array.set(D.P[B]);cFrom.array.set(D.K[A]);cTo.array.set(D.K[B]);
+    [aFrom,aTo,cFrom,cTo].forEach(a=>a.needsUpdate=true);
+    U.uSlotA.value=LOOK[A].slot;U.uSlotB.value=LOOK[B].slot;
+  }
+  let halfW=5,halfH=5;
+  function size(){
+    const w=innerWidth,h=innerHeight;renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.75));renderer.setSize(w,h,false);
+    camera.aspect=w/h;camera.updateProjectionMatrix();U.uPR.value=renderer.getPixelRatio();U.uH.value=h;
+    halfH=Math.tan(20*Math.PI/180)*14;halfW=halfH*camera.aspect;
+    if(w<760){U.uScale.value=Math.min(halfW*.8/4.3,halfH*.33/4.3);U.uOff.value.set(0,halfH*.44)}
+    else{U.uScale.value=Math.min(halfW*.46/4.3,halfH*.8/4.3,1.3);U.uOff.value.set(halfW*.42,0)}
+    measure();
+  }
+  size();addEventListener("resize",size);
+  addEventListener("load",measure);document.fonts&&document.fonts.ready.then(measure);
+
+  const ptr={x:99,y:99,tx:99,ty:99,cx:0,cy:0};
+  addEventListener("pointermove",e=>{ptr.tx=(e.clientX/innerWidth*2-1)*halfW;ptr.ty=-(e.clientY/innerHeight*2-1)*halfH;ptr.cx=e.clientX/innerWidth-.5;ptr.cy=e.clientY/innerHeight-.5},{passive:true});
+  document.addEventListener("pointerleave",()=>{ptr.tx=99;ptr.ty=99});
+
+  let S=stageFromScroll(),last=performance.now(),clock=0;
+  function frame(now){
+    const dt=Math.min(.05,(now-last)/1000);last=now;clock+=reduce?0:dt;
+    const target=stageFromScroll();S+=reduce?(target-S):(target-S)*(1-Math.exp(-dt*6));if(Math.abs(target-S)<1e-4)S=target;
+    const A=Math.min(NS-1,Math.floor(S)),B=Math.min(NS-1,A+1),t=A===B?0:S-A;
+    load(A,B);
+    const la=LOOK[A],lb=LOOK[B],lt=ease(t),L=k=>la[k]+(lb[k]-la[k])*lt;
+    U.uT.value=t;U.uTime.value=clock;U.uAmp.value=L("amp")*(reduce?.2:1);U.uSize.value=L("size");U.uAlpha.value=L("alpha")*(N>10000?.8:1);
+    U.uRot.value=L("turn")*(reduce?.35:Math.sin(clock*.22)*.55+ptr.cx*.5);U.uTilt.value=L("turn")*(reduce?0:ptr.cy*.25);
+    U.uPush.value=reduce?0:L("push");
+    ptr.x+=(ptr.tx-ptr.x)*.08;ptr.y+=(ptr.ty-ptr.y)*.08;U.uPtr.value.set(ptr.x,ptr.y);
+    camera.position.x+=((reduce?0:ptr.cx*.6)-camera.position.x)*.04;camera.position.y+=((reduce?0:-ptr.cy*.4)-camera.position.y)*.04;camera.lookAt(0,0,0);
+    renderer.render(scene,camera);ui(S);
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+}
+}
+</script>
+</body>
+</html>
