@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>save my brain. | the push your brain needs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  calm, scientific, few words: the visuals carry the story
+   IDEA   one violet thread = your attention, drawn live: drift, knot, chart, neuron, arrow, countdown, full stop
+   PICTURE full-screen WebGL stage; 2D thread layer as its backdrop; 3D focus. bottle in the product chapter
+   COLOUR Cloud Dance #F0EEE9 ground, Midnight Violet #251E4C thread and type, Lilac #C4BEF0 + Soft Blue #CADEFE mist, Focus green #032D21 for focus.
+   TYPE   IBM Plex Serif + Public Sans (brand guide)
+   LAYOUT pinned stage, chapters change with scroll; words sit left, picture right */
+:root{--cloud:#F0EEE9;--violet:#251E4C;--lilac:#C4BEF0;--blue:#CADEFE;--green:#032D21}
+*{box-sizing:border-box;margin:0}
+html,body{background:var(--cloud);color:var(--violet);font:17px/1.5 "Public Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+#stage{position:fixed;inset:0;width:100vw;height:100vh;display:block}
+#track{height:900vh}
+nav{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:22px 4.5vw;z-index:5;transition:color .3s}
+.word{font-family:"IBM Plex Serif",serif;font-size:24px;letter-spacing:-.01em}
+.btn{display:inline-block;background:var(--violet);color:var(--cloud);font-weight:600;font-size:15px;padding:13px 22px;border-radius:10px;text-decoration:none}
+nav.dark{color:var(--cloud)}nav.dark .btn{background:var(--cloud);color:var(--green)}
+.ch{position:fixed;z-index:4;pointer-events:none;will-change:opacity,transform}
+.ch a{pointer-events:auto}
+.big{font-family:"IBM Plex Serif",serif;font-weight:400;letter-spacing:-.03em;line-height:1.02}
+.sub{font-size:19px;color:#5a5378;margin-top:18px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.chips span{font-size:15px;padding:8px 14px;border-radius:99px;border:1px solid rgba(240,238,233,.35);white-space:nowrap}
+.tiny{font-size:13px;color:#7a7496}
+#end{left:0;right:0;text-align:center}
+#dotw{display:inline-block;width:.18em}
+@media (prefers-reduced-motion:reduce){.ch{transition:none}}
+</style>
+</head>
+<body>
+<canvas id="stage"></canvas>
+<nav id="nav"><span class="word">save my brain.</span><a class="btn" href="https://savemybrain.in/products/focus">Shop focus.</a></nav>
+
+<div class="ch" id="c0" style="left:7vw;top:24vh;width:46vw"><h1 class="big" style="font-size:clamp(48px,6.4vw,104px)">The push your brain needs.</h1></div>
+<div class="ch" id="c1" style="left:7vw;top:36vh;width:34vw"><h2 class="big" style="font-size:clamp(38px,4.4vw,72px)">Scroll. Ping. Switch. Repeat.</h2></div>
+<div class="ch" id="c2" style="left:7vw;top:12vh;width:60vw"><h2 class="big" style="font-size:clamp(34px,3.6vw,60px)">20 years of screens.</h2><p class="tiny" style="margin-top:10px">Attention, 2000 to today. Illustrative.</p></div>
+<div class="ch" id="c3" style="left:7vw;bottom:12vh;width:34vw"><h2 class="big" style="font-size:clamp(34px,3.6vw,60px)">So we built a way back.</h2></div>
+<div class="ch" id="c4" style="left:7vw;top:26vh;width:40vw;color:#F0EEE9"><h2 class="big" style="font-size:clamp(80px,9vw,150px)">focus.</h2>
+  <div class="chips"><span>BacoMind® 300 mg</span><span>L-theanine 80 mg</span><span>Caffeine 40 mg</span><span>B6 · B9 · B12</span></div>
+  <p style="margin-top:34px"><a class="btn" style="background:#F0EEE9;color:#032D21" href="https://savemybrain.in/products/focus">Rs. 899 · Add to cart</a></p></div>
+<div class="ch" id="c5" style="left:7vw;top:36vh;width:36vw"><h2 class="big" style="font-size:clamp(38px,4.4vw,72px)">save my focus.</h2><p class="sub">Let your phone hold the line.</p></div>
+<div class="ch" id="c6" style="left:13vw;top:30vh;width:36vw"><h2 class="big" style="font-size:clamp(34px,3.6vw,60px)">If we can't show you the study, it's not in.</h2></div>
+<div class="ch" id="end" style="top:38vh"><p class="big" style="font-size:clamp(56px,8vw,132px)">save my brain<span id="dotw"> </span></p><p style="margin-top:34px"><a class="btn" href="https://savemybrain.in/products/focus">Shop focus.</a></p></div>
+<div id="track"></div>
+
+<script src="../focus-3d/three.min.js"></script>
+<script src="bottle-lib.js"></script>
+<script>
+{
+const NCH=8,M=420;
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const cl=(x,a=0,b=1)=>x<a?a:x>b?b:x, ease=t=>{t=cl(t);return t*t*t*(t*(t*6-15)+10)}, sm=(a,b,x)=>ease((x-a)/(b-a)), lerp=(a,b,t)=>a+(b-a)*t;
+const hex=h=>[parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)];
+const mixc=(a,b,t)=>`rgb(${a.map((v,i)=>Math.round(v+(b[i]-v)*t)).join(",")})`;
+const CLOUD=hex("#F0EEE9"),GREEN=hex("#032D21"),VIOLET=hex("#251E4C"),CREAM=hex("#EFEBE2");
+
+/* ---------- 2D backdrop canvas (becomes the WebGL background) ---------- */
+const cv=document.createElement("canvas"),g=cv.getContext("2d");
+let W=innerWidth,H=innerHeight,DPR=1;
+
+/* ---------- three ---------- */
+const stage=document.getElementById("stage");
+const R=new THREE.WebGLRenderer({canvas:stage,antialias:true,preserveDrawingBuffer:true});
+R.outputEncoding=THREE.sRGBEncoding;R.toneMapping=THREE.ACESFilmicToneMapping;
+const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(22,1,.1,300);
+const bgTex=new THREE.CanvasTexture(cv);bgTex.encoding=THREE.sRGBEncoding;scene.background=bgTex;
+{const env=new THREE.Scene();
+ env.add(new THREE.Mesh(new THREE.SphereGeometry(50,32,16),new THREE.MeshBasicMaterial({color:0x5d6a62,side:THREE.BackSide})));
+ const box=(w,h,x,y,z,i)=>{const m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({color:new THREE.Color(i,i,i),side:THREE.DoubleSide}));m.position.set(x,y,z);m.lookAt(0,4,0);env.add(m)};
+ box(14,34,-26,8,14,4.0);box(3.5,30,26,6,8,3.2);box(26,10,0,34,2,1.6);box(8,24,6,6,-28,1.2);
+ scene.environment=new THREE.PMREMGenerator(R).fromScene(env,.015).texture;}
+const key=new THREE.DirectionalLight(0xfff8ee,1.25);key.position.set(-9,14,9);scene.add(key);
+const fill=new THREE.DirectionalLight(0xe8eeff,.3);fill.position.set(10,5,6);scene.add(fill);
+const lab=new THREE.TextureLoader().load("../focus-3d/bottle/label.jpg",()=>{window.texReady=true});lab.encoding=THREE.sRGBEncoding;lab.anisotropy=R.capabilities.getMaxAnisotropy();
+const bottle=makeBottle(lab);bottle.visible=false;scene.add(bottle);
+{const c=document.createElement("canvas");c.width=c.height=256;const x=c.getContext("2d");const gr=x.createRadialGradient(128,128,0,128,128,128);
+ gr.addColorStop(0,"rgba(0,10,6,.6)");gr.addColorStop(.4,"rgba(0,10,6,.22)");gr.addColorStop(1,"rgba(0,10,6,0)");x.fillStyle=gr;x.fillRect(0,0,256,256);
+ const m=new THREE.Mesh(new THREE.PlaneGeometry(6.4,6.4),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(c),transparent:true,depthWrite:false}));m.rotation.x=-Math.PI/2;m.position.y=.01;bottle.add(m);}
+
+/* ---------- layout ---------- */
+let T;  // focus target centre
+function size(){W=innerWidth;H=innerHeight;DPR=Math.min(devicePixelRatio||1,2);
+  cv.width=Math.round(W*DPR);cv.height=Math.round(H*DPR);g.setTransform(DPR,0,0,DPR,0,0);
+  R.setPixelRatio(DPR);R.setSize(W,H,false);cam.aspect=W/H;
+  T={x:W*.68,y:H*.54};
+  cam.setViewOffset(W,H,-(T.x-W/2),-(T.y-H/2),W,H);cam.updateProjectionMatrix();
+  const d=8.6/(2*Math.tan(11*Math.PI/180)*.6);cam.position.set(0,4.25+d*Math.sin(.12),d*Math.cos(.12));cam.lookAt(0,4.25,0);
+}
+size();addEventListener("resize",()=>{size();if(!window.manual)frame()});
+
+/* ---------- seeded helpers ---------- */
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+
+/* neuron branches (relative coords), built once */
+const NODES=[{x:.30,y:.20,lab:"Nootropics",ic:"capsule"},{x:.70,y:.17,lab:"App",ic:"phone"},{x:.86,y:.58,lab:"Ingredients",ic:"leaf"},{x:.62,y:.86,lab:"Doctor",ic:"doctor"}];
+const SOMA={x:.5,y:.5};
+const BR=NODES.map((n,k)=>{const twigs=[];for(let j=0;j<7;j++)twigs.push({u:.18+j*.11+rnd()*.05,a:(rnd()<.5?-1:1)*(.5+rnd()*.5),l:.025+rnd()*.035,sub:rnd()<.5});
+  return{n,bend:(k%2?1:-1)*(.08+rnd()*.06),twigs}});
+const bez=(p0,p1,p2,p3,t)=>{const u=1-t;return{x:u*u*u*p0.x+3*u*u*t*p1.x+3*u*t*t*p2.x+t*t*t*p3.x,y:u*u*u*p0.y+3*u*u*t*p1.y+3*u*t*t*p2.y+t*t*t*p3.y}};
+function branchPt(b,t){const s={x:SOMA.x*W,y:SOMA.y*H},e={x:b.n.x*W,y:b.n.y*H};const dx=e.x-s.x,dy=e.y-s.y;
+  const c1={x:s.x+dx*.33-dy*b.bend,y:s.y+dy*.33+dx*b.bend},c2={x:s.x+dx*.7+dy*b.bend*.6,y:s.y+dy*.7-dx*b.bend*.6};return bez(s,c1,c2,e,t)}
+
+/* notification tiles */
+const TILES=[[.62,.17,"12","#C4BEF0","chat"],[.86,.28,"3","#251E4C","bell"],[.90,.64,"99+","#CADEFE","play"],[.74,.86,"7","#C4BEF0","mail"],[.47,.80,"24","#CADEFE","heart"],[.45,.27,"5","#251E4C","cam"]];
+
+/* ---------- thread shapes: M points each ---------- */
+function shape(k,t,out){
+  const P=(i,x,y)=>{out[i*2]=x;out[i*2+1]=y};
+  if(k===0){for(let i=0;i<M;i++){const u=i/(M-1);P(i,-.05*W+u*1.1*W,H*.68+H*.06*Math.sin(u*5.5+t*.5)+H*.028*Math.sin(u*13-t*.8))}}
+  else if(k===1){const C={x:W*.68,y:H*.52},Rr=H*.15,L=Math.floor(M*.28);
+    for(let i=0;i<L;i++){const u=i/(L-1);const p=bez({x:-.05*W,y:H*.9},{x:W*.3,y:H*.92},{x:W*.48,y:H*.75},{x:C.x+Rr,y:C.y},u);P(i,p.x,p.y)}
+    for(let i=L;i<M;i++){const u=(i-L)/(M-L-1),a=u*Math.PI*2*3.5;const r=Rr*(1+.38*Math.sin(2.3*a+t*.7)+.26*Math.cos(3.7*a-t*.5))*Math.min(1,u*8+.2);
+      P(i,C.x+r*Math.cos(a)*1.18,C.y+r*Math.sin(a)*.92)}}
+  else if(k===2){const x0=W*.1,x1=W*.84;for(let i=0;i<M;i++){const u=i/(M-1);P(i,lerp(x0,x1,u),H*.34+H*.44*Math.pow(u,1.15)+H*.018*Math.sin(u*11+t*.6)*u)}}
+  else if(k===3){const s={x:SOMA.x*W,y:SOMA.y*H},L=Math.floor(M*.88);
+    for(let i=0;i<L;i++){const u=i/(L-1);const p=bez({x:-.05*W,y:H*.62},{x:W*.2,y:H*.62},{x:W*.3,y:H*.5},{x:s.x-22,y:s.y},u);P(i,p.x,p.y+Math.sin(u*9+t)*3*(1-u))}
+    for(let i=L;i<M;i++){const a=Math.PI+(i-L)/(M-L-1)*Math.PI*2;P(i,s.x+Math.cos(a)*22,s.y+Math.sin(a)*22)}}
+  else if(k===4){const tail={x:T.x+H*.42,y:T.y-H*.42};for(let i=0;i<M;i++){const u=i/(M-1);P(i,lerp(tail.x,T.x,u),lerp(tail.y,T.y,u))}}
+  else if(k===5){const C={x:W*.68,y:H*.46},r=H*.1;for(let i=0;i<M;i++){const a=-Math.PI/2+i/(M-1)*Math.PI*2;P(i,C.x+Math.cos(a)*r,C.y+Math.sin(a)*r)}}
+  else if(k===6){for(let i=0;i<M;i++){const u=i/(M-1);P(i,W*.07+Math.sin(u*6+t*.4)*2,H*.16+u*.9*H)}}
+  else {const d=dotPos();for(let i=0;i<M;i++){const a=i/(M-1)*Math.PI*2;P(i,d.x+Math.cos(a)*3,d.y+Math.sin(a)*3)}}
+}
+function dotPos(){const r=document.getElementById("dotw").getBoundingClientRect();const fs=parseFloat(getComputedStyle(document.getElementById("dotw").parentNode).fontSize);
+  return{x:r.left+fs*.07,y:r.bottom-fs*.27}}
+const A=new Float32Array(M*2),B=new Float32Array(M*2),PT=new Float32Array(M*2);
+
+/* ---------- drawing helpers ---------- */
+function blob(x,y,r,col,a){const gr=g.createRadialGradient(x,y,0,x,y,r);gr.addColorStop(0,col.replace("A",a));gr.addColorStop(1,col.replace("A",0));g.fillStyle=gr;g.fillRect(x-r,y-r,r*2,r*2)}
+function rr(x,y,w,h,r){g.beginPath();g.roundRect?g.roundRect(x,y,w,h,r):g.rect(x,y,w,h)}
+function icon(kind,x,y,s,col){g.save();g.translate(x,y);g.strokeStyle=col;g.fillStyle=col;g.lineWidth=s*.12;g.lineCap="round";g.lineJoin="round";
+  if(kind==="chat"){rr(-s*.45,-s*.38,s*.9,s*.62,s*.18);g.stroke();g.beginPath();g.moveTo(-s*.2,s*.24);g.lineTo(-s*.32,s*.45);g.lineTo(0,s*.24);g.stroke()}
+  if(kind==="bell"){g.beginPath();g.moveTo(-s*.38,s*.2);g.quadraticCurveTo(-s*.32,-s*.45,0,-s*.42);g.quadraticCurveTo(s*.32,-s*.45,s*.38,s*.2);g.closePath();g.stroke();g.beginPath();g.arc(0,s*.33,s*.1,0,6.28);g.fill()}
+  if(kind==="play"){g.beginPath();g.moveTo(-s*.22,-s*.32);g.lineTo(s*.34,0);g.lineTo(-s*.22,s*.32);g.closePath();g.fill()}
+  if(kind==="mail"){rr(-s*.45,-s*.3,s*.9,s*.6,s*.08);g.stroke();g.beginPath();g.moveTo(-s*.4,-s*.24);g.lineTo(0,s*.06);g.lineTo(s*.4,-s*.24);g.stroke()}
+  if(kind==="heart"){g.beginPath();g.moveTo(0,s*.35);g.bezierCurveTo(-s*.6,-s*.05,-s*.3,-s*.55,0,-s*.18);g.bezierCurveTo(s*.3,-s*.55,s*.6,-s*.05,0,s*.35);g.fill()}
+  if(kind==="cam"){rr(-s*.45,-s*.28,s*.9,s*.6,s*.12);g.stroke();g.beginPath();g.arc(0,s*.02,s*.16,0,6.28);g.stroke()}
+  if(kind==="capsule"){g.rotate(-.7);rr(-s*.5,-s*.2,s,s*.4,s*.2);g.stroke();g.beginPath();g.moveTo(0,-s*.2);g.lineTo(0,s*.2);g.stroke();rr(0,-s*.2,s*.5,s*.4,s*.2);g.globalAlpha=.35;g.fill()}
+  if(kind==="phone"){rr(-s*.26,-s*.45,s*.52,s*.9,s*.1);g.stroke();g.beginPath();g.arc(0,s*.06,s*.15,-1.57,3.2);g.stroke()}
+  if(kind==="leaf"){g.beginPath();g.moveTo(-s*.35,s*.38);g.bezierCurveTo(-s*.45,-s*.25,s*.15,-s*.5,s*.4,-s*.42);g.bezierCurveTo(s*.38,s*.05,s*.05,s*.42,-s*.35,s*.38);g.stroke();g.beginPath();g.moveTo(-s*.35,s*.38);g.lineTo(s*.2,-s*.2);g.stroke()}
+  if(kind==="doctor"){g.lineWidth=s*.2;g.beginPath();g.moveTo(0,-s*.34);g.lineTo(0,s*.34);g.moveTo(-s*.34,0);g.lineTo(s*.34,0);g.stroke()}
+  g.restore()}
+function line(pts,n,col,w){if(n<2)return;g.strokeStyle=col;g.lineWidth=w;g.lineCap="round";g.lineJoin="round";g.beginPath();g.moveTo(pts[0],pts[1]);
+  for(let i=1;i<n-1;i++){const mx=(pts[i*2]+pts[i*2+2])/2,my=(pts[i*2+1]+pts[i*2+3])/2;g.quadraticCurveTo(pts[i*2],pts[i*2+1],mx,my)}g.lineTo(pts[(n-1)*2],pts[(n-1)*2+1]);g.stroke()}
+
+/* ---------- one frame at chapter position c (0..7) and time t ---------- */
+const chEls=[...Array(7)].map((_,i)=>document.getElementById("c"+i)).concat([document.getElementById("end")]);
+const nav=document.getElementById("nav");
+let C=0,TIME=0;
+function render(c,t){
+  C=c;TIME=t;
+  const a=Math.min(NCH-1,Math.floor(c)),b=Math.min(NCH-1,a+1),f=c-a;
+  const near=k=>cl(1-Math.abs(c-k)*1.25);     // 1 at chapter k, 0 a chapter away
+  const greenAmt=sm(3.45,3.85,c)*(1-sm(4.25,4.65,c));
+  // background + mist
+  g.fillStyle=mixc(CLOUD,GREEN,greenAmt);g.fillRect(0,0,W,H);
+  const mist=(1-greenAmt);
+  if(mist>0){const m=mist*(.55+.45*near(0));
+    blob(W*(.74+.04*Math.sin(t*.13)),H*(.42+.05*Math.cos(t*.11)),H*.62,"rgba(196,190,240,A)",.75*m);
+    blob(W*(.88+.03*Math.cos(t*.09)),H*(.78+.04*Math.sin(t*.1)),H*.5,"rgba(202,222,254,A)",.95*m);
+    blob(W*(.5+.05*Math.sin(t*.07)),H*(.86),H*.42,"rgba(202,222,254,A)",.6*m);}
+  if(greenAmt>0){blob(T.x,T.y,H*.7,"rgba(16,84,62,A)",.75*greenAmt)}
+
+  // chapter 1: tiles and strands
+  const k1=near(1);
+  if(k1>0){const C1={x:W*.68,y:H*.52};
+    TILES.forEach(([x,y,n,col,ic],j)=>{const pop=ease(cl((k1-.15-j*.08)/.4));if(pop<=0)return;const X=x*W+Math.sin(t*.9+j)*5,Y=y*H+Math.cos(t*.8+j*2)*5,s=58*pop;
+      g.globalAlpha=pop*.45;g.strokeStyle="#251E4C";g.lineWidth=1.3;g.beginPath();g.moveTo(C1.x,C1.y);g.quadraticCurveTo((C1.x+X)/2+30,(C1.y+Y)/2-40,X,Y);g.stroke();g.globalAlpha=pop;
+      g.fillStyle=col;rr(X-s/2,Y-s/2,s,s,s*.26);g.fill();icon(ic,X,Y,s*.52,col==="#251E4C"?"#F0EEE9":"#251E4C");
+      const bw=(n.length>2?34:24)*pop;g.fillStyle="#B3261E";rr(X+s/2-bw*.55,Y-s/2-bw*.45,bw,24*pop,12*pop);g.fill();
+      g.fillStyle="#fff";g.font=`600 ${13*pop}px "Public Sans"`;g.textAlign="center";g.textBaseline="middle";g.fillText(n,X+s/2-bw*.55+bw/2,Y-s/2-bw*.45+12*pop);g.globalAlpha=1});}
+
+  // chapter 2: axis, anxiety line, years
+  const k2=near(2);
+  if(k2>0){g.globalAlpha=k2;const x0=W*.1,x1=W*.84,yb=H*.86;g.strokeStyle="rgba(37,30,76,.22)";g.lineWidth=1;g.beginPath();g.moveTo(x0,yb);g.lineTo(x1,yb);g.stroke();
+    g.fillStyle="#6e6890";g.font='14px "Public Sans"';g.textAlign="center";["2000","2005","2010","2015","2020","Today"].forEach((y,i)=>g.fillText(y,lerp(x0,x1,i/5),yb+26));
+    const pr=ease(cl((k2-.1)/.8));g.strokeStyle="#9d94e0";g.lineWidth=2.5;g.beginPath();for(let i=0;i<=60*pr;i++){const u=i/60;const X=lerp(x0,x1,u),Y=H*.62-H*.3*Math.pow(u,1.1)+H*.015*Math.sin(u*9);i?g.lineTo(X,Y):g.moveTo(X,Y)}g.stroke();
+    g.fillStyle="#6a5fc4";g.font='600 15px "Public Sans"';g.textAlign="left";if(pr>.95)g.fillText("Anxiety",x1+12,H*.32+5);
+    g.fillStyle="#251E4C";if(pr>.95)g.fillText("Attention",x1+12,H*.78+5);
+    const mx=lerp(x0,x1,.15+.8*pr);g.strokeStyle="rgba(37,30,76,.5)";g.beginPath();g.moveTo(mx,H*.28);g.lineTo(mx,yb);g.stroke();g.globalAlpha=1}
+
+  // chapter 3: neuron dendrites + nodes
+  const k3=near(3);
+  if(k3>0){const s={x:SOMA.x*W,y:SOMA.y*H};blob(s.x,s.y,H*.28,"rgba(196,190,240,A)",.8*k3);
+    BR.forEach((b,k)=>{const gr=ease(cl((k3-.1-k*.07)/.55));if(gr<=0)return;
+      g.strokeStyle="#251E4C";g.lineWidth=2.4;g.lineCap="round";g.beginPath();for(let i=0;i<=40;i++){const p=branchPt(b,gr*i/40);i?g.lineTo(p.x,p.y):g.moveTo(p.x,p.y)}g.stroke();
+      b.twigs.forEach(tw=>{if(tw.u>gr)return;const p=branchPt(b,tw.u),q=branchPt(b,tw.u+.02);const ang=Math.atan2(q.y-p.y,q.x-p.x)+tw.a;const L=tw.l*H*Math.min(1,(gr-tw.u)*6);
+        g.lineWidth=1.2;g.globalAlpha=.55;g.beginPath();g.moveTo(p.x,p.y);const ex=p.x+Math.cos(ang)*L,ey=p.y+Math.sin(ang)*L;g.lineTo(ex,ey);if(tw.sub){g.moveTo(p.x+Math.cos(ang)*L*.6,p.y+Math.sin(ang)*L*.6);g.lineTo(p.x+Math.cos(ang+.6)*L*.9,p.y+Math.sin(ang+.6)*L*.9)}g.stroke();g.globalAlpha=1});
+      const np=ease(cl((gr-.85)/.15));if(np>0){const p=branchPt(b,1),r=36*np;blob(p.x,p.y,r*2.2,"rgba(196,190,240,A)",.9*np);
+        g.fillStyle="#FDF8F6";g.beginPath();g.arc(p.x,p.y,r,0,6.28);g.fill();g.strokeStyle="#251E4C";g.lineWidth=1.5;g.stroke();icon(b.n.ic,p.x,p.y,r*.95,"#251E4C");
+        g.globalAlpha=np;g.fillStyle="#251E4C";g.font='500 15px "Public Sans"';g.textAlign="center";g.fillText(b.n.lab,p.x,p.y+r+24);g.globalAlpha=1}});
+    g.fillStyle="#251E4C";g.beginPath();g.arc(s.x,s.y,14*k3,0,6.28);g.fill();}
+
+  // chapter 4: target rings + fletching (bottle is 3D)
+  const k4=near(4);
+  if(k4>0){g.strokeStyle=`rgba(239,235,226,${.5*k4})`;g.lineWidth=2;[.15,.27,.39].forEach((r,j)=>{const pr=ease(cl((k4-.2-j*.1)/.5));g.beginPath();g.arc(T.x,T.y,H*r,-Math.PI/2,-Math.PI/2+pr*6.283);g.stroke()});
+    const tail={x:T.x+H*.42,y:T.y-H*.42},fp=ease(cl((k4-.6)/.3));g.strokeStyle=`rgba(239,235,226,${fp})`;g.lineWidth=3;
+    [0,.05,.1].forEach(o=>{const bx=tail.x-H*o*.7071,by=tail.y+H*o*.7071;g.beginPath();g.moveTo(bx,by);g.lineTo(bx+18,by-34);g.moveTo(bx,by);g.lineTo(bx+34,by-18);g.stroke()})}
+
+  // chapter 5: phone around the ring
+  const k5=near(5);
+  if(k5>0){const Cp={x:W*.68,y:H*.46},pw=H*.36,ph=H*.74;g.globalAlpha=k5;
+    g.fillStyle="#1c1838";rr(Cp.x-pw/2-8,Cp.y-ph*.42-8,pw+16,ph+16,46);g.fill();g.fillStyle="#251E4C";rr(Cp.x-pw/2,Cp.y-ph*.42,pw,ph,40);g.fill();
+    const secs=Math.max(0,2292-Math.floor(t*1));const mm=String(Math.floor(secs/60)).padStart(2,"0"),ss=String(secs%60).padStart(2,"0");
+    g.fillStyle="#F0EEE9";g.textAlign="center";g.font=`400 ${H*.05}px "IBM Plex Serif"`;g.fillText(`${mm}:${ss}`,Cp.x,Cp.y+H*.016);
+    g.globalAlpha=k5*.6;g.font='14px "Public Sans"';g.fillText("Discipline Mode",Cp.x,Cp.y-H*.2);g.fillText("Blocked until 12:00",Cp.x,Cp.y+H*.17);
+    g.globalAlpha=k5;g.fillStyle="#F0EEE9";rr(Cp.x-pw*.36,Cp.y+H*.22,pw*.72,46,12);g.fill();g.fillStyle="#251E4C";g.font='600 15px "Public Sans"';g.fillText("Back to work",Cp.x,Cp.y+H*.22+29);
+    g.globalAlpha=k5*.18;g.strokeStyle="#F0EEE9";g.lineWidth=5;g.beginPath();g.arc(Cp.x,Cp.y,H*.1,0,6.28);g.stroke();g.globalAlpha=1}
+
+  // chapter 6: three studies
+  const k6=near(6);
+  if(k6>0){[0,1,2].forEach(j=>{const pop=ease(cl((k6-.1-j*.12)/.45));if(pop<=0)return;const x=W*(.62+j*.075),y=H*(.3+j*.07)+(1-pop)*40,w=W*.2,h=H*.46;
+      g.save();g.globalAlpha=pop;g.translate(x+w/2,y+h/2);g.rotate((j-1)*.06);g.shadowColor="rgba(37,30,76,.18)";g.shadowBlur=30;g.shadowOffsetY=14;g.fillStyle="#FDF8F6";rr(-w/2,-h/2,w,h,14);g.fill();g.shadowColor="transparent";
+      g.fillStyle="#251E4C";rr(-w/2+24,-h/2+28,w*.62,12,6);g.fill();g.fillStyle="#c8c3dc";for(let l=0;l<7;l++){rr(-w/2+24,-h/2+62+l*22,(w-48)*(l%3===2?.6:1),7,4);g.fill()}
+      g.strokeStyle="#9d94e0";g.lineWidth=2;g.beginPath();for(let i=0;i<=20;i++){const u=i/20,X=-w/2+24+u*(w-48),Y=h/2-50-Math.pow(u,.8)*h*.16+Math.sin(u*9+j)*4;i?g.lineTo(X,Y):g.moveTo(X,Y)}g.stroke();
+      if(j===2){g.fillStyle="#032D21";g.beginPath();g.arc(w/2-36,-h/2+40,22,0,6.28);g.fill();g.strokeStyle="#F0EEE9";g.lineWidth=3.5;g.beginPath();g.moveTo(w/2-46,-h/2+40);g.lineTo(w/2-39,-h/2+48);g.lineTo(w/2-25,-h/2+32);g.stroke()}
+      g.restore()});}
+
+  // the thread
+  shape(a,t,A);shape(b,t,B);
+  const fe=ease(f);
+  for(let i=0;i<M;i++){const s=ease(cl(fe*1.5-(i/M)*.5));PT[i*2]=lerp(A[i*2],B[i*2],s);PT[i*2+1]=lerp(A[i*2+1],B[i*2+1],s)}
+  const thCol=near(5)>0?mixc(VIOLET,hex("#C4BEF0"),near(5)):mixc(VIOLET,CREAM,greenAmt);
+  let n=M;if(near(5)>0&&(a===5||b===5)){const cut=Math.floor(M*(.78-.04*Math.sin(t*.2)));n=Math.round(lerp(M,cut,near(5)))}
+  line(PT,n,thCol,3);
+  // bead of attention (hero)
+  const k0=near(0);if(k0>0){const bi=Math.floor((.52+.22*Math.sin(t*.35))*M);const bx=PT[bi*2],by=PT[bi*2+1];blob(bx,by,26,"rgba(196,190,240,A)",k0);g.fillStyle=thCol;g.beginPath();g.arc(bx,by,7*k0,0,6.28);g.fill()}
+  // full stop
+  const k7=near(7);if(k7>0){const d=dotPos();g.fillStyle="#251E4C";g.beginPath();g.arc(d.x,d.y,lerp(3,parseFloat(getComputedStyle(document.getElementById("dotw").parentNode).fontSize)*.075,k7),0,6.28);g.fill()}
+
+  // DOM words
+  chEls.forEach((el,k)=>{const v=cl(1-Math.abs(c-k)*2.1);el.style.opacity=v.toFixed(3);el.style.transform=`translateY(${((c-k)*-40).toFixed(1)}px)`});
+  nav.classList.toggle("dark",greenAmt>.5);
+
+  // 3D bottle (focus chapter)
+  const bA=cl(1-Math.abs(c-4)*1.9);
+  bottle.visible=bA>0;
+  if(bottle.visible){const r=ease(bA);bottle.position.y=-11*(1-r);bottle.rotation.y=THREE.MathUtils.degToRad(lerp(-140,25,ease(cl((c-3.2)/1.3))))+(window.bottleSpin||0);}
+  bgTex.needsUpdate=true;
+  R.toneMapping=bottle.visible?THREE.ACESFilmicToneMapping:THREE.NoToneMapping;
+  R.render(scene,cam);
+}
+
+/* ---------- scroll mode ---------- */
+function scrollC(){const max=document.documentElement.scrollHeight-innerHeight;const p=max>0?scrollY/max:0;const raw=p*(NCH-1);const k=Math.floor(raw),f=raw-k;
+  return Math.min(NCH-1,k+ease(cl((f-.15)/.7)))}
+let cur=0,t0=performance.now();
+function frame(){const t=(performance.now()-t0)/1000;const target=scrollC();cur+=(target-cur)*(reduce?1:.09);render(cur,reduce?0:t)}
+function loop(){if(!window.manual){frame();requestAnimationFrame(loop)}}
+window.renderAt=(c,t,spin)=>{window.manual=true;window.bottleSpin=spin||0;render(c,t)};
+document.fonts.ready.then(()=>{window.fontsReady=true});
+requestAnimationFrame(loop);
+}
+</script>
+</body>
+</html>
