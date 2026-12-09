@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Homepage storyboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;1,400&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  a studio storyboard for founder sign-off: calm, exact, on brand
+   IDEA   the agency board: numbered screens with margin notes, the thread of attention running through every one
+   PICTURE each homepage section drawn as a screen, the violet thread drawn live in SVG
+   COLOUR brand: Cloud Dance #F0EEE9, Soft Mist #FDF8F6, Midnight Violet #251E4C, Soft Lilac #C4BEF0, Soft Blue #CADEFE, Focus green #032D21
+   TYPE   IBM Plex Serif + Public Sans (brand guide)
+   LAYOUT screen left, notes right, one frame per row; phones; plan */
+:root{--cloud:#F0EEE9;--mist:#FDF8F6;--violet:#251E4C;--lilac:#C4BEF0;--blue:#CADEFE;--green:#032D21;--char:#333;--mute:#5d5878;--line:#dcd6e6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--mist);color:var(--violet);font:16px/1.55 "Public Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.serif{font-family:"IBM Plex Serif",Georgia,serif;font-weight:400;letter-spacing:-.02em;line-height:1.06;margin:0}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.top{padding:56px 0 36px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px 56px;align-items:end}
+.mark{font-family:"IBM Plex Serif",serif;font-size:22px;margin-bottom:36px}
+.top h1{font-size:clamp(36px,4.4vw,54px)}
+.lede{color:var(--mute);font-size:17px;margin-top:16px;max-width:36em}
+.ask{background:var(--cloud);border-radius:16px;padding:20px 22px}
+.ask b{display:block;margin-bottom:6px}
+.ask ol{margin:0;padding-left:20px}
+.sw{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.sw span{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--mute)}
+.sw i{width:18px;height:18px;border-radius:5px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+
+h2.sec{font-size:clamp(28px,3vw,36px);margin:56px 0 18px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:11px 14px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;font-size:14px;color:var(--mute)}
+td:first-child{font-weight:600;white-space:nowrap}
+.y{color:#3b2f9a;font-weight:600}
+.scroll{overflow-x:auto}
+
+.frame{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:20px 40px;padding:36px 0;border-top:1px solid var(--line);break-inside:avoid;page-break-inside:avoid}
+.num{font-family:"IBM Plex Serif",serif;color:var(--mute);font-size:15px;margin-bottom:8px}
+.notes h3{font-size:24px;margin-bottom:14px}
+.notes dl{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:8px 14px;margin:0;font-size:15px}
+.notes dt{color:var(--mute)}
+.notes dd{margin:0}
+.flag{color:#8A2A43}
+
+/* ---------- screens ---------- */
+.scr{position:relative;aspect-ratio:16/10;border-radius:14px;overflow:hidden;container-type:inline-size;background:var(--cloud);box-shadow:0 0 0 1px rgba(37,30,76,.08),0 18px 40px -24px rgba(37,30,76,.35)}
+.scr svg.th{position:absolute;inset:0;width:100%;height:100%}
+.nav{position:absolute;left:0;right:0;top:0;height:6.2cqw;display:flex;align-items:center;justify-content:space-between;padding:0 4cqw;font-size:1.15cqw;color:var(--violet);z-index:3}
+.nav .l{display:flex;gap:2.2cqw}
+.nav .w{font-family:"IBM Plex Serif",serif;font-size:2cqw;position:absolute;left:50%;transform:translateX(-50%)}
+.nav .b{background:var(--violet);color:var(--mist);padding:.8cqw 1.5cqw;border-radius:.7cqw;font-weight:600}
+.in{position:absolute;z-index:2}
+.k{font-size:1.2cqw;color:#5b52a6;font-weight:600;margin-bottom:1cqw}
+.H{font-family:"IBM Plex Serif",serif;font-size:5.4cqw;line-height:1.02;letter-spacing:-.03em}
+.H2{font-family:"IBM Plex Serif",serif;font-size:3.6cqw;line-height:1.05;letter-spacing:-.025em}
+.P{font-size:1.45cqw;line-height:1.5;color:#4a4468;margin-top:1.4cqw;max-width:34cqw}
+.btns{display:flex;gap:1cqw;margin-top:2.2cqw}
+.bt{background:var(--violet);color:var(--mist);font-weight:600;font-size:1.25cqw;padding:1.1cqw 2cqw;border-radius:.8cqw}
+.bt.g{background:transparent;color:var(--violet);box-shadow:inset 0 0 0 1px rgba(37,30,76,.3)}
+.strip{position:absolute;left:0;right:0;bottom:0;height:5.4cqw;background:var(--violet);color:var(--mist);display:flex;gap:3cqw;align-items:center;white-space:nowrap;padding-left:3cqw;font-size:1.2cqw;font-weight:600;z-index:3}
+.strip span::after{content:"•";margin-left:3cqw;opacity:.6}
+.card{background:var(--mist);border-radius:1.2cqw;padding:1.6cqw;box-shadow:0 0 0 1px rgba(37,30,76,.08)}
+.card b{display:block;font-family:"IBM Plex Serif",serif;font-weight:500;font-size:1.7cqw;line-height:1.15;margin-bottom:.6cqw}
+.card span{font-size:1.15cqw;color:#5d5878}
+.card i{display:block;font-style:normal;font-size:1.05cqw;color:#5b52a6;font-weight:600;margin-bottom:.8cqw}
+.green{background:radial-gradient(90% 90% at 75% 45%,#0b4434 0%,#032D21 60%);color:#F0EEE9}
+.green .P{color:#c7d6cf}
+.green .k{color:#9fd3b8}
+.tl{margin-top:2cqw;border-top:1px solid rgba(240,238,233,.25)}
+.tl div{display:grid;grid-template-columns:12cqw 1fr;padding:1cqw 0;border-bottom:1px solid rgba(240,238,233,.25);font-size:1.25cqw}
+.tl b{font-family:"IBM Plex Serif",serif;font-weight:400;font-size:1.5cqw}
+.chips{display:flex;flex-wrap:wrap;gap:.8cqw;margin-top:1.6cqw}
+.chips span{font-size:1.15cqw;padding:.6cqw 1.2cqw;border-radius:99px;box-shadow:inset 0 0 0 1px rgba(240,238,233,.35)}
+.lchips span{box-shadow:inset 0 0 0 1px rgba(37,30,76,.22);background:var(--mist)}
+.phone{background:#1c1838;border-radius:4.4cqw;padding:.9cqw;box-shadow:0 2cqw 4cqw -2cqw rgba(37,30,76,.5)}
+.phone>div{background:var(--violet);border-radius:3.6cqw;height:100%;position:relative;overflow:hidden;color:var(--mist)}
+.need{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1cqw;margin-top:2cqw}
+.need div{background:var(--mist);border-radius:1cqw;padding:1.2cqw;box-shadow:0 0 0 1px rgba(37,30,76,.08)}
+.need b{display:block;font-family:"IBM Plex Serif",serif;font-weight:500;font-size:1.6cqw}
+.need span{font-size:1.1cqw;color:#5d5878}
+.faq div{display:flex;justify-content:space-between;border-bottom:1px solid rgba(37,30,76,.15);padding:1.05cqw 0;font-size:1.3cqw}
+.team{display:flex;gap:1.4cqw;margin-top:2cqw}
+.team div{flex:1}
+.team i{display:block;aspect-ratio:1;border-radius:1cqw;background:linear-gradient(160deg,#ddd8ea,#c9c2e2);margin-bottom:.8cqw}
+.team b{display:block;font-size:1.3cqw}
+.team span{font-size:1.05cqw;color:#5d5878}
+
+/* phones row */
+.phones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;max-width:900px}
+.ph{background:#15122b;border-radius:38px;padding:9px}
+.ph .scr{aspect-ratio:9/19.3;border-radius:30px}
+.ph .nav{height:15cqw;padding:0 6cqw;font-size:3.4cqw}
+.ph .nav .w{position:static;transform:none;font-size:5.4cqw}
+.ph .nav .b{padding:2cqw 3.4cqw;border-radius:2cqw}
+.cap{font-size:14px;color:var(--mute);text-align:center;margin-top:10px}
+
+.plan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.plan div{background:var(--cloud);border-radius:14px;padding:18px 20px}
+.plan b{display:block;font-family:"IBM Plex Serif",serif;font-weight:500;font-size:20px;margin-bottom:6px}
+.plan p{font-size:15px;color:#4a4468}
+footer{margin:56px 0 0;padding:28px 0 48px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+
+@media(max-width:900px){.top,.frame{grid-template-columns:minmax(0,1fr)}.plan{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.phones{grid-template-columns:minmax(0,1fr);max-width:300px;margin:0 auto}.notes dl{grid-template-columns:minmax(0,1fr)}.notes dt{margin-top:6px}}
+@media print{body{background:#fff}.frame{padding:24px 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <div>
+    <div class="mark">save my brain.</div>
+    <h1>Homepage storyboard: the thread of attention</h1>
+    <p class="lede">One fine violet line, your attention, runs down the whole homepage. It drifts in the hero, tangles under notifications, becomes the 20-year chart, branches like a neuron into everything we make, pulls straight into the focus. target, and ends as the full stop in "save my brain."</p>
+    <div class="sw">
+      <span><i style="background:#F0EEE9"></i>Cloud Dance</span><span><i style="background:#FDF8F6"></i>Soft Mist</span><span><i style="background:#251E4C"></i>Midnight Violet</span><span><i style="background:#C4BEF0"></i>Soft Lilac</span><span><i style="background:#CADEFE"></i>Soft Blue</span><span><i style="background:#032D21"></i>Focus green</span>
+    </div>
+  </div>
+  <div class="ask">
+    <b>What to approve</b>
+    <ol>
+      <li>The thread idea and its five moments.</li>
+      <li>Section order and copy (copy is from the live site unless marked new).</li>
+      <li>The claim checks marked in red, with Dr. Annie.</li>
+    </ol>
+  </div>
+</header>
+
+<h2 class="sec">The page at a glance</h2>
+<div class="scroll"><table>
+<thead><tr><th>#</th><th>Section</th><th>The thread</th><th>3D / motion</th><th>Team can edit in Shopify</th></tr></thead>
+<tbody id="map"></tbody>
+</table></div>
+
+<h2 class="sec">Frames</h2>
+<div id="frames"></div>
+
+<h2 class="sec">On a phone</h2>
+<p class="lede" style="margin:-6px 0 24px">Phones get the same story in one column: the thread runs behind the text, the 3D bottle sits above its copy, and weaker phones get a still image of the bottle.</p>
+<div class="phones" id="phones"></div>
+
+<h2 class="sec">How it gets built</h2>
+<div class="plan">
+  <div><b>1. You approve this board</b><p>Changes to order, copy or any moment come back to me first. Nothing is coded until then.</p></div>
+  <div><b>2. Prototype page</b><p>A standalone page with the live thread and 3D bottle, on our git branch. You test it on your own phone.</p></div>
+  <div><b>3. Shopify, unpublished</b><p>Built as theme sections on a duplicate of the live theme, so text and images stay editable. Only you press Publish.</p></div>
+</div>
+<h3 class="serif" style="font-size:22px;margin:32px 0 10px">Speed budget</h3>
+<p class="lede" style="margin:0">The thread is one SVG line plus a small WebGL layer: about 30 KB of code. The 3D bottle (Three.js, about 150 KB compressed, plus the label image) loads only when the visitor scrolls near the focus. section, so the first screen stays fast on 4G.</p>
+
+<footer>Storyboard for internal review by save my brain. Not the live site. Copy is taken from savemybrain.in and the focus. label unless marked new; nothing here is published.</footer>
+</div>
+
+<script>
+{
+const F=[
+ {id:"hero",t:"Hero",h:"The push your brain needs.",thread:"A single fine violet line drifts slowly across soft lilac and blue mist. A small bright bead travels along it: your attention.",
+  scroll:"The page opens still and calm. Moving the mouse (or tilting the phone) makes the mist part slightly around the line.",
+  copy:"Live-site headline and support line, kept. Buttons: Shop focus. and Take the self check.",built:"Theme section with editable heading, text and buttons. The thread is a layer behind it.",check:null},
+ {id:"problem",t:"The problem",h:"Scroll. Ping. Switch. Repeat.",thread:"As you scroll in, the line is yanked into a knot. Thin strands pull it towards notification badges (3, 12, 99+).",
+  scroll:"The knot tightens as the three pain points pass. The \"Tap for sound\" option from the live site stays.",
+  copy:"Live-site copy, kept word for word.",built:"Editable section; knot and badges are drawn by the thread layer.",check:null},
+ {id:"chart",t:"20 years of screens",h:"Twenty years of screens, in one line.",thread:"The knot unspools and becomes the chart: the violet thread is attention span, falling; lilac is anxiety, rising; blue is tolerance for boredom.",
+  scroll:"Scrolling moves through the years, as the live chart does. Drag still works.",
+  copy:"Live-site copy and the line \"An illustrative index, with 2000 set to 100.\"",built:"Rebuild of the live chart with the thread styling.",check:"Keep \"illustrative\" clearly visible: the chart must not read as measured data."},
+ {id:"pillars",t:"What we do",h:"So we decided to do something about it.",thread:"The thread runs into a glowing cell body and branches like a neuron (your brand-guide image) into four dendrites, one per card.",
+  scroll:"Each branch reaches its card in turn; the card lifts slightly as it connects.",
+  copy:"Live-site heading and four cards: nootropics, app, ingredient finder, doctor and free tools.",built:"Editable cards (title, text, link). The neuron is the thread layer.",check:null},
+ {id:"focus",t:"focus.",h:"focus.",thread:"The page turns focus. green. The thread pulls perfectly straight, becomes the arrow, and forms the target's rings behind the 3D bottle.",
+  scroll:"The bottle turns as you scroll, front label to supplement facts and back, then settles facing you.",
+  copy:"Live-site copy, timeline, doses from the label, price Rs. 899.",built:"Editable product section; 3D bottle loads only near this point.",check:"\"Calm, clear focus within the hour\" needs proof under ASCI. \"Clinically studied\" is fine only for BacoMind® with the studies on file."},
+ {id:"app",t:"save my focus. app",h:"Stop relying on willpower.",thread:"The straight thread curls into the Discipline Mode countdown ring on the phone screen, and shortens as the timer runs.",
+  scroll:"The ring counts down a few seconds as the section passes, then holds.",
+  copy:"Live-site copy: Discipline Mode, Focus Profiles, Private by design.",built:"Editable section with phone mock-up.",check:null},
+ {id:"tools",t:"Nootropics 101 + care",h:"Find the ingredients that suit you.",thread:"Quiet here: the thread becomes a thin guide line in the left margin, connecting the six needs and the care tools.",
+  scroll:"No 3D. Content leads: six needs, the ingredient finder, the doctor and the free tools.",
+  copy:"Live-site copy. \"If we can't show you the study, it's not in.\" kept.",built:"Fully editable sections, no 3D.",check:null},
+ {id:"team",t:"Doctors, FAQ, footer",h:"Made by doctors, not marketers.",thread:"The margin line runs down past the team and FAQ and ends as the full stop in \"save my brain.\" in the footer.",
+  scroll:"The final dot settles into the wordmark as the page ends.",
+  copy:"Live-site quote from Dr. Annie Jain, team, FAQ.",built:"Fully editable sections, no 3D.",check:null}
+];
+const map=[["1","Hero","Drifts in mist","Light WebGL mist + SVG line","Yes"],["2","Trust strip","Hidden","None","Yes"],["3","The problem","Knots, pulled by badges","SVG","Yes"],["4","20 years of screens","Becomes the chart","SVG, scroll-scrubbed","Data in code"],["5","What we do","Branches like a neuron","SVG","Yes"],["6","focus.","Straightens into the target","3D bottle (Three.js)","Yes"],["7","save my focus. app","Countdown ring","SVG","Yes"],["8","Nootropics 101","Margin guide","None","Yes"],["9","Care and free tools","Margin guide","None","Yes"],["10","Doctors, FAQ, footer","Ends as the full stop","None","Yes"]];
+document.getElementById("map").innerHTML=map.map(r=>`<tr>${r.map((c,i)=>`<td${i===2&&c!=="Hidden"?' class="y"':''}>${c}</td>`).join("")}</tr>`).join("");
+
+/* ---------- thread geometry (viewBox 1600 x 1000) ---------- */
+const TH=`stroke="#251E4C" fill="none" stroke-linecap="round"`;
+const defs=`<defs><filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter></defs>`;
+function knot(cx,cy){let d="";for(let i=0;i<=420;i++){const t=i/420*Math.PI*2*3;const r=130+50*Math.sin(t*2.3)+35*Math.cos(t*3.7);
+  const x=cx+r*Math.cos(t)*1.15+30*Math.sin(t*5.1),y=cy+r*Math.sin(t)*.85+25*Math.cos(t*4.3);d+=(i?"L":"M")+x.toFixed(1)+","+y.toFixed(1)}return d}
+function series(f){let d="";for(let i=0;i<=60;i++){const u=i/60,x=200+u*1160,y=f(u);d+=(i?"L":"M")+x.toFixed(1)+","+y.toFixed(1)}return d}
+const S={
+ hero:()=>`${defs}<ellipse cx="1180" cy="430" rx="420" ry="300" fill="#C4BEF0" opacity=".55" filter="url(#blur)"/><ellipse cx="1350" cy="700" rx="330" ry="220" fill="#CADEFE" opacity=".8" filter="url(#blur)"/><ellipse cx="820" cy="760" rx="300" ry="160" fill="#CADEFE" opacity=".45" filter="url(#blur)"/>
+  <path d="M-20,690 C220,600 430,780 680,700 S1010,440 1190,540 S1470,760 1640,600" ${TH} stroke-width="3"/>
+  <path d="M-20,710 C230,630 420,800 690,725 S1000,470 1200,565 S1460,780 1640,625" ${TH} stroke-width="1.4" opacity=".22"/>
+  <path d="M-20,670 C210,575 440,755 670,676 S1020,410 1180,516 S1480,740 1640,578" ${TH} stroke-width="1.2" opacity=".15"/>
+  <circle cx="1046" cy="474" r="14" fill="#C4BEF0" filter="url(#glow)"/><circle cx="1046" cy="474" r="7" fill="#251E4C"/>`,
+ problem:()=>{const cx=1170,cy=500;const badges=[[1470,230,"12"],[1500,640,"99+"],[960,180,"3"],[1330,870,"7"],[900,860,"24"]];
+  return `${defs}<ellipse cx="1170" cy="500" rx="380" ry="300" fill="#C4BEF0" opacity=".35" filter="url(#blur)"/>
+  ${badges.map(([x,y])=>`<path d="M${cx},${cy} Q${(cx+x)/2+40},${(cy+y)/2-60} ${x},${y}" ${TH} stroke-width="1.3" opacity=".35"/>`).join("")}
+  <path d="M-20,930 C400,930 760,860 960,640" ${TH} stroke-width="3"/>
+  <path d="${knot(cx,cy)}" ${TH} stroke-width="2.2" opacity=".9"/>
+  ${badges.map(([x,y,n])=>`<g><circle cx="${x}" cy="${y}" r="40" fill="#FDF8F6" stroke="#251E4C" stroke-opacity=".15"/><circle cx="${x+30}" cy="${y-28}" r="${n.length>2?26:20}" fill="#B3261E"/><text x="${x+30}" y="${y-21}" text-anchor="middle" font-size="${n.length>2?20:22}" font-weight="700" fill="#fff" font-family="Public Sans">${n}</text><rect x="${x-14}" y="${y-14}" width="28" height="28" rx="7" fill="#C4BEF0"/></g>`).join("")}`},
+ chart:()=>{const yrs=["2000","2005","2010","2015","2020","Today"];
+  const att=u=>460+u*330+40*Math.sin(u*7)*u, anx=u=>480-u*260-20*Math.sin(u*5)*u, bor=u=>470+u*250+15*Math.cos(u*6);
+  return `${defs}<line x1="200" y1="830" x2="1360" y2="830" stroke="#251E4C" stroke-opacity=".25"/>
+  ${yrs.map((y,i)=>`<text x="${200+i*232}" y="875" text-anchor="middle" font-size="22" fill="#5d5878" font-family="Public Sans">${y}</text><line x1="${200+i*232}" y1="380" x2="${200+i*232}" y2="830" stroke="#251E4C" stroke-opacity=".06"/>`).join("")}
+  <line x1="200" y1="470" x2="1360" y2="470" stroke="#251E4C" stroke-opacity=".2" stroke-dasharray="6 8"/><text x="1372" y="476" font-size="20" fill="#5d5878" font-family="Public Sans">2000 level</text>
+  <path d="${series(anx)}" stroke="#9d94e0" stroke-width="3" fill="none"/>
+  <path d="${series(bor)}" stroke="#8fb4ef" stroke-width="3" fill="none" stroke-dasharray="2 9" stroke-linecap="round"/>
+  <path d="M-20,300 C80,300 140,440 200,460 ${series(att).replace("M","L")}" ${TH} stroke-width="3.4"/>
+  <line x1="1012" y1="380" x2="1012" y2="830" stroke="#251E4C" stroke-width="2"/><circle cx="1012" cy="${att(.7)}" r="10" fill="#251E4C"/>
+  <rect x="964" y="340" width="96" height="36" rx="8" fill="#251E4C"/><text x="1012" y="365" text-anchor="middle" font-size="20" fill="#FDF8F6" font-family="Public Sans" font-weight="600">2017</text>
+  <text x="1372" y="${att(1)+6}" font-size="20" fill="#251E4C" font-family="Public Sans" font-weight="600">Attention span</text>
+  <text x="1372" y="${anx(1)+6}" font-size="20" fill="#6a5fc4" font-family="Public Sans" font-weight="600">Anxiety</text>
+  <text x="1372" y="${bor(1)+30}" font-size="20" fill="#4f7fd0" font-family="Public Sans" font-weight="600">Boredom tolerance</text>`},
+ pillars:()=>{const cx=800,cy=430;const ends=[[260,640],[620,640],[980,640],[1340,640]];
+  const den=(x,y,s)=>`M${cx},${cy} C${cx+(x-cx)*.25},${cy+60} ${x+(cx-x)*.15},${y-160} ${x},${y}`;
+  const twig=(x,y,k)=>[-1,1].map(sg=>`<path d="M${cx+(x-cx)*.45},${cy+(y-cy)*.45} q${sg*40+k*10},${-30} ${sg*70},${-20}" ${TH} stroke-width="1.2" opacity=".35"/>`).join("");
+  return `${defs}<ellipse cx="800" cy="430" rx="260" ry="160" fill="#C4BEF0" opacity=".5" filter="url(#blur)"/>
+  <path d="M-20,250 C300,250 520,330 ${cx},${cy}" ${TH} stroke-width="3"/>
+  ${ends.map(([x,y],i)=>`<path d="${den(x,y)}" ${TH} stroke-width="2.4"/>${twig(x,y,i)}`).join("")}
+  <circle cx="${cx}" cy="${cy}" r="34" fill="#C4BEF0" filter="url(#glow)"/><circle cx="${cx}" cy="${cy}" r="18" fill="#251E4C"/>
+  ${ends.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="7" fill="#251E4C"/>`).join("")}`},
+ focus:()=>`<g fill="none" stroke="#F0EEE9" stroke-opacity=".55"><circle cx="1150" cy="520" r="400" stroke-width="2"/><circle cx="1150" cy="520" r="290" stroke-width="2"/><circle cx="1150" cy="520" r="180" stroke-width="2"/></g>
+  <path d="M-20,180 C500,180 900,180 1640,180" stroke="#F0EEE9" stroke-opacity=".0"/>
+  <path d="M1560,110 L1150,520" stroke="#F0EEE9" stroke-width="3" stroke-linecap="round"/>
+  <path d="M1560,110 l-46,6 M1560,110 l-6,46 M1530,140 l-46,6 M1530,140 l-6,46" stroke="#F0EEE9" stroke-width="3" stroke-linecap="round"/>`,
+ app:()=>`${defs}<ellipse cx="1150" cy="520" rx="330" ry="330" fill="#CADEFE" opacity=".7" filter="url(#blur)"/>
+  <path d="M1640,70 C1420,70 1230,110 1180,190" ${TH} stroke-width="3"/>`,
+ tools:()=>`<path d="M60,-10 L60,1010" ${TH} stroke-width="2" opacity=".7"/>${[290,520,760].map(y=>`<circle cx="60" cy="${y}" r="7" fill="#251E4C"/>`).join("")}`,
+ team:()=>`<path d="M60,-10 L60,700 C60,800 120,860 200,900" ${TH} stroke-width="2" opacity=".7"/>`
+};
+
+/* ---------- screen contents ---------- */
+const NAV=(dark)=>`<div class="nav" style="${dark?'color:#F0EEE9':''}"><div class="l"><span>Shop</span><span>Ingredients</span><span>About</span><span>Resources</span></div><span class="w">save my brain.</span><div class="l" style="align-items:center"><span>Brain quiz</span><span class="b" style="${dark?'background:#F0EEE9;color:#032D21':''}">Shop focus.</span></div></div>`;
+const B={
+ hero:()=>`${NAV()}<div class="in" style="left:7cqw;top:15cqw;width:46cqw"><div class="H">The push your brain needs.</div><p class="P">We make daily nootropics and everyday tools for focus, clarity and calm energy, built for overstimulated minds.</p><div class="btns"><span class="bt">Shop focus.</span><span class="bt g">Take the self check</span></div></div>
+  <div class="strip"><span>Doctor-led</span><span>Ingredients studied in people</span><span>Every dose on the label</span><span>100% vegetarian</span><span>Free tools for your focus</span><span>Free shipping across India</span></div>`,
+ problem:()=>`<div class="in" style="left:7cqw;top:12cqw;width:38cqw"><p class="k">Tap for sound</p><div class="H2">Scroll. Ping. Switch. Repeat.</div>
+  <p class="P">You struggle to stay with one task long enough to finish it.</p><p class="P" style="margin-top:.8cqw">You hit a mental wall every afternoon.</p><p class="P" style="margin-top:.8cqw">Brain fog makes simple work feel heavier than it should.</p></div>`,
+ chart:()=>`<div class="in" style="left:7cqw;top:6cqw;width:60cqw"><div class="H2">Twenty years of screens, in one line.</div><p class="P" style="max-width:56cqw">The digital world was built to capture attention. Keep scrolling to move through the years, or drag across the chart.</p></div>
+  <p class="in" style="left:12.5cqw;bottom:2.2cqw;font-size:1.1cqw;color:#5d5878">An illustrative index, with 2000 set to 100.</p>`,
+ pillars:()=>`<div class="in" style="left:0;right:0;top:5cqw;text-align:center"><div class="H2">So we decided to do something about it.</div><p class="P" style="margin:1cqw auto 0;max-width:60cqw">Nootropics, an app and a doctor, all built for a brain on screens.</p></div>
+  <div class="in" style="left:5cqw;right:5cqw;bottom:5cqw;display:grid;grid-template-columns:repeat(4,1fr);gap:1.6cqw">
+  ${[["Nootropics you can check","Our first formula, focus.","See the formula"],["An app that holds the line","Blocks the apps that pull you away.","See the app"],["Find what suits you","70 ingredients, with the research.","Open the finder"],["A doctor and free tools","Consultations, a quiz and a Challenge.","See how we help"]].map(([a,b,c])=>`<div class="card"><b>${a}</b><span>${b}</span><i style="margin:1.2cqw 0 0">${c} →</i></div>`).join("")}</div>`,
+ focus:()=>`${NAV(true)}<div class="in" style="left:7cqw;top:11cqw;width:40cqw"><p class="k">Our first formula</p><div class="H" style="font-size:7cqw">focus.</div>
+  <p class="P">Clearer today, sharper every week. One capsule a day, built around BacoMind®, the clinically studied brahmi extract, with L-theanine and a measured dose of caffeine.</p>
+  <div class="tl"><div><b>After 1 day</b><span>Calm, clear focus within the hour</span></div><div><b>After 6 weeks</b><span>BacoMind® starts to build up</span></div><div><b>After 12 weeks</b><span>The point most Bacopa studies measure</span></div></div>
+  <div class="btns"><span class="bt" style="background:#F0EEE9;color:#032D21">Add to cart · Rs. 899</span></div></div>
+  <img class="in" src="img/bottle-green.jpg" alt="" style="right:13cqw;top:9cqw;width:30cqw;border-radius:0;mix-blend-mode:lighten;-webkit-mask-image:radial-gradient(60% 62% at 50% 52%,#000 72%,transparent 100%);mask-image:radial-gradient(60% 62% at 50% 52%,#000 72%,transparent 100%)">`,
+ app:()=>`<div class="in" style="left:7cqw;top:9cqw;width:40cqw"><p class="k">Our app, free on Android</p><div class="H2">save my focus.</div><p class="P">Stop relying on willpower. Let your phone hold the line.</p>
+  ${[["Discipline Mode.","A session can't be casually switched off."],["Focus Profiles.","Pick the apps and the hours once."],["Private by design.","Your screen time never leaves your phone."]].map(([a,b])=>`<p class="P" style="margin-top:1.2cqw"><b style="color:#251E4C">${a}</b> ${b}</p>`).join("")}
+  <div class="btns"><span class="bt">Get it on Google Play</span><span class="bt g">iPhone: coming soon</span></div></div>
+  <div class="in phone" style="right:12cqw;top:6cqw;width:22cqw;height:44cqw"><div>
+   <p style="text-align:center;font-size:1.2cqw;margin-top:3cqw;opacity:.7">Discipline Mode</p>
+   <svg viewBox="0 0 200 200" style="width:15cqw;display:block;margin:2.5cqw auto 0"><circle cx="100" cy="100" r="80" stroke="#F0EEE9" stroke-opacity=".15" stroke-width="6" fill="none"/><circle cx="100" cy="100" r="80" stroke="#C4BEF0" stroke-width="6" fill="none" stroke-dasharray="503" stroke-dashoffset="150" stroke-linecap="round" transform="rotate(-90 100 100)"/><text x="100" y="108" text-anchor="middle" fill="#F0EEE9" font-family="IBM Plex Serif" font-size="34">38:12</text><text x="100" y="134" text-anchor="middle" fill="#F0EEE9" fill-opacity=".6" font-family="Public Sans" font-size="11">left of deep work</text></svg>
+   <p style="text-align:center;font-size:1.05cqw;margin-top:2.5cqw;opacity:.7">Blocked until 12:00</p>
+   <p style="margin:3cqw 2cqw 0;text-align:center;background:#F0EEE9;color:#251E4C;border-radius:1cqw;padding:1cqw;font-size:1.15cqw;font-weight:600">Back to work</p></div></div>`,
+ tools:()=>`<div class="in" style="left:7cqw;top:6cqw;width:48cqw"><p class="k">Nootropics 101</p><div class="H2">Find the ingredients that suit you.</div><p class="P">Answer a few questions. We suggest what has the best research.</p>
+  <div class="need">${[["Focus","Staying on task"],["Memory","Remembering and learning"],["Stress and worry","Feeling on edge"],["Sleep","Falling or staying asleep"],["Mood","Feeling low or flat"],["Energy","Tiredness and brain fog"]].map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join("")}</div>
+  <p class="P" style="margin-top:2cqw;font-family:'IBM Plex Serif',serif;font-style:italic;color:#251E4C">If we can't show you the study, it's not in.</p></div>
+  <div class="in" style="right:6cqw;top:8cqw;width:32cqw;display:grid;gap:1.4cqw">
+   <div class="card" style="background:#251E4C;color:#F0EEE9"><i style="color:#C4BEF0">Care</i><b>A doctor for your screen habits</b><span style="color:#cfcae6">One-on-one consultations with a digital wellbeing doctor, for overload, poor focus and burnout.</span><i style="margin:1.2cqw 0 0;color:#F0EEE9">Book a consultation →</i></div>
+   <div class="card" style="background:#CADEFE"><i>Free tools</i><b>Understand your own focus</b><span>A 3-minute brain quiz and a Cognitive Challenge to track it over time.</span><i style="margin:1.2cqw 0 0">Try the Challenge →</i></div></div>`,
+ team:()=>`<div class="in" style="left:7cqw;top:6cqw;width:46cqw"><p class="k">Made by doctors, not marketers</p><div class="H2" style="font-size:2.6cqw">"Every ingredient we use must have been studied in people, and we must be able to show you the study."</div><p class="P">Dr. Annie Jain, Founder</p>
+  <div class="team">${[["Dr. Annie Jain","Founder"],["Dr. Shuchi Arora","Product formulation"],["Swayam Loya","Entrepreneur in Residence"]].map(([a,b])=>`<div><i></i><b>${a}</b><span>${b}</span></div>`).join("")}</div></div>
+  <div class="in faq" style="right:6cqw;top:7cqw;width:34cqw"><div class="H2" style="font-size:2.6cqw;margin-bottom:1cqw">The short answers.</div>${["What does save my brain. make?","What are nootropics?","Is the save my focus. app free?","How do I know if something is working?","Who are your products not for?"].map(q=>`<div><span>${q}</span><span>+</span></div>`).join("")}</div>
+  <div class="in" style="left:0;right:0;bottom:0;height:9cqw;background:#251E4C;color:#F0EEE9;display:flex;align-items:center;justify-content:space-between;padding:0 7cqw 0 12.5cqw">
+   <span style="font-family:'IBM Plex Serif',serif;font-size:3cqw">save my brain<span style="display:inline-block;width:.9cqw;height:.9cqw;border-radius:50%;background:#C4BEF0;margin-left:.2cqw;box-shadow:0 0 1.2cqw #C4BEF0"></span></span><span style="font-size:1.1cqw;opacity:.7">Nootropics, an app and a doctor, all built for a brain on screens.</span></div>`
+};
+const bg={focus:"green",app:"",team:""};
+document.getElementById("frames").innerHTML=F.map((f,i)=>`
+<article class="frame">
+ <div class="scr ${bg[f.id]||''}" ${f.id==='app'?'style="background:#FDF8F6"':''}><svg class="th" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">${S[f.id]()}</svg>${B[f.id]()}</div>
+ <div class="notes"><p class="num">Frame ${i+1} of ${F.length} · ${f.t}</p><h3>${f.h}</h3>
+  <dl><dt>The thread</dt><dd>${f.thread}</dd><dt>On scroll</dt><dd>${f.scroll}</dd><dt>Copy</dt><dd>${f.copy}</dd><dt>Built as</dt><dd>${f.built}</dd>${f.check?`<dt>Check</dt><dd class="flag">${f.check}</dd>`:''}</dl></div>
+</article>`).join("");
+
+/* ---------- phones ---------- */
+const P=[
+ ["Hero",`<svg class="th" viewBox="0 0 400 860" preserveAspectRatio="xMidYMid slice"><defs><filter id="pb" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter></defs><ellipse cx="300" cy="230" rx="200" ry="150" fill="#C4BEF0" opacity=".6" filter="url(#pb)"/><ellipse cx="120" cy="330" rx="170" ry="110" fill="#CADEFE" opacity=".8" filter="url(#pb)"/><path d="M-10,300 C90,220 160,380 250,300 S360,180 410,250" ${TH} stroke-width="3"/><circle cx="250" cy="300" r="6" fill="#251E4C"/></svg>
+  <div class="nav"><span class="w">save my brain.</span><span class="b">Shop</span></div><div class="in" style="left:7cqw;right:7cqw;top:108cqw"><div class="H" style="font-size:12.5cqw">The push your brain needs.</div><p class="P" style="font-size:4cqw;max-width:none;margin-top:4cqw">We make daily nootropics and everyday tools for focus, clarity and calm energy, built for overstimulated minds.</p><div class="btns" style="margin-top:6cqw"><span class="bt" style="font-size:3.8cqw;padding:3.4cqw 5cqw;border-radius:2.4cqw">Shop focus.</span></div></div>`],
+ ["What we do",`<svg class="th" viewBox="0 0 400 860" preserveAspectRatio="xMidYMid slice"><path d="M30,-10 L30,300" ${TH} stroke-width="3"/>${[345,410,475,540].map(y=>`<path d="M30,300 C30,${y-20} 40,${y} 64,${y}" ${TH} stroke-width="2"/>`).join("")}<circle cx="30" cy="300" r="10" fill="#251E4C"/></svg>
+  <div class="in" style="left:15cqw;right:7cqw;top:12cqw"><div class="H2" style="font-size:8.6cqw">So we decided to do something about it.</div></div>
+  <div class="in" style="left:16cqw;right:7cqw;top:80cqw;display:grid;gap:4cqw">${["Nootropics you can check","An app that holds the line","Find what suits you","A doctor and free tools"].map(a=>`<div class="card" style="padding:4cqw;border-radius:3cqw"><b style="font-size:4.6cqw">${a}</b></div>`).join("")}</div>`],
+ ["focus.",`<div class="nav" style="color:#F0EEE9"><span class="w">save my brain.</span><span class="b" style="background:#F0EEE9;color:#032D21">Shop</span></div>
+  <img class="in" src="img/bottle-green.jpg" alt="" style="left:10cqw;width:80cqw;top:14cqw;-webkit-mask-image:radial-gradient(60% 60% at 50% 52%,#000 70%,transparent 100%);mask-image:radial-gradient(60% 60% at 50% 52%,#000 70%,transparent 100%)">
+  <div class="in" style="left:7cqw;right:7cqw;top:118cqw"><div class="H" style="font-size:16cqw">focus.</div><p class="P" style="font-size:4cqw;max-width:none;margin-top:3cqw">Clearer today, sharper every week. One capsule a day, built around BacoMind®.</p><div class="btns" style="margin-top:6cqw"><span class="bt" style="background:#F0EEE9;color:#032D21;font-size:3.8cqw;padding:3.4cqw 5cqw;border-radius:2.4cqw">Add to cart · Rs. 899</span></div></div>`,"green"]
+];
+document.getElementById("phones").innerHTML=P.map(([c,h,cls])=>`<div><div class="ph"><div class="scr ${cls||''}">${h}</div></div><p class="cap">${c}</p></div>`).join("");
+}
+</script>
+</body>
+</html>

@@ -19,7 +19,8 @@ const cam=new THREE.PerspectiveCamera(22,innerWidth/innerHeight,.1,300);
 
 /* backdrop: Cloud Dance sweep, lighter behind the bottle, deeper at the edges */
 {const c=document.createElement('canvas');c.width=c.height=512;const g=c.getContext('2d');
- const gr=g.createRadialGradient(256,300,20,256,300,360);gr.addColorStop(0,'#f6f4f0');gr.addColorStop(.55,'#eeebe5');gr.addColorStop(1,'#dcd7ce');
+ const gr=g.createRadialGradient(256,300,20,256,300,360);const green=q.get('bg')==='green';
+ gr.addColorStop(0,green?'#0d4a37':'#f6f4f0');gr.addColorStop(.55,green?'#05382a':'#eeebe5');gr.addColorStop(1,green?'#021f17':'#dcd7ce');
  g.fillStyle=gr;g.fillRect(0,0,512,512);const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;scene.background=t;}
 
 /* studio environment: dim warm room, big key softbox left, thin strip right, top panel */
